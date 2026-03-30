@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,99 +27,99 @@ class TestDynamicEntityManageApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv4_0_0_delete_bank_level_dynamic_entity(self) -> None:
-        """Test case for o_bpv4_0_0_delete_bank_level_dynamic_entity
-
-        Delete Bank Level Dynamic Entity
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_my_dynamic_entity(self) -> None:
-        """Test case for o_bpv4_0_0_delete_my_dynamic_entity
-
-        Delete My Dynamic Entity
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_system_dynamic_entity(self) -> None:
-        """Test case for o_bpv4_0_0_delete_system_dynamic_entity
-
-        Delete System Level Dynamic Entity
-        """
-        pass
-
-    def test_o_bpv6_0_0_backup_bank_level_dynamic_entity(self) -> None:
-        """Test case for o_bpv6_0_0_backup_bank_level_dynamic_entity
+    def test_backup_bank_level_dynamic_entity(self) -> None:
+        """Test case for backup_bank_level_dynamic_entity
 
         Backup Bank Level Dynamic Entity
         """
         pass
 
-    def test_o_bpv6_0_0_backup_system_dynamic_entity(self) -> None:
-        """Test case for o_bpv6_0_0_backup_system_dynamic_entity
+    def test_backup_system_dynamic_entity(self) -> None:
+        """Test case for backup_system_dynamic_entity
 
         Backup System Level Dynamic Entity
         """
         pass
 
-    def test_o_bpv6_0_0_create_bank_level_dynamic_entity(self) -> None:
-        """Test case for o_bpv6_0_0_create_bank_level_dynamic_entity
+    def test_create_bank_level_dynamic_entity(self) -> None:
+        """Test case for create_bank_level_dynamic_entity
 
         Create Bank Level Dynamic Entity
         """
         pass
 
-    def test_o_bpv6_0_0_create_system_dynamic_entity(self) -> None:
-        """Test case for o_bpv6_0_0_create_system_dynamic_entity
+    def test_create_system_dynamic_entity(self) -> None:
+        """Test case for create_system_dynamic_entity
 
         Create System Level Dynamic Entity
         """
         pass
 
-    def test_o_bpv6_0_0_delete_system_dynamic_entity_cascade(self) -> None:
-        """Test case for o_bpv6_0_0_delete_system_dynamic_entity_cascade
+    def test_delete_bank_level_dynamic_entity(self) -> None:
+        """Test case for delete_bank_level_dynamic_entity
+
+        Delete Bank Level Dynamic Entity
+        """
+        pass
+
+    def test_delete_my_dynamic_entity(self) -> None:
+        """Test case for delete_my_dynamic_entity
+
+        Delete My Dynamic Entity
+        """
+        pass
+
+    def test_delete_system_dynamic_entity(self) -> None:
+        """Test case for delete_system_dynamic_entity
+
+        Delete System Level Dynamic Entity
+        """
+        pass
+
+    def test_delete_system_dynamic_entity_cascade(self) -> None:
+        """Test case for delete_system_dynamic_entity_cascade
 
         Delete System Level Dynamic Entity Cascade
         """
         pass
 
-    def test_o_bpv6_0_0_get_bank_level_dynamic_entities(self) -> None:
-        """Test case for o_bpv6_0_0_get_bank_level_dynamic_entities
+    def test_get_bank_level_dynamic_entities(self) -> None:
+        """Test case for get_bank_level_dynamic_entities
 
         Get Bank Level Dynamic Entities
         """
         pass
 
-    def test_o_bpv6_0_0_get_my_dynamic_entities(self) -> None:
-        """Test case for o_bpv6_0_0_get_my_dynamic_entities
+    def test_get_my_dynamic_entities(self) -> None:
+        """Test case for get_my_dynamic_entities
 
         Get My Dynamic Entities
         """
         pass
 
-    def test_o_bpv6_0_0_get_system_dynamic_entities(self) -> None:
-        """Test case for o_bpv6_0_0_get_system_dynamic_entities
+    def test_get_system_dynamic_entities(self) -> None:
+        """Test case for get_system_dynamic_entities
 
         Get System Dynamic Entities
         """
         pass
 
-    def test_o_bpv6_0_0_update_bank_level_dynamic_entity(self) -> None:
-        """Test case for o_bpv6_0_0_update_bank_level_dynamic_entity
+    def test_update_bank_level_dynamic_entity(self) -> None:
+        """Test case for update_bank_level_dynamic_entity
 
         Update Bank Level Dynamic Entity
         """
         pass
 
-    def test_o_bpv6_0_0_update_my_dynamic_entity(self) -> None:
-        """Test case for o_bpv6_0_0_update_my_dynamic_entity
+    def test_update_my_dynamic_entity(self) -> None:
+        """Test case for update_my_dynamic_entity
 
         Update My Dynamic Entity
         """
         pass
 
-    def test_o_bpv6_0_0_update_system_dynamic_entity(self) -> None:
-        """Test case for o_bpv6_0_0_update_system_dynamic_entity
+    def test_update_system_dynamic_entity(self) -> None:
+        """Test case for update_system_dynamic_entity
 
         Update System Level Dynamic Entity
         """

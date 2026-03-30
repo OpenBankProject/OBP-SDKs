@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,43 +27,43 @@ class TestJSONSchemaValidationApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv4_0_0_create_json_schema_validation(self) -> None:
-        """Test case for o_bpv4_0_0_create_json_schema_validation
+    def test_create_json_schema_validation(self) -> None:
+        """Test case for create_json_schema_validation
 
         Create a JSON Schema Validation
         """
         pass
 
-    def test_o_bpv4_0_0_delete_json_schema_validation(self) -> None:
-        """Test case for o_bpv4_0_0_delete_json_schema_validation
+    def test_delete_json_schema_validation(self) -> None:
+        """Test case for delete_json_schema_validation
 
         Delete a JSON Schema Validation
         """
         pass
 
-    def test_o_bpv4_0_0_get_all_json_schema_validations(self) -> None:
-        """Test case for o_bpv4_0_0_get_all_json_schema_validations
+    def test_get_all_json_schema_validations(self) -> None:
+        """Test case for get_all_json_schema_validations
 
         Get all JSON Schema Validations
         """
         pass
 
-    def test_o_bpv4_0_0_get_all_json_schema_validations_public(self) -> None:
-        """Test case for o_bpv4_0_0_get_all_json_schema_validations_public
+    def test_get_all_json_schema_validations_public(self) -> None:
+        """Test case for get_all_json_schema_validations_public
 
         Get all JSON Schema Validations - public
         """
         pass
 
-    def test_o_bpv4_0_0_get_json_schema_validation(self) -> None:
-        """Test case for o_bpv4_0_0_get_json_schema_validation
+    def test_get_json_schema_validation(self) -> None:
+        """Test case for get_json_schema_validation
 
         Get a JSON Schema Validation
         """
         pass
 
-    def test_o_bpv4_0_0_update_json_schema_validation(self) -> None:
-        """Test case for o_bpv4_0_0_update_json_schema_validation
+    def test_update_json_schema_validation(self) -> None:
+        """Test case for update_json_schema_validation
 
         Update a JSON Schema Validation
         """

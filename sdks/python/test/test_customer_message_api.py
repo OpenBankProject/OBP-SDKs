@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,31 +27,31 @@ class TestCustomerMessageApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv1_4_0_add_customer_message(self) -> None:
-        """Test case for o_bpv1_4_0_add_customer_message
+    def test_add_customer_message(self) -> None:
+        """Test case for add_customer_message
 
         Create Customer Message
         """
         pass
 
-    def test_o_bpv1_4_0_get_customers_messages(self) -> None:
-        """Test case for o_bpv1_4_0_get_customers_messages
-
-        Get Customer Messages for all Customers
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_customer_message(self) -> None:
-        """Test case for o_bpv4_0_0_create_customer_message
+    def test_create_customer_message(self) -> None:
+        """Test case for create_customer_message
 
         Create Customer Message
         """
         pass
 
-    def test_o_bpv4_0_0_get_customer_messages(self) -> None:
-        """Test case for o_bpv4_0_0_get_customer_messages
+    def test_get_customer_messages(self) -> None:
+        """Test case for get_customer_messages
 
         Get Customer Messages for a Customer
+        """
+        pass
+
+    def test_get_customers_messages(self) -> None:
+        """Test case for get_customers_messages
+
+        Get Customer Messages for all Customers
         """
         pass
 

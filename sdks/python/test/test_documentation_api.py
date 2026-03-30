@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,64 +27,64 @@ class TestDocumentationApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv1_4_0_get_bank_level_dynamic_resource_docs_obp(self) -> None:
-        """Test case for o_bpv1_4_0_get_bank_level_dynamic_resource_docs_obp
-
-        Get Bank Level Dynamic Resource Docs
-        """
-        pass
-
-    def test_o_bpv1_4_0_get_resource_docs_obp(self) -> None:
-        """Test case for o_bpv1_4_0_get_resource_docs_obp
-
-        Get Resource Docs
-        """
-        pass
-
-    def test_o_bpv1_4_0_get_resource_docs_open_api31(self) -> None:
-        """Test case for o_bpv1_4_0_get_resource_docs_open_api31
-
-        Get OpenAPI 3.1 documentation
-        """
-        pass
-
-    def test_o_bpv1_4_0_get_resource_docs_swagger(self) -> None:
-        """Test case for o_bpv1_4_0_get_resource_docs_swagger
-
-        Get Swagger documentation
-        """
-        pass
-
-    def test_o_bpv2_2_0_get_message_docs(self) -> None:
-        """Test case for o_bpv2_2_0_get_message_docs
-
-        Get Message Docs
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_api_glossary(self) -> None:
-        """Test case for o_bpv3_0_0_get_api_glossary
+    def test_get_api_glossary(self) -> None:
+        """Test case for get_api_glossary
 
         Get Glossary of the API
         """
         pass
 
-    def test_o_bpv3_1_0_get_message_docs_swagger(self) -> None:
-        """Test case for o_bpv3_1_0_get_message_docs_swagger
+    def test_get_bank_level_dynamic_resource_docs_obp(self) -> None:
+        """Test case for get_bank_level_dynamic_resource_docs_obp
 
-        Get Message Docs Swagger
+        Get Bank Level Dynamic Resource Docs
         """
         pass
 
-    def test_o_bpv6_0_0_get_message_docs_json_schema(self) -> None:
-        """Test case for o_bpv6_0_0_get_message_docs_json_schema
+    def test_get_message_docs(self) -> None:
+        """Test case for get_message_docs
+
+        Get Message Docs
+        """
+        pass
+
+    def test_get_message_docs_json_schema(self) -> None:
+        """Test case for get_message_docs_json_schema
 
         Get Message Docs as JSON Schema
         """
         pass
 
-    def test_o_bpv6_0_0_get_scanned_api_versions(self) -> None:
-        """Test case for o_bpv6_0_0_get_scanned_api_versions
+    def test_get_message_docs_swagger(self) -> None:
+        """Test case for get_message_docs_swagger
+
+        Get Message Docs Swagger
+        """
+        pass
+
+    def test_get_resource_docs_obp(self) -> None:
+        """Test case for get_resource_docs_obp
+
+        Get Resource Docs
+        """
+        pass
+
+    def test_get_resource_docs_open_api31(self) -> None:
+        """Test case for get_resource_docs_open_api31
+
+        Get OpenAPI 3.1 documentation
+        """
+        pass
+
+    def test_get_resource_docs_swagger(self) -> None:
+        """Test case for get_resource_docs_swagger
+
+        Get Swagger documentation
+        """
+        pass
+
+    def test_get_scanned_api_versions(self) -> None:
+        """Test case for get_scanned_api_versions
 
         Get Scanned API Versions
         """

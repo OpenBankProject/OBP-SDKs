@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,36 +27,36 @@ class TestBalanceApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv5_1_0_create_bank_account_balance(self) -> None:
-        """Test case for o_bpv5_1_0_create_bank_account_balance
+    def test_create_bank_account_balance(self) -> None:
+        """Test case for create_bank_account_balance
 
         Create Bank Account Balance
         """
         pass
 
-    def test_o_bpv5_1_0_delete_bank_account_balance(self) -> None:
-        """Test case for o_bpv5_1_0_delete_bank_account_balance
+    def test_delete_bank_account_balance(self) -> None:
+        """Test case for delete_bank_account_balance
 
         Delete Bank Account Balance
         """
         pass
 
-    def test_o_bpv5_1_0_get_all_bank_account_balances(self) -> None:
-        """Test case for o_bpv5_1_0_get_all_bank_account_balances
+    def test_get_all_bank_account_balances(self) -> None:
+        """Test case for get_all_bank_account_balances
 
         Get All Bank Account Balances
         """
         pass
 
-    def test_o_bpv5_1_0_get_bank_account_balance_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_get_bank_account_balance_by_id
+    def test_get_bank_account_balance_by_id(self) -> None:
+        """Test case for get_bank_account_balance_by_id
 
         Get Bank Account Balance By ID
         """
         pass
 
-    def test_o_bpv5_1_0_update_bank_account_balance(self) -> None:
-        """Test case for o_bpv5_1_0_update_bank_account_balance
+    def test_update_bank_account_balance(self) -> None:
+        """Test case for update_bank_account_balance
 
         Update Bank Account Balance
         """

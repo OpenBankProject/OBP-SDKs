@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,71 +27,71 @@ class TestDirectoryApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv5_1_0_create_consumer_dynamic_registration(self) -> None:
-        """Test case for o_bpv5_1_0_create_consumer_dynamic_registration
+    def test_create_consumer_dynamic_registration(self) -> None:
+        """Test case for create_consumer_dynamic_registration
 
         Create a Consumer(Dynamic Registration)
         """
         pass
 
-    def test_o_bpv5_1_0_create_regulated_entity(self) -> None:
-        """Test case for o_bpv5_1_0_create_regulated_entity
+    def test_create_regulated_entity(self) -> None:
+        """Test case for create_regulated_entity
 
         Create Regulated Entity
         """
         pass
 
-    def test_o_bpv5_1_0_create_regulated_entity_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_create_regulated_entity_attribute
+    def test_create_regulated_entity_attribute(self) -> None:
+        """Test case for create_regulated_entity_attribute
 
         Create Regulated Entity Attribute
         """
         pass
 
-    def test_o_bpv5_1_0_delete_regulated_entity(self) -> None:
-        """Test case for o_bpv5_1_0_delete_regulated_entity
+    def test_delete_regulated_entity(self) -> None:
+        """Test case for delete_regulated_entity
 
         Delete Regulated Entity
         """
         pass
 
-    def test_o_bpv5_1_0_delete_regulated_entity_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_delete_regulated_entity_attribute
+    def test_delete_regulated_entity_attribute(self) -> None:
+        """Test case for delete_regulated_entity_attribute
 
         Delete Regulated Entity Attribute
         """
         pass
 
-    def test_o_bpv5_1_0_get_all_regulated_entity_attributes(self) -> None:
-        """Test case for o_bpv5_1_0_get_all_regulated_entity_attributes
+    def test_get_all_regulated_entity_attributes(self) -> None:
+        """Test case for get_all_regulated_entity_attributes
 
         Get All Regulated Entity Attributes
         """
         pass
 
-    def test_o_bpv5_1_0_get_regulated_entity_attribute_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_get_regulated_entity_attribute_by_id
+    def test_get_regulated_entity_attribute_by_id(self) -> None:
+        """Test case for get_regulated_entity_attribute_by_id
 
         Get Regulated Entity Attribute By ID
         """
         pass
 
-    def test_o_bpv5_1_0_get_regulated_entity_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_get_regulated_entity_by_id
+    def test_get_regulated_entity_by_id(self) -> None:
+        """Test case for get_regulated_entity_by_id
 
         Get Regulated Entity
         """
         pass
 
-    def test_o_bpv5_1_0_regulated_entities(self) -> None:
-        """Test case for o_bpv5_1_0_regulated_entities
+    def test_regulated_entities(self) -> None:
+        """Test case for regulated_entities
 
         Get Regulated Entities
         """
         pass
 
-    def test_o_bpv5_1_0_update_regulated_entity_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_update_regulated_entity_attribute
+    def test_update_regulated_entity_attribute(self) -> None:
+        """Test case for update_regulated_entity_attribute
 
         Update Regulated Entity Attribute
         """

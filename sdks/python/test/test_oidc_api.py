@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,29 +27,29 @@ class TestOIDCApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv3_1_0_get_o_auth2_server_jwks_uris(self) -> None:
-        """Test case for o_bpv3_1_0_get_o_auth2_server_jwks_uris
+    def test_get_o_auth2_server_jwks_uris(self) -> None:
+        """Test case for get_o_auth2_server_jwks_uris
 
         Get JSON Web Key (JWK) URIs
         """
         pass
 
-    def test_o_bpv3_1_0_get_obp_connector_loopback(self) -> None:
-        """Test case for o_bpv3_1_0_get_obp_connector_loopback
+    def test_get_obp_connector_loopback(self) -> None:
+        """Test case for get_obp_connector_loopback
 
         Get Connector Status (Loopback)
         """
         pass
 
-    def test_o_bpv6_0_0_get_oidc_client(self) -> None:
-        """Test case for o_bpv6_0_0_get_oidc_client
+    def test_get_oidc_client(self) -> None:
+        """Test case for get_oidc_client
 
         Get OIDC Client
         """
         pass
 
-    def test_o_bpv6_0_0_verify_oidc_client(self) -> None:
-        """Test case for o_bpv6_0_0_verify_oidc_client
+    def test_verify_oidc_client(self) -> None:
+        """Test case for verify_oidc_client
 
         Verify OIDC Client
         """

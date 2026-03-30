@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,29 +27,29 @@ class TestCorporateCustomerApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv6_0_0_create_corporate_customer(self) -> None:
-        """Test case for o_bpv6_0_0_create_corporate_customer
+    def test_create_corporate_customer(self) -> None:
+        """Test case for create_corporate_customer
 
         Create Corporate Customer
         """
         pass
 
-    def test_o_bpv6_0_0_get_corporate_customer_by_customer_id(self) -> None:
-        """Test case for o_bpv6_0_0_get_corporate_customer_by_customer_id
+    def test_get_corporate_customer_by_customer_id(self) -> None:
+        """Test case for get_corporate_customer_by_customer_id
 
         Get Corporate Customer by CUSTOMER_ID
         """
         pass
 
-    def test_o_bpv6_0_0_get_corporate_customer_subsidiaries(self) -> None:
-        """Test case for o_bpv6_0_0_get_corporate_customer_subsidiaries
+    def test_get_corporate_customer_subsidiaries(self) -> None:
+        """Test case for get_corporate_customer_subsidiaries
 
         Get Corporate Customer Subsidiaries
         """
         pass
 
-    def test_o_bpv6_0_0_get_corporate_customers_at_one_bank(self) -> None:
-        """Test case for o_bpv6_0_0_get_corporate_customers_at_one_bank
+    def test_get_corporate_customers_at_one_bank(self) -> None:
+        """Test case for get_corporate_customers_at_one_bank
 
         Get Corporate Customers at Bank
         """

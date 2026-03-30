@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,78 +27,85 @@ class TestViewSystemApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv5_0_0_create_system_view(self) -> None:
-        """Test case for o_bpv5_0_0_create_system_view
-
-        Create System View
-        """
-        pass
-
-    def test_o_bpv5_0_0_delete_system_view(self) -> None:
-        """Test case for o_bpv5_0_0_delete_system_view
-
-        Delete System View
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_system_view(self) -> None:
-        """Test case for o_bpv5_0_0_get_system_view
-
-        Get System View
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_system_views_ids(self) -> None:
-        """Test case for o_bpv5_0_0_get_system_views_ids
-
-        Get Ids of System Views
-        """
-        pass
-
-    def test_o_bpv5_1_0_add_system_view_permission(self) -> None:
-        """Test case for o_bpv5_1_0_add_system_view_permission
+    def test_add_system_view_permission(self) -> None:
+        """Test case for add_system_view_permission
 
         Add Permission to a System View
         """
         pass
 
-    def test_o_bpv5_1_0_delete_system_view_permission(self) -> None:
-        """Test case for o_bpv5_1_0_delete_system_view_permission
+    def test_create_system_view(self) -> None:
+        """Test case for create_system_view
+
+        Create System View
+        """
+        pass
+
+    def test_delete_system_view(self) -> None:
+        """Test case for delete_system_view
+
+        Delete System View
+        """
+        pass
+
+    def test_delete_system_view_permission(self) -> None:
+        """Test case for delete_system_view_permission
 
         Delete Permission to a System View
         """
         pass
 
-    def test_o_bpv6_0_0_get_custom_views(self) -> None:
-        """Test case for o_bpv6_0_0_get_custom_views
+    def test_get_custom_view_by_id(self) -> None:
+        """Test case for get_custom_view_by_id
+
+        Get Custom View
+        """
+        pass
+
+    def test_get_custom_views(self) -> None:
+        """Test case for get_custom_views
 
         Get Custom Views
         """
         pass
 
-    def test_o_bpv6_0_0_get_system_view_by_id(self) -> None:
-        """Test case for o_bpv6_0_0_get_system_view_by_id
+    def test_get_system_view(self) -> None:
+        """Test case for get_system_view
 
         Get System View
         """
         pass
 
-    def test_o_bpv6_0_0_get_system_views(self) -> None:
-        """Test case for o_bpv6_0_0_get_system_views
+    def test_get_system_view_by_id(self) -> None:
+        """Test case for get_system_view_by_id
+
+        Get System View
+        """
+        pass
+
+    def test_get_system_views(self) -> None:
+        """Test case for get_system_views
 
         Get System Views
         """
         pass
 
-    def test_o_bpv6_0_0_get_view_permissions(self) -> None:
-        """Test case for o_bpv6_0_0_get_view_permissions
+    def test_get_system_views_ids(self) -> None:
+        """Test case for get_system_views_ids
+
+        Get Ids of System Views
+        """
+        pass
+
+    def test_get_view_permissions(self) -> None:
+        """Test case for get_view_permissions
 
         Get View Permissions
         """
         pass
 
-    def test_o_bpv6_0_0_update_system_view(self) -> None:
-        """Test case for o_bpv6_0_0_update_system_view
+    def test_update_system_view(self) -> None:
+        """Test case for update_system_view
 
         Update System View
         """

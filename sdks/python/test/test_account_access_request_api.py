@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,43 +27,43 @@ class TestAccountAccessRequestApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv6_0_0_approve_account_access_request(self) -> None:
-        """Test case for o_bpv6_0_0_approve_account_access_request
+    def test_approve_account_access_request(self) -> None:
+        """Test case for approve_account_access_request
 
         Approve Account Access Request
         """
         pass
 
-    def test_o_bpv6_0_0_create_account_access_request(self) -> None:
-        """Test case for o_bpv6_0_0_create_account_access_request
+    def test_create_account_access_request(self) -> None:
+        """Test case for create_account_access_request
 
         Create Account Access Request
         """
         pass
 
-    def test_o_bpv6_0_0_get_account_access_request_by_id(self) -> None:
-        """Test case for o_bpv6_0_0_get_account_access_request_by_id
+    def test_get_account_access_request_by_id(self) -> None:
+        """Test case for get_account_access_request_by_id
 
         Get Account Access Request by Id
         """
         pass
 
-    def test_o_bpv6_0_0_get_account_access_requests_for_account(self) -> None:
-        """Test case for o_bpv6_0_0_get_account_access_requests_for_account
+    def test_get_account_access_requests_for_account(self) -> None:
+        """Test case for get_account_access_requests_for_account
 
         Get Account Access Requests for Account
         """
         pass
 
-    def test_o_bpv6_0_0_get_my_account_access_requests(self) -> None:
-        """Test case for o_bpv6_0_0_get_my_account_access_requests
+    def test_get_my_account_access_requests(self) -> None:
+        """Test case for get_my_account_access_requests
 
         Get My Account Access Requests
         """
         pass
 
-    def test_o_bpv6_0_0_reject_account_access_request(self) -> None:
-        """Test case for o_bpv6_0_0_reject_account_access_request
+    def test_reject_account_access_request(self) -> None:
+        """Test case for reject_account_access_request
 
         Reject Account Access Request
         """

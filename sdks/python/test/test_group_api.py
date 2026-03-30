@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,64 +27,64 @@ class TestGroupApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv6_0_0_add_user_to_group(self) -> None:
-        """Test case for o_bpv6_0_0_add_user_to_group
+    def test_add_user_to_group(self) -> None:
+        """Test case for add_user_to_group
 
         Grant User Membership to Group Entitlements
         """
         pass
 
-    def test_o_bpv6_0_0_create_group(self) -> None:
-        """Test case for o_bpv6_0_0_create_group
+    def test_create_group(self) -> None:
+        """Test case for create_group
 
         Create Group
         """
         pass
 
-    def test_o_bpv6_0_0_delete_group(self) -> None:
-        """Test case for o_bpv6_0_0_delete_group
+    def test_delete_group(self) -> None:
+        """Test case for delete_group
 
         Delete Group
         """
         pass
 
-    def test_o_bpv6_0_0_get_group(self) -> None:
-        """Test case for o_bpv6_0_0_get_group
+    def test_get_group(self) -> None:
+        """Test case for get_group
 
         Get Group
         """
         pass
 
-    def test_o_bpv6_0_0_get_group_entitlements(self) -> None:
-        """Test case for o_bpv6_0_0_get_group_entitlements
+    def test_get_group_entitlements(self) -> None:
+        """Test case for get_group_entitlements
 
         Get Group Entitlements
         """
         pass
 
-    def test_o_bpv6_0_0_get_groups(self) -> None:
-        """Test case for o_bpv6_0_0_get_groups
+    def test_get_groups(self) -> None:
+        """Test case for get_groups
 
         Get Groups
         """
         pass
 
-    def test_o_bpv6_0_0_get_user_group_memberships(self) -> None:
-        """Test case for o_bpv6_0_0_get_user_group_memberships
+    def test_get_user_group_memberships(self) -> None:
+        """Test case for get_user_group_memberships
 
         Get User's Group Memberships
         """
         pass
 
-    def test_o_bpv6_0_0_remove_user_from_group(self) -> None:
-        """Test case for o_bpv6_0_0_remove_user_from_group
+    def test_remove_user_from_group(self) -> None:
+        """Test case for remove_user_from_group
 
         Remove User from Group
         """
         pass
 
-    def test_o_bpv6_0_0_update_group(self) -> None:
-        """Test case for o_bpv6_0_0_update_group
+    def test_update_group(self) -> None:
+        """Test case for update_group
 
         Update Group
         """

@@ -1,17 +1,17 @@
 # obp_python.OAuthApi
 
-All URIs are relative to *https://apisandbox.openbankproject.com*
+All URIs are relative to *http://127.0.0.1:8080*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**o_bpv3_1_0_get_o_auth2_server_jwks_uris**](OAuthApi.md#o_bpv3_1_0_get_o_auth2_server_jwks_uris) | **GET** /obp/v3.1.0/jwks-uris | Get JSON Web Key (JWK) URIs
-[**o_bpv3_1_0_get_obp_connector_loopback**](OAuthApi.md#o_bpv3_1_0_get_obp_connector_loopback) | **GET** /obp/v3.1.0/connector/loopback | Get Connector Status (Loopback)
-[**o_bpv6_0_0_get_oidc_client**](OAuthApi.md#o_bpv6_0_0_get_oidc_client) | **GET** /obp/v6.0.0/oidc/clients/{clientid} | Get OIDC Client
-[**o_bpv6_0_0_verify_oidc_client**](OAuthApi.md#o_bpv6_0_0_verify_oidc_client) | **POST** /obp/v6.0.0/oidc/clients/verify | Verify OIDC Client
+[**get_o_auth2_server_jwks_uris**](OAuthApi.md#get_o_auth2_server_jwks_uris) | **GET** /obp/v3.1.0/jwks-uris | Get JSON Web Key (JWK) URIs
+[**get_obp_connector_loopback**](OAuthApi.md#get_obp_connector_loopback) | **GET** /obp/v3.1.0/connector/loopback | Get Connector Status (Loopback)
+[**get_oidc_client**](OAuthApi.md#get_oidc_client) | **GET** /obp/v6.0.0/oidc/clients/{clientid} | Get OIDC Client
+[**verify_oidc_client**](OAuthApi.md#verify_oidc_client) | **POST** /obp/v6.0.0/oidc/clients/verify | Verify OIDC Client
 
 
-# **o_bpv3_1_0_get_o_auth2_server_jwks_uris**
-> OBPv310GetOAuth2ServerJWKsURIs200Response o_bpv3_1_0_get_o_auth2_server_jwks_uris()
+# **get_o_auth2_server_jwks_uris**
+> GetOAuth2ServerJWKsURIs200Response get_o_auth2_server_jwks_uris()
 
 Get JSON Web Key (JWK) URIs
 
@@ -28,14 +28,14 @@ It is required by client applications to validate ID tokens, self-contained acce
 
 ```python
 import obp_python
-from obp_python.models.obpv310_get_o_auth2_server_jwks_uris200_response import OBPv310GetOAuth2ServerJWKsURIs200Response
+from obp_python.models.get_o_auth2_server_jwks_uris200_response import GetOAuth2ServerJWKsURIs200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 
@@ -46,11 +46,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get JSON Web Key (JWK) URIs
-        api_response = api_instance.o_bpv3_1_0_get_o_auth2_server_jwks_uris()
-        print("The response of OAuthApi->o_bpv3_1_0_get_o_auth2_server_jwks_uris:\n")
+        api_response = api_instance.get_o_auth2_server_jwks_uris()
+        print("The response of OAuthApi->get_o_auth2_server_jwks_uris:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling OAuthApi->o_bpv3_1_0_get_o_auth2_server_jwks_uris: %s\n" % e)
+        print("Exception when calling OAuthApi->get_o_auth2_server_jwks_uris: %s\n" % e)
 ```
 
 
@@ -61,7 +61,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**OBPv310GetOAuth2ServerJWKsURIs200Response**](OBPv310GetOAuth2ServerJWKsURIs200Response.md)
+[**GetOAuth2ServerJWKsURIs200Response**](GetOAuth2ServerJWKsURIs200Response.md)
 
 ### Authorization
 
@@ -81,8 +81,8 @@ No authorization required
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv3_1_0_get_obp_connector_loopback**
-> OBPv310GetObpConnectorLoopback200Response o_bpv3_1_0_get_obp_connector_loopback()
+# **get_obp_connector_loopback**
+> GetObpConnectorLoopback200Response get_obp_connector_loopback()
 
 Get Connector Status (Loopback)
 
@@ -102,14 +102,14 @@ Get Connector Status (Loopback)
 
 ```python
 import obp_python
-from obp_python.models.obpv310_get_obp_connector_loopback200_response import OBPv310GetObpConnectorLoopback200Response
+from obp_python.models.get_obp_connector_loopback200_response import GetObpConnectorLoopback200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -138,11 +138,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get Connector Status (Loopback)
-        api_response = api_instance.o_bpv3_1_0_get_obp_connector_loopback()
-        print("The response of OAuthApi->o_bpv3_1_0_get_obp_connector_loopback:\n")
+        api_response = api_instance.get_obp_connector_loopback()
+        print("The response of OAuthApi->get_obp_connector_loopback:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling OAuthApi->o_bpv3_1_0_get_obp_connector_loopback: %s\n" % e)
+        print("Exception when calling OAuthApi->get_obp_connector_loopback: %s\n" % e)
 ```
 
 
@@ -153,7 +153,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**OBPv310GetObpConnectorLoopback200Response**](OBPv310GetObpConnectorLoopback200Response.md)
+[**GetObpConnectorLoopback200Response**](GetObpConnectorLoopback200Response.md)
 
 ### Authorization
 
@@ -173,8 +173,8 @@ This endpoint does not need any parameter.
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv6_0_0_get_oidc_client**
-> OBPv600GetOidcClient200Response o_bpv6_0_0_get_oidc_client(clientid)
+# **get_oidc_client**
+> GetOidcClient200Response get_oidc_client(clientid)
 
 Get OIDC Client
 
@@ -182,6 +182,12 @@ Get OIDC Client
 <p>Returns client information including name, consumer_id, redirect_uris, and enabled status.<br />
 This endpoint does not verify the client secret - use POST /oidc/clients/verify for authentication.</p>
 <p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
+<p>This endpoint supports <strong>User OR Application</strong> authentication. You can authenticate either as a logged-in User (with Entitlements) or as an Application using a Consumer Key (with Scopes).<br />
+See [here](/glossary#API.Endpoint Auth Modes) for more information.</p>
+<p>This endpoint supports <strong>User OR Application</strong> authentication. You can authenticate either as a logged-in User (with Entitlements) or as an Application using a Consumer Key (with Scopes).<br />
+See [here](/glossary#API.Endpoint Auth Modes) for more information.</p>
+<p>This endpoint supports <strong>User OR Application</strong> authentication. You can authenticate either as a logged-in User (with Entitlements) or as an Application using a Consumer Key (with Scopes).<br />
+See [here](/glossary#API.Endpoint Auth Modes) for more information.</p>
 <p><strong>URL Parameters:</strong></p>
 <p><a href="/glossary#">CLIENT_ID</a>: CLIENT_ID</p>
 <p><strong>JSON response body fields:</strong></p>
@@ -200,14 +206,14 @@ This endpoint does not verify the client secret - use POST /oidc/clients/verify 
 
 ```python
 import obp_python
-from obp_python.models.obpv600_get_oidc_client200_response import OBPv600GetOidcClient200Response
+from obp_python.models.get_oidc_client200_response import GetOidcClient200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -237,11 +243,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get OIDC Client
-        api_response = api_instance.o_bpv6_0_0_get_oidc_client(clientid)
-        print("The response of OAuthApi->o_bpv6_0_0_get_oidc_client:\n")
+        api_response = api_instance.get_oidc_client(clientid)
+        print("The response of OAuthApi->get_oidc_client:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling OAuthApi->o_bpv6_0_0_get_oidc_client: %s\n" % e)
+        print("Exception when calling OAuthApi->get_oidc_client: %s\n" % e)
 ```
 
 
@@ -255,7 +261,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**OBPv600GetOidcClient200Response**](OBPv600GetOidcClient200Response.md)
+[**GetOidcClient200Response**](GetOidcClient200Response.md)
 
 ### Authorization
 
@@ -275,8 +281,8 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv6_0_0_verify_oidc_client**
-> OBPv600VerifyOidcClient200Response o_bpv6_0_0_verify_oidc_client(obpv600_verify_oidc_client_request)
+# **verify_oidc_client**
+> VerifyOidcClient200Response verify_oidc_client(verify_oidc_client_request)
 
 Verify OIDC Client
 
@@ -284,6 +290,12 @@ Verify OIDC Client
 <p>Returns <code>valid: true</code> if the client_id and client_secret match an active consumer.<br />
 Also returns the consumer_id and redirect_uris for use by the OIDC provider.</p>
 <p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
+<p>This endpoint supports <strong>User OR Application</strong> authentication. You can authenticate either as a logged-in User (with Entitlements) or as an Application using a Consumer Key (with Scopes).<br />
+See [here](/glossary#API.Endpoint Auth Modes) for more information.</p>
+<p>This endpoint supports <strong>User OR Application</strong> authentication. You can authenticate either as a logged-in User (with Entitlements) or as an Application using a Consumer Key (with Scopes).<br />
+See [here](/glossary#API.Endpoint Auth Modes) for more information.</p>
+<p>This endpoint supports <strong>User OR Application</strong> authentication. You can authenticate either as a logged-in User (with Entitlements) or as an Application using a Consumer Key (with Scopes).<br />
+See [here](/glossary#API.Endpoint Auth Modes) for more information.</p>
 <p><strong>JSON request body fields:</strong></p>
 <p><a href="/glossary#"><strong>client_id</strong></a>: client_id</p>
 <p><a href="/glossary#"><strong>client_secret</strong></a>: client_secret</p>
@@ -302,15 +314,15 @@ Also returns the consumer_id and redirect_uris for use by the OIDC provider.</p>
 
 ```python
 import obp_python
-from obp_python.models.obpv600_verify_oidc_client200_response import OBPv600VerifyOidcClient200Response
-from obp_python.models.obpv600_verify_oidc_client_request import OBPv600VerifyOidcClientRequest
+from obp_python.models.verify_oidc_client200_response import VerifyOidcClient200Response
+from obp_python.models.verify_oidc_client_request import VerifyOidcClientRequest
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -336,15 +348,15 @@ configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
 with obp_python.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = obp_python.OAuthApi(api_client)
-    obpv600_verify_oidc_client_request = {"type":"object","properties":{"client_id":{"type":"string"},"client_secret":{"type":"string"}}} # OBPv600VerifyOidcClientRequest | Request body
+    verify_oidc_client_request = {"type":"object","properties":{"client_id":{"type":"string"},"client_secret":{"type":"string"}}} # VerifyOidcClientRequest | Request body
 
     try:
         # Verify OIDC Client
-        api_response = api_instance.o_bpv6_0_0_verify_oidc_client(obpv600_verify_oidc_client_request)
-        print("The response of OAuthApi->o_bpv6_0_0_verify_oidc_client:\n")
+        api_response = api_instance.verify_oidc_client(verify_oidc_client_request)
+        print("The response of OAuthApi->verify_oidc_client:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling OAuthApi->o_bpv6_0_0_verify_oidc_client: %s\n" % e)
+        print("Exception when calling OAuthApi->verify_oidc_client: %s\n" % e)
 ```
 
 
@@ -354,11 +366,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **obpv600_verify_oidc_client_request** | [**OBPv600VerifyOidcClientRequest**](OBPv600VerifyOidcClientRequest.md)| Request body | 
+ **verify_oidc_client_request** | [**VerifyOidcClientRequest**](VerifyOidcClientRequest.md)| Request body | 
 
 ### Return type
 
-[**OBPv600VerifyOidcClient200Response**](OBPv600VerifyOidcClient200Response.md)
+[**VerifyOidcClient200Response**](VerifyOidcClient200Response.md)
 
 ### Authorization
 

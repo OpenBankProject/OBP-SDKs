@@ -1,17 +1,17 @@
 # obp_python.AccountApplicationApi
 
-All URIs are relative to *https://apisandbox.openbankproject.com*
+All URIs are relative to *http://127.0.0.1:8080*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**o_bpv3_1_0_create_account_application**](AccountApplicationApi.md#o_bpv3_1_0_create_account_application) | **POST** /obp/v3.1.0/banks/{bankid}/account-applications | Create Account Application
-[**o_bpv3_1_0_get_account_application**](AccountApplicationApi.md#o_bpv3_1_0_get_account_application) | **GET** /obp/v3.1.0/banks/{bankid}/account-applications/{accountapplicationid} | Get Account Application by Id
-[**o_bpv3_1_0_get_account_applications**](AccountApplicationApi.md#o_bpv3_1_0_get_account_applications) | **GET** /obp/v3.1.0/banks/{bankid}/account-applications | Get Account Applications
-[**o_bpv3_1_0_update_account_application_status**](AccountApplicationApi.md#o_bpv3_1_0_update_account_application_status) | **PUT** /obp/v3.1.0/banks/{bankid}/account-applications/{accountapplicationid} | Update Account Application Status
+[**create_account_application**](AccountApplicationApi.md#create_account_application) | **POST** /obp/v3.1.0/banks/{bankid}/account-applications | Create Account Application
+[**get_account_application**](AccountApplicationApi.md#get_account_application) | **GET** /obp/v3.1.0/banks/{bankid}/account-applications/{accountapplicationid} | Get Account Application by Id
+[**get_account_applications**](AccountApplicationApi.md#get_account_applications) | **GET** /obp/v3.1.0/banks/{bankid}/account-applications | Get Account Applications
+[**update_account_application_status**](AccountApplicationApi.md#update_account_application_status) | **PUT** /obp/v3.1.0/banks/{bankid}/account-applications/{accountapplicationid} | Update Account Application Status
 
 
-# **o_bpv3_1_0_create_account_application**
-> OBPv310GetAccountApplications200ResponsePropertiesAccountApplicationsItems o_bpv3_1_0_create_account_application(bankid, obpv310_create_account_application_request)
+# **create_account_application**
+> GetAccountApplications200ResponseAccountApplicationsInner create_account_application(bankid, create_account_application_request)
 
 Create Account Application
 
@@ -37,12 +37,12 @@ Create Account Application
 <p><a href="/glossary#"><strong>date_of_birth</strong></a>: 2018-03-09</p>
 <p><a href="/glossary#"><strong>dependants</strong></a>: 1</p>
 <p><a href="/glossary#dob_of_dependants"><strong>dob_of_dependants</strong></a>: [2019-09-08, 2017-07-12]</p>
-<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#x6d;&#97;&#105;&#108;&#x74;&#111;&#x3a;f&#101;&#x6c;&#x69;x&#x73;m&#x69;&#116;&#x68;@&#x65;xam&#x70;&#x6c;e&#46;c&#x6f;&#x6d;">&#x66;&#101;&#x6c;&#105;&#x78;&#x73;&#109;&#x69;&#116;&#x68;&#64;&#x65;&#x78;&#x61;m&#112;&#108;&#x65;&#46;&#x63;&#x6f;&#x6d;</a></p>
+<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#x6d;&#97;&#x69;&#x6c;&#x74;o&#x3a;&#x66;&#101;&#x6c;i&#120;&#115;&#109;&#105;&#x74;&#104;&#64;&#x65;&#x78;&#x61;m&#x70;&#108;&#101;&#46;&#99;&#x6f;&#109;">f&#x65;&#x6c;ix&#x73;&#x6d;i&#x74;&#x68;@&#101;&#120;&#97;&#109;&#112;&#x6c;&#101;&#46;&#99;&#111;&#109;</a></p>
 <p><a href="/glossary#"><strong>employment_status</strong></a>: worker</p>
 <p><a href="/glossary#face_image"><strong>face_image</strong></a>:</p>
 <p><a href="/glossary#"><strong>highest_education_attained</strong></a>: Master</p>
 <p><a href="/glossary#"><strong>kyc_status</strong></a>: false</p>
-<p><a href="/glossary#last_ok_date"><strong>last_ok_date</strong></a>: 2025-03-16T19:25:55.523Z</p>
+<p><a href="/glossary#last_ok_date"><strong>last_ok_date</strong></a>: 2025-03-25T12:16:23.885Z</p>
 <p><a href="/glossary#"><strong>legal_name</strong></a>: Eveline Tripman</p>
 <p><a href="/glossary#mobile_phone_number"><strong>mobile_phone_number</strong></a>: +49 30 901820</p>
 <p><a href="/glossary#"><strong>name_suffix</strong></a>: Sr</p>
@@ -70,15 +70,15 @@ Create Account Application
 
 ```python
 import obp_python
-from obp_python.models.obpv310_create_account_application_request import OBPv310CreateAccountApplicationRequest
-from obp_python.models.obpv310_get_account_applications200_response_properties_account_applications_items import OBPv310GetAccountApplications200ResponsePropertiesAccountApplicationsItems
+from obp_python.models.create_account_application_request import CreateAccountApplicationRequest
+from obp_python.models.get_account_applications200_response_account_applications_inner import GetAccountApplications200ResponseAccountApplicationsInner
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -105,15 +105,15 @@ with obp_python.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = obp_python.AccountApplicationApi(api_client)
     bankid = 'bankid_example' # str | The BANKID identifier
-    obpv310_create_account_application_request = {"type":"object","properties":{"user_id":{"type":"string"},"product_code":{"type":"string"},"customer_id":{"type":"string"}}} # OBPv310CreateAccountApplicationRequest | Request body
+    create_account_application_request = {"type":"object","properties":{"user_id":{"type":"string"},"product_code":{"type":"string"},"customer_id":{"type":"string"}}} # CreateAccountApplicationRequest | Request body
 
     try:
         # Create Account Application
-        api_response = api_instance.o_bpv3_1_0_create_account_application(bankid, obpv310_create_account_application_request)
-        print("The response of AccountApplicationApi->o_bpv3_1_0_create_account_application:\n")
+        api_response = api_instance.create_account_application(bankid, create_account_application_request)
+        print("The response of AccountApplicationApi->create_account_application:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling AccountApplicationApi->o_bpv3_1_0_create_account_application: %s\n" % e)
+        print("Exception when calling AccountApplicationApi->create_account_application: %s\n" % e)
 ```
 
 
@@ -124,11 +124,11 @@ with obp_python.ApiClient(configuration) as api_client:
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **bankid** | **str**| The BANKID identifier | 
- **obpv310_create_account_application_request** | [**OBPv310CreateAccountApplicationRequest**](OBPv310CreateAccountApplicationRequest.md)| Request body | 
+ **create_account_application_request** | [**CreateAccountApplicationRequest**](CreateAccountApplicationRequest.md)| Request body | 
 
 ### Return type
 
-[**OBPv310GetAccountApplications200ResponsePropertiesAccountApplicationsItems**](OBPv310GetAccountApplications200ResponsePropertiesAccountApplicationsItems.md)
+[**GetAccountApplications200ResponseAccountApplicationsInner**](GetAccountApplications200ResponseAccountApplicationsInner.md)
 
 ### Authorization
 
@@ -148,8 +148,8 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv3_1_0_get_account_application**
-> OBPv310GetAccountApplications200ResponsePropertiesAccountApplicationsItems o_bpv3_1_0_get_account_application(bankid, accountapplicationid)
+# **get_account_application**
+> GetAccountApplications200ResponseAccountApplicationsInner get_account_application(bankid, accountapplicationid)
 
 Get Account Application by Id
 
@@ -172,12 +172,12 @@ Get Account Application by Id
 <p><a href="/glossary#"><strong>date_of_birth</strong></a>: 2018-03-09</p>
 <p><a href="/glossary#"><strong>dependants</strong></a>: 1</p>
 <p><a href="/glossary#dob_of_dependants"><strong>dob_of_dependants</strong></a>: [2019-09-08, 2017-07-12]</p>
-<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#109;&#97;&#x69;&#x6c;t&#x6f;:&#x66;&#x65;&#x6c;&#x69;x&#115;m&#x69;t&#104;@&#x65;&#x78;&#x61;&#x6d;&#112;le&#x2e;c&#x6f;m">f&#x65;&#x6c;&#105;x&#x73;&#109;&#x69;t&#104;&#64;e&#x78;&#97;&#x6d;&#112;&#x6c;&#x65;&#x2e;co&#x6d;</a></p>
+<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#x6d;&#97;&#x69;lto:&#x66;e&#108;&#105;&#x78;&#x73;&#109;&#x69;&#116;&#104;@&#x65;&#120;&#x61;m&#112;&#108;&#101;.&#x63;o&#x6d;">&#x66;&#x65;&#108;i&#x78;&#x73;&#109;&#105;&#116;&#104;&#x40;&#101;&#x78;&#97;&#109;&#x70;l&#x65;&#x2e;&#99;&#x6f;&#x6d;</a></p>
 <p><a href="/glossary#"><strong>employment_status</strong></a>: worker</p>
 <p><a href="/glossary#face_image"><strong>face_image</strong></a>:</p>
 <p><a href="/glossary#"><strong>highest_education_attained</strong></a>: Master</p>
 <p><a href="/glossary#"><strong>kyc_status</strong></a>: false</p>
-<p><a href="/glossary#last_ok_date"><strong>last_ok_date</strong></a>: 2025-03-16T19:25:55.523Z</p>
+<p><a href="/glossary#last_ok_date"><strong>last_ok_date</strong></a>: 2025-03-25T12:16:23.885Z</p>
 <p><a href="/glossary#"><strong>legal_name</strong></a>: Eveline Tripman</p>
 <p><a href="/glossary#mobile_phone_number"><strong>mobile_phone_number</strong></a>: +49 30 901820</p>
 <p><a href="/glossary#"><strong>name_suffix</strong></a>: Sr</p>
@@ -205,14 +205,14 @@ Get Account Application by Id
 
 ```python
 import obp_python
-from obp_python.models.obpv310_get_account_applications200_response_properties_account_applications_items import OBPv310GetAccountApplications200ResponsePropertiesAccountApplicationsItems
+from obp_python.models.get_account_applications200_response_account_applications_inner import GetAccountApplications200ResponseAccountApplicationsInner
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -243,11 +243,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get Account Application by Id
-        api_response = api_instance.o_bpv3_1_0_get_account_application(bankid, accountapplicationid)
-        print("The response of AccountApplicationApi->o_bpv3_1_0_get_account_application:\n")
+        api_response = api_instance.get_account_application(bankid, accountapplicationid)
+        print("The response of AccountApplicationApi->get_account_application:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling AccountApplicationApi->o_bpv3_1_0_get_account_application: %s\n" % e)
+        print("Exception when calling AccountApplicationApi->get_account_application: %s\n" % e)
 ```
 
 
@@ -262,7 +262,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**OBPv310GetAccountApplications200ResponsePropertiesAccountApplicationsItems**](OBPv310GetAccountApplications200ResponsePropertiesAccountApplicationsItems.md)
+[**GetAccountApplications200ResponseAccountApplicationsInner**](GetAccountApplications200ResponseAccountApplicationsInner.md)
 
 ### Authorization
 
@@ -282,8 +282,8 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv3_1_0_get_account_applications**
-> OBPv310GetAccountApplications200Response o_bpv3_1_0_get_account_applications(bankid)
+# **get_account_applications**
+> GetAccountApplications200Response get_account_applications(bankid)
 
 Get Account Applications
 
@@ -306,12 +306,12 @@ Get Account Applications
 <p><a href="/glossary#"><strong>date_of_birth</strong></a>: 2018-03-09</p>
 <p><a href="/glossary#"><strong>dependants</strong></a>: 1</p>
 <p><a href="/glossary#dob_of_dependants"><strong>dob_of_dependants</strong></a>: [2019-09-08, 2017-07-12]</p>
-<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#x6d;a&#105;&#108;&#x74;&#x6f;&#x3a;&#102;&#x65;&#x6c;i&#x78;&#x73;&#x6d;&#x69;&#x74;&#x68;&#x40;&#x65;&#120;am&#x70;&#x6c;&#101;&#46;&#99;&#x6f;&#109;">&#102;&#101;&#108;&#105;&#120;s&#109;&#x69;&#x74;h@&#101;x&#x61;&#x6d;&#112;&#x6c;&#101;&#x2e;c&#111;m</a></p>
+<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#x6d;a&#x69;&#108;&#x74;&#111;&#58;&#102;&#x65;&#x6c;i&#120;&#115;m&#x69;t&#x68;@&#x65;&#x78;a&#109;p&#108;&#101;.&#99;o&#x6d;">&#102;&#x65;&#108;i&#120;&#115;&#109;&#105;t&#x68;&#64;exa&#x6d;&#x70;l&#101;&#46;&#x63;&#111;&#x6d;</a></p>
 <p><a href="/glossary#"><strong>employment_status</strong></a>: worker</p>
 <p><a href="/glossary#face_image"><strong>face_image</strong></a>:</p>
 <p><a href="/glossary#"><strong>highest_education_attained</strong></a>: Master</p>
 <p><a href="/glossary#"><strong>kyc_status</strong></a>: false</p>
-<p><a href="/glossary#last_ok_date"><strong>last_ok_date</strong></a>: 2025-03-16T19:25:55.523Z</p>
+<p><a href="/glossary#last_ok_date"><strong>last_ok_date</strong></a>: 2025-03-25T12:16:23.885Z</p>
 <p><a href="/glossary#"><strong>legal_name</strong></a>: Eveline Tripman</p>
 <p><a href="/glossary#mobile_phone_number"><strong>mobile_phone_number</strong></a>: +49 30 901820</p>
 <p><a href="/glossary#"><strong>name_suffix</strong></a>: Sr</p>
@@ -339,14 +339,14 @@ Get Account Applications
 
 ```python
 import obp_python
-from obp_python.models.obpv310_get_account_applications200_response import OBPv310GetAccountApplications200Response
+from obp_python.models.get_account_applications200_response import GetAccountApplications200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -376,11 +376,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get Account Applications
-        api_response = api_instance.o_bpv3_1_0_get_account_applications(bankid)
-        print("The response of AccountApplicationApi->o_bpv3_1_0_get_account_applications:\n")
+        api_response = api_instance.get_account_applications(bankid)
+        print("The response of AccountApplicationApi->get_account_applications:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling AccountApplicationApi->o_bpv3_1_0_get_account_applications: %s\n" % e)
+        print("Exception when calling AccountApplicationApi->get_account_applications: %s\n" % e)
 ```
 
 
@@ -394,7 +394,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**OBPv310GetAccountApplications200Response**](OBPv310GetAccountApplications200Response.md)
+[**GetAccountApplications200Response**](GetAccountApplications200Response.md)
 
 ### Authorization
 
@@ -414,8 +414,8 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv3_1_0_update_account_application_status**
-> OBPv310GetAccountApplications200ResponsePropertiesAccountApplicationsItems o_bpv3_1_0_update_account_application_status(bankid, accountapplicationid, obpv510_update_transaction_request_status_request)
+# **update_account_application_status**
+> GetAccountApplications200ResponseAccountApplicationsInner update_account_application_status(bankid, accountapplicationid, update_transaction_request_status_request)
 
 Update Account Application Status
 
@@ -438,12 +438,12 @@ Update Account Application Status
 <p><a href="/glossary#"><strong>date_of_birth</strong></a>: 2018-03-09</p>
 <p><a href="/glossary#"><strong>dependants</strong></a>: 1</p>
 <p><a href="/glossary#dob_of_dependants"><strong>dob_of_dependants</strong></a>: [2019-09-08, 2017-07-12]</p>
-<p><a href="/glossary#"><strong>email</strong></a>: <a href="m&#x61;&#x69;l&#x74;o&#58;&#102;el&#x69;&#x78;&#115;&#109;i&#x74;&#x68;&#64;&#x65;&#120;&#x61;&#109;&#x70;l&#x65;.&#x63;&#111;m">f&#101;&#108;&#x69;&#120;s&#x6d;&#105;&#116;&#104;@&#x65;&#x78;a&#x6d;&#x70;&#108;e&#46;&#x63;&#x6f;&#109;</a></p>
+<p><a href="/glossary#"><strong>email</strong></a>: <a href="m&#97;&#x69;&#108;&#116;&#x6f;&#58;&#102;&#x65;&#108;&#105;&#x78;&#115;&#x6d;&#105;&#x74;&#104;&#x40;&#x65;&#x78;a&#x6d;&#x70;le.&#x63;&#x6f;&#x6d;">&#x66;&#101;&#108;&#105;&#x78;&#115;&#109;&#105;&#116;h&#64;&#x65;&#x78;a&#x6d;&#x70;&#108;&#x65;&#46;&#99;o&#109;</a></p>
 <p><a href="/glossary#"><strong>employment_status</strong></a>: worker</p>
 <p><a href="/glossary#face_image"><strong>face_image</strong></a>:</p>
 <p><a href="/glossary#"><strong>highest_education_attained</strong></a>: Master</p>
 <p><a href="/glossary#"><strong>kyc_status</strong></a>: false</p>
-<p><a href="/glossary#last_ok_date"><strong>last_ok_date</strong></a>: 2025-03-16T19:25:55.523Z</p>
+<p><a href="/glossary#last_ok_date"><strong>last_ok_date</strong></a>: 2025-03-25T12:16:23.885Z</p>
 <p><a href="/glossary#"><strong>legal_name</strong></a>: Eveline Tripman</p>
 <p><a href="/glossary#mobile_phone_number"><strong>mobile_phone_number</strong></a>: +49 30 901820</p>
 <p><a href="/glossary#"><strong>name_suffix</strong></a>: Sr</p>
@@ -471,15 +471,15 @@ Update Account Application Status
 
 ```python
 import obp_python
-from obp_python.models.obpv310_get_account_applications200_response_properties_account_applications_items import OBPv310GetAccountApplications200ResponsePropertiesAccountApplicationsItems
-from obp_python.models.obpv510_update_transaction_request_status_request import OBPv510UpdateTransactionRequestStatusRequest
+from obp_python.models.get_account_applications200_response_account_applications_inner import GetAccountApplications200ResponseAccountApplicationsInner
+from obp_python.models.update_transaction_request_status_request import UpdateTransactionRequestStatusRequest
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -507,15 +507,15 @@ with obp_python.ApiClient(configuration) as api_client:
     api_instance = obp_python.AccountApplicationApi(api_client)
     bankid = 'bankid_example' # str | The BANKID identifier
     accountapplicationid = 'accountapplicationid_example' # str | The ACCOUNTAPPLICATIONID identifier
-    obpv510_update_transaction_request_status_request = {type=object, properties={status={type=string}}} # OBPv510UpdateTransactionRequestStatusRequest | Request body
+    update_transaction_request_status_request = {type=object, properties={status={type=string}}} # UpdateTransactionRequestStatusRequest | Request body
 
     try:
         # Update Account Application Status
-        api_response = api_instance.o_bpv3_1_0_update_account_application_status(bankid, accountapplicationid, obpv510_update_transaction_request_status_request)
-        print("The response of AccountApplicationApi->o_bpv3_1_0_update_account_application_status:\n")
+        api_response = api_instance.update_account_application_status(bankid, accountapplicationid, update_transaction_request_status_request)
+        print("The response of AccountApplicationApi->update_account_application_status:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling AccountApplicationApi->o_bpv3_1_0_update_account_application_status: %s\n" % e)
+        print("Exception when calling AccountApplicationApi->update_account_application_status: %s\n" % e)
 ```
 
 
@@ -527,11 +527,11 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **bankid** | **str**| The BANKID identifier | 
  **accountapplicationid** | **str**| The ACCOUNTAPPLICATIONID identifier | 
- **obpv510_update_transaction_request_status_request** | [**OBPv510UpdateTransactionRequestStatusRequest**](OBPv510UpdateTransactionRequestStatusRequest.md)| Request body | 
+ **update_transaction_request_status_request** | [**UpdateTransactionRequestStatusRequest**](UpdateTransactionRequestStatusRequest.md)| Request body | 
 
 ### Return type
 
-[**OBPv310GetAccountApplications200ResponsePropertiesAccountApplicationsItems**](OBPv310GetAccountApplications200ResponsePropertiesAccountApplicationsItems.md)
+[**GetAccountApplications200ResponseAccountApplicationsInner**](GetAccountApplications200ResponseAccountApplicationsInner.md)
 
 ### Authorization
 

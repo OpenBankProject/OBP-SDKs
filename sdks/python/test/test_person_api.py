@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,38 +27,38 @@ class TestPersonApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv1_4_0_add_customer_message(self) -> None:
-        """Test case for o_bpv1_4_0_add_customer_message
+    def test_add_customer_message(self) -> None:
+        """Test case for add_customer_message
 
         Create Customer Message
         """
         pass
 
-    def test_o_bpv4_0_0_create_customer_message(self) -> None:
-        """Test case for o_bpv4_0_0_create_customer_message
-
-        Create Customer Message
-        """
-        pass
-
-    def test_o_bpv5_1_0_create_agent(self) -> None:
-        """Test case for o_bpv5_1_0_create_agent
+    def test_create_agent(self) -> None:
+        """Test case for create_agent
 
         Create Agent
         """
         pass
 
-    def test_o_bpv5_1_0_update_agent_status(self) -> None:
-        """Test case for o_bpv5_1_0_update_agent_status
+    def test_create_customer(self) -> None:
+        """Test case for create_customer
 
-        Update Agent status
+        Create Customer
         """
         pass
 
-    def test_o_bpv6_0_0_create_customer(self) -> None:
-        """Test case for o_bpv6_0_0_create_customer
+    def test_create_customer_message(self) -> None:
+        """Test case for create_customer_message
 
-        Create Customer
+        Create Customer Message
+        """
+        pass
+
+    def test_update_agent_status(self) -> None:
+        """Test case for update_agent_status
+
+        Update Agent status
         """
         pass
 

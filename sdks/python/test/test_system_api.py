@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,108 +27,108 @@ class TestSystemApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv5_1_0_log_cache_all_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_all_endpoint
-
-        Get All Level Log Cache
-        """
-        pass
-
-    def test_o_bpv5_1_0_log_cache_debug_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_debug_endpoint
-
-        Get Debug Level Log Cache
-        """
-        pass
-
-    def test_o_bpv5_1_0_log_cache_error_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_error_endpoint
-
-        Get Error Level Log Cache
-        """
-        pass
-
-    def test_o_bpv5_1_0_log_cache_info_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_info_endpoint
-
-        Get Info Level Log Cache
-        """
-        pass
-
-    def test_o_bpv5_1_0_log_cache_trace_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_trace_endpoint
-
-        Get Trace Level Log Cache
-        """
-        pass
-
-    def test_o_bpv5_1_0_log_cache_warning_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_warning_endpoint
-
-        Get Warning Level Log Cache
-        """
-        pass
-
-    def test_o_bpv6_0_0_get_cache_config(self) -> None:
-        """Test case for o_bpv6_0_0_get_cache_config
+    def test_get_cache_config(self) -> None:
+        """Test case for get_cache_config
 
         Get Cache Configuration
         """
         pass
 
-    def test_o_bpv6_0_0_get_cache_info(self) -> None:
-        """Test case for o_bpv6_0_0_get_cache_info
+    def test_get_cache_info(self) -> None:
+        """Test case for get_cache_info
 
         Get Cache Information
         """
         pass
 
-    def test_o_bpv6_0_0_get_cache_namespaces(self) -> None:
-        """Test case for o_bpv6_0_0_get_cache_namespaces
+    def test_get_cache_namespaces(self) -> None:
+        """Test case for get_cache_namespaces
 
         Get Cache Namespaces
         """
         pass
 
-    def test_o_bpv6_0_0_get_connector_method_names(self) -> None:
-        """Test case for o_bpv6_0_0_get_connector_method_names
+    def test_get_connector_method_names(self) -> None:
+        """Test case for get_connector_method_names
 
         Get Connector Method Names
         """
         pass
 
-    def test_o_bpv6_0_0_get_connectors(self) -> None:
-        """Test case for o_bpv6_0_0_get_connectors
+    def test_get_connectors(self) -> None:
+        """Test case for get_connectors
 
         Get Connectors
         """
         pass
 
-    def test_o_bpv6_0_0_get_database_pool_info(self) -> None:
-        """Test case for o_bpv6_0_0_get_database_pool_info
+    def test_get_database_pool_info(self) -> None:
+        """Test case for get_database_pool_info
 
         Get Database Pool Information
         """
         pass
 
-    def test_o_bpv6_0_0_get_migrations(self) -> None:
-        """Test case for o_bpv6_0_0_get_migrations
+    def test_get_migrations(self) -> None:
+        """Test case for get_migrations
 
         Get Database Migrations
         """
         pass
 
-    def test_o_bpv6_0_0_get_stored_procedure_connector_health(self) -> None:
-        """Test case for o_bpv6_0_0_get_stored_procedure_connector_health
+    def test_get_stored_procedure_connector_health(self) -> None:
+        """Test case for get_stored_procedure_connector_health
 
         Get Stored Procedure Connector Health
         """
         pass
 
-    def test_o_bpv6_0_0_invalidate_cache_namespace(self) -> None:
-        """Test case for o_bpv6_0_0_invalidate_cache_namespace
+    def test_invalidate_cache_namespace(self) -> None:
+        """Test case for invalidate_cache_namespace
 
         Invalidate Cache Namespace
+        """
+        pass
+
+    def test_log_cache_all_endpoint(self) -> None:
+        """Test case for log_cache_all_endpoint
+
+        Get All Level Log Cache
+        """
+        pass
+
+    def test_log_cache_debug_endpoint(self) -> None:
+        """Test case for log_cache_debug_endpoint
+
+        Get Debug Level Log Cache
+        """
+        pass
+
+    def test_log_cache_error_endpoint(self) -> None:
+        """Test case for log_cache_error_endpoint
+
+        Get Error Level Log Cache
+        """
+        pass
+
+    def test_log_cache_info_endpoint(self) -> None:
+        """Test case for log_cache_info_endpoint
+
+        Get Info Level Log Cache
+        """
+        pass
+
+    def test_log_cache_trace_endpoint(self) -> None:
+        """Test case for log_cache_trace_endpoint
+
+        Get Trace Level Log Cache
+        """
+        pass
+
+    def test_log_cache_warning_endpoint(self) -> None:
+        """Test case for log_cache_warning_endpoint
+
+        Get Warning Level Log Cache
         """
         pass
 

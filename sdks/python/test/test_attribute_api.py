@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,421 +27,421 @@ class TestAttributeApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv3_1_0_create_account_attribute(self) -> None:
-        """Test case for o_bpv3_1_0_create_account_attribute
+    def test_create_account_attribute(self) -> None:
+        """Test case for create_account_attribute
 
         Create Account Attribute
         """
         pass
 
-    def test_o_bpv3_1_0_create_card_attribute(self) -> None:
-        """Test case for o_bpv3_1_0_create_card_attribute
-
-        Create Card Attribute
-        """
-        pass
-
-    def test_o_bpv3_1_0_delete_product_attribute(self) -> None:
-        """Test case for o_bpv3_1_0_delete_product_attribute
-
-        Delete Product Attribute
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_account_attribute(self) -> None:
-        """Test case for o_bpv3_1_0_update_account_attribute
-
-        Update Account Attribute
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_card_attribute(self) -> None:
-        """Test case for o_bpv3_1_0_update_card_attribute
-
-        Update Card Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_bank_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_create_bank_attribute
-
-        Create Bank Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_customer_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_create_customer_attribute
-
-        Create Customer Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_or_update_account_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_create_or_update_account_attribute_definition
-
-        Create or Update Account Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_or_update_bank_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_create_or_update_bank_attribute_definition
-
-        Create or Update Bank Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_or_update_card_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_create_or_update_card_attribute_definition
-
-        Create or Update Card Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_or_update_customer_attribute_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_create_or_update_customer_attribute_attribute_definition
-
-        Create or Update Customer Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_or_update_product_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_create_or_update_product_attribute_definition
-
-        Create or Update Product Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_or_update_transaction_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_create_or_update_transaction_attribute_definition
-
-        Create or Update Transaction Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_or_update_transaction_request_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_create_or_update_transaction_request_attribute_definition
-
-        Create or Update Transaction Request Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_product_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_create_product_attribute
-
-        Create Product Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_transaction_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_attribute
-
-        Create Transaction Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_transaction_request_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_attribute
-
-        Create Transaction Request Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_account_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_delete_account_attribute_definition
-
-        Delete Account Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_bank_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_delete_bank_attribute
-
-        Delete Bank Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_card_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_delete_card_attribute_definition
-
-        Delete Card Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_customer_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_delete_customer_attribute
-
-        Delete Customer Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_customer_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_delete_customer_attribute_definition
-
-        Delete Customer Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_product_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_delete_product_attribute_definition
-
-        Delete Product Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_transaction_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_delete_transaction_attribute_definition
-
-        Delete Transaction Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_transaction_request_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_delete_transaction_request_attribute_definition
-
-        Delete Transaction Request Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_account_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_get_account_attribute_definition
-
-        Get Account Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_bank_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_get_bank_attribute
-
-        Get Bank Attribute By BANK_ATTRIBUTE_ID
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_bank_attributes(self) -> None:
-        """Test case for o_bpv4_0_0_get_bank_attributes
-
-        Get Bank Attributes
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_card_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_get_card_attribute_definition
-
-        Get Card Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_customer_attribute_by_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_customer_attribute_by_id
-
-        Get Customer Attribute By Id
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_customer_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_get_customer_attribute_definition
-
-        Get Customer Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_customer_attributes(self) -> None:
-        """Test case for o_bpv4_0_0_get_customer_attributes
-
-        Get Customer Attributes
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_product_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_get_product_attribute
-
-        Get Product Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_product_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_get_product_attribute_definition
-
-        Get Product Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_transaction_attribute_by_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_transaction_attribute_by_id
-
-        Get Transaction Attribute By Id
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_transaction_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_get_transaction_attribute_definition
-
-        Get Transaction Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_transaction_attributes(self) -> None:
-        """Test case for o_bpv4_0_0_get_transaction_attributes
-
-        Get Transaction Attributes
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_transaction_request_attribute_by_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_transaction_request_attribute_by_id
-
-        Get Transaction Request Attribute By Id
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_transaction_request_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_get_transaction_request_attribute_definition
-
-        Get Transaction Request Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_transaction_request_attributes(self) -> None:
-        """Test case for o_bpv4_0_0_get_transaction_request_attributes
-
-        Get Transaction Request Attributes
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_bank_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_update_bank_attribute
-
-        Update Bank Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_customer_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_update_customer_attribute
-
-        Update Customer Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_product_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_update_product_attribute
-
-        Update Product Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_transaction_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_update_transaction_attribute
-
-        Update Transaction Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_transaction_request_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_update_transaction_request_attribute
-
-        Update Transaction Request Attribute
-        """
-        pass
-
-    def test_o_bpv5_1_0_create_atm_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_create_atm_attribute
+    def test_create_atm_attribute(self) -> None:
+        """Test case for create_atm_attribute
 
         Create ATM Attribute
         """
         pass
 
-    def test_o_bpv5_1_0_delete_atm_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_delete_atm_attribute
+    def test_create_bank_attribute(self) -> None:
+        """Test case for create_bank_attribute
 
-        Delete ATM Attribute
+        Create Bank Attribute
         """
         pass
 
-    def test_o_bpv5_1_0_get_atm_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_get_atm_attribute
+    def test_create_card_attribute(self) -> None:
+        """Test case for create_card_attribute
 
-        Get ATM Attribute By ATM_ATTRIBUTE_ID
+        Create Card Attribute
         """
         pass
 
-    def test_o_bpv5_1_0_get_atm_attributes(self) -> None:
-        """Test case for o_bpv5_1_0_get_atm_attributes
+    def test_create_customer_attribute(self) -> None:
+        """Test case for create_customer_attribute
 
-        Get ATM Attributes
+        Create Customer Attribute
         """
         pass
 
-    def test_o_bpv5_1_0_update_atm_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_update_atm_attribute
+    def test_create_or_update_account_attribute_definition(self) -> None:
+        """Test case for create_or_update_account_attribute_definition
 
-        Update ATM Attribute
+        Create or Update Account Attribute Definition
         """
         pass
 
-    def test_o_bpv6_0_0_create_personal_data_field(self) -> None:
-        """Test case for o_bpv6_0_0_create_personal_data_field
+    def test_create_or_update_bank_attribute_definition(self) -> None:
+        """Test case for create_or_update_bank_attribute_definition
+
+        Create or Update Bank Attribute Definition
+        """
+        pass
+
+    def test_create_or_update_card_attribute_definition(self) -> None:
+        """Test case for create_or_update_card_attribute_definition
+
+        Create or Update Card Attribute Definition
+        """
+        pass
+
+    def test_create_or_update_customer_attribute_attribute_definition(self) -> None:
+        """Test case for create_or_update_customer_attribute_attribute_definition
+
+        Create or Update Customer Attribute Definition
+        """
+        pass
+
+    def test_create_or_update_product_attribute_definition(self) -> None:
+        """Test case for create_or_update_product_attribute_definition
+
+        Create or Update Product Attribute Definition
+        """
+        pass
+
+    def test_create_or_update_transaction_attribute_definition(self) -> None:
+        """Test case for create_or_update_transaction_attribute_definition
+
+        Create or Update Transaction Attribute Definition
+        """
+        pass
+
+    def test_create_or_update_transaction_request_attribute_definition(self) -> None:
+        """Test case for create_or_update_transaction_request_attribute_definition
+
+        Create or Update Transaction Request Attribute Definition
+        """
+        pass
+
+    def test_create_personal_data_field(self) -> None:
+        """Test case for create_personal_data_field
 
         Create Personal Data Field
         """
         pass
 
-    def test_o_bpv6_0_0_create_user_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_create_user_attribute
+    def test_create_product_attribute(self) -> None:
+        """Test case for create_product_attribute
+
+        Create Product Attribute
+        """
+        pass
+
+    def test_create_transaction_attribute(self) -> None:
+        """Test case for create_transaction_attribute
+
+        Create Transaction Attribute
+        """
+        pass
+
+    def test_create_transaction_request_attribute(self) -> None:
+        """Test case for create_transaction_request_attribute
+
+        Create Transaction Request Attribute
+        """
+        pass
+
+    def test_create_user_attribute(self) -> None:
+        """Test case for create_user_attribute
 
         Create User Attribute
         """
         pass
 
-    def test_o_bpv6_0_0_delete_personal_data_field(self) -> None:
-        """Test case for o_bpv6_0_0_delete_personal_data_field
+    def test_delete_account_attribute_definition(self) -> None:
+        """Test case for delete_account_attribute_definition
+
+        Delete Account Attribute Definition
+        """
+        pass
+
+    def test_delete_atm_attribute(self) -> None:
+        """Test case for delete_atm_attribute
+
+        Delete ATM Attribute
+        """
+        pass
+
+    def test_delete_bank_attribute(self) -> None:
+        """Test case for delete_bank_attribute
+
+        Delete Bank Attribute
+        """
+        pass
+
+    def test_delete_card_attribute_definition(self) -> None:
+        """Test case for delete_card_attribute_definition
+
+        Delete Card Attribute Definition
+        """
+        pass
+
+    def test_delete_customer_attribute(self) -> None:
+        """Test case for delete_customer_attribute
+
+        Delete Customer Attribute
+        """
+        pass
+
+    def test_delete_customer_attribute_definition(self) -> None:
+        """Test case for delete_customer_attribute_definition
+
+        Delete Customer Attribute Definition
+        """
+        pass
+
+    def test_delete_personal_data_field(self) -> None:
+        """Test case for delete_personal_data_field
 
         Delete Personal Data Field
         """
         pass
 
-    def test_o_bpv6_0_0_delete_user_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_delete_user_attribute
+    def test_delete_product_attribute(self) -> None:
+        """Test case for delete_product_attribute
+
+        Delete Product Attribute
+        """
+        pass
+
+    def test_delete_product_attribute_definition(self) -> None:
+        """Test case for delete_product_attribute_definition
+
+        Delete Product Attribute Definition
+        """
+        pass
+
+    def test_delete_transaction_attribute_definition(self) -> None:
+        """Test case for delete_transaction_attribute_definition
+
+        Delete Transaction Attribute Definition
+        """
+        pass
+
+    def test_delete_transaction_request_attribute_definition(self) -> None:
+        """Test case for delete_transaction_request_attribute_definition
+
+        Delete Transaction Request Attribute Definition
+        """
+        pass
+
+    def test_delete_user_attribute(self) -> None:
+        """Test case for delete_user_attribute
 
         Delete User Attribute
         """
         pass
 
-    def test_o_bpv6_0_0_get_personal_data_field_by_id(self) -> None:
-        """Test case for o_bpv6_0_0_get_personal_data_field_by_id
+    def test_get_account_attribute_definition(self) -> None:
+        """Test case for get_account_attribute_definition
+
+        Get Account Attribute Definition
+        """
+        pass
+
+    def test_get_atm_attribute(self) -> None:
+        """Test case for get_atm_attribute
+
+        Get ATM Attribute By ATM_ATTRIBUTE_ID
+        """
+        pass
+
+    def test_get_atm_attributes(self) -> None:
+        """Test case for get_atm_attributes
+
+        Get ATM Attributes
+        """
+        pass
+
+    def test_get_bank_attribute(self) -> None:
+        """Test case for get_bank_attribute
+
+        Get Bank Attribute By BANK_ATTRIBUTE_ID
+        """
+        pass
+
+    def test_get_bank_attributes(self) -> None:
+        """Test case for get_bank_attributes
+
+        Get Bank Attributes
+        """
+        pass
+
+    def test_get_card_attribute_definition(self) -> None:
+        """Test case for get_card_attribute_definition
+
+        Get Card Attribute Definition
+        """
+        pass
+
+    def test_get_customer_attribute_by_id(self) -> None:
+        """Test case for get_customer_attribute_by_id
+
+        Get Customer Attribute By Id
+        """
+        pass
+
+    def test_get_customer_attribute_definition(self) -> None:
+        """Test case for get_customer_attribute_definition
+
+        Get Customer Attribute Definition
+        """
+        pass
+
+    def test_get_customer_attributes(self) -> None:
+        """Test case for get_customer_attributes
+
+        Get Customer Attributes
+        """
+        pass
+
+    def test_get_personal_data_field_by_id(self) -> None:
+        """Test case for get_personal_data_field_by_id
 
         Get Personal Data Field By Id
         """
         pass
 
-    def test_o_bpv6_0_0_get_personal_data_fields(self) -> None:
-        """Test case for o_bpv6_0_0_get_personal_data_fields
+    def test_get_personal_data_fields(self) -> None:
+        """Test case for get_personal_data_fields
 
         Get Personal Data Fields
         """
         pass
 
-    def test_o_bpv6_0_0_get_user_attribute_by_id(self) -> None:
-        """Test case for o_bpv6_0_0_get_user_attribute_by_id
+    def test_get_product_attribute(self) -> None:
+        """Test case for get_product_attribute
+
+        Get Product Attribute
+        """
+        pass
+
+    def test_get_product_attribute_definition(self) -> None:
+        """Test case for get_product_attribute_definition
+
+        Get Product Attribute Definition
+        """
+        pass
+
+    def test_get_transaction_attribute_by_id(self) -> None:
+        """Test case for get_transaction_attribute_by_id
+
+        Get Transaction Attribute By Id
+        """
+        pass
+
+    def test_get_transaction_attribute_definition(self) -> None:
+        """Test case for get_transaction_attribute_definition
+
+        Get Transaction Attribute Definition
+        """
+        pass
+
+    def test_get_transaction_attributes(self) -> None:
+        """Test case for get_transaction_attributes
+
+        Get Transaction Attributes
+        """
+        pass
+
+    def test_get_transaction_request_attribute_by_id(self) -> None:
+        """Test case for get_transaction_request_attribute_by_id
+
+        Get Transaction Request Attribute By Id
+        """
+        pass
+
+    def test_get_transaction_request_attribute_definition(self) -> None:
+        """Test case for get_transaction_request_attribute_definition
+
+        Get Transaction Request Attribute Definition
+        """
+        pass
+
+    def test_get_transaction_request_attributes(self) -> None:
+        """Test case for get_transaction_request_attributes
+
+        Get Transaction Request Attributes
+        """
+        pass
+
+    def test_get_user_attribute_by_id(self) -> None:
+        """Test case for get_user_attribute_by_id
 
         Get User Attribute By Id
         """
         pass
 
-    def test_o_bpv6_0_0_get_user_attributes(self) -> None:
-        """Test case for o_bpv6_0_0_get_user_attributes
+    def test_get_user_attributes(self) -> None:
+        """Test case for get_user_attributes
 
         Get User Attributes
         """
         pass
 
-    def test_o_bpv6_0_0_update_personal_data_field(self) -> None:
-        """Test case for o_bpv6_0_0_update_personal_data_field
+    def test_update_account_attribute(self) -> None:
+        """Test case for update_account_attribute
+
+        Update Account Attribute
+        """
+        pass
+
+    def test_update_atm_attribute(self) -> None:
+        """Test case for update_atm_attribute
+
+        Update ATM Attribute
+        """
+        pass
+
+    def test_update_bank_attribute(self) -> None:
+        """Test case for update_bank_attribute
+
+        Update Bank Attribute
+        """
+        pass
+
+    def test_update_card_attribute(self) -> None:
+        """Test case for update_card_attribute
+
+        Update Card Attribute
+        """
+        pass
+
+    def test_update_customer_attribute(self) -> None:
+        """Test case for update_customer_attribute
+
+        Update Customer Attribute
+        """
+        pass
+
+    def test_update_personal_data_field(self) -> None:
+        """Test case for update_personal_data_field
 
         Update Personal Data Field
         """
         pass
 
-    def test_o_bpv6_0_0_update_user_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_update_user_attribute
+    def test_update_product_attribute(self) -> None:
+        """Test case for update_product_attribute
+
+        Update Product Attribute
+        """
+        pass
+
+    def test_update_transaction_attribute(self) -> None:
+        """Test case for update_transaction_attribute
+
+        Update Transaction Attribute
+        """
+        pass
+
+    def test_update_transaction_request_attribute(self) -> None:
+        """Test case for update_transaction_request_attribute
+
+        Update Transaction Request Attribute
+        """
+        pass
+
+    def test_update_user_attribute(self) -> None:
+        """Test case for update_user_attribute
 
         Update User Attribute
         """

@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,36 +27,36 @@ class TestCounterpartyLimitsApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv5_1_0_create_counterparty_limit(self) -> None:
-        """Test case for o_bpv5_1_0_create_counterparty_limit
+    def test_create_counterparty_limit(self) -> None:
+        """Test case for create_counterparty_limit
 
         Create Counterparty Limit
         """
         pass
 
-    def test_o_bpv5_1_0_delete_counterparty_limit(self) -> None:
-        """Test case for o_bpv5_1_0_delete_counterparty_limit
+    def test_delete_counterparty_limit(self) -> None:
+        """Test case for delete_counterparty_limit
 
         Delete Counterparty Limit
         """
         pass
 
-    def test_o_bpv5_1_0_get_counterparty_limit(self) -> None:
-        """Test case for o_bpv5_1_0_get_counterparty_limit
+    def test_get_counterparty_limit(self) -> None:
+        """Test case for get_counterparty_limit
 
         Get Counterparty Limit
         """
         pass
 
-    def test_o_bpv5_1_0_get_counterparty_limit_status(self) -> None:
-        """Test case for o_bpv5_1_0_get_counterparty_limit_status
+    def test_get_counterparty_limit_status(self) -> None:
+        """Test case for get_counterparty_limit_status
 
         Get Counterparty Limit Status
         """
         pass
 
-    def test_o_bpv5_1_0_update_counterparty_limit(self) -> None:
-        """Test case for o_bpv5_1_0_update_counterparty_limit
+    def test_update_counterparty_limit(self) -> None:
+        """Test case for update_counterparty_limit
 
         Update Counterparty Limit
         """

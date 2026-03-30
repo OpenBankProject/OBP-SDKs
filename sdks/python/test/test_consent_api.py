@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,204 +27,197 @@ class TestConsentApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv3_1_0_answer_consent_challenge(self) -> None:
-        """Test case for o_bpv3_1_0_answer_consent_challenge
-
-        Answer Consent Challenge
-        """
-        pass
-
-    def test_o_bpv3_1_0_create_consent_email(self) -> None:
-        """Test case for o_bpv3_1_0_create_consent_email
-
-        Create Consent (EMAIL)
-        """
-        pass
-
-    def test_o_bpv3_1_0_create_consent_implicit(self) -> None:
-        """Test case for o_bpv3_1_0_create_consent_implicit
-
-        Create Consent (IMPLICIT)
-        """
-        pass
-
-    def test_o_bpv3_1_0_create_consent_sms(self) -> None:
-        """Test case for o_bpv3_1_0_create_consent_sms
-
-        Create Consent (SMS)
-        """
-        pass
-
-    def test_o_bpv4_0_0_add_consent_user(self) -> None:
-        """Test case for o_bpv4_0_0_add_consent_user
+    def test_add_consent_user(self) -> None:
+        """Test case for add_consent_user
 
         Add User to a Consent
         """
         pass
 
-    def test_o_bpv4_0_0_get_consent_infos(self) -> None:
-        """Test case for o_bpv4_0_0_get_consent_infos
+    def test_answer_consent_challenge(self) -> None:
+        """Test case for answer_consent_challenge
 
-        Get My Consents Info
+        Answer Consent Challenge
         """
         pass
 
-    def test_o_bpv4_0_0_get_consent_infos_by_bank(self) -> None:
-        """Test case for o_bpv4_0_0_get_consent_infos_by_bank
-
-        Get My Consents Info At Bank
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_consent_status(self) -> None:
-        """Test case for o_bpv4_0_0_update_consent_status
-
-        Update Consent Status
-        """
-        pass
-
-    def test_o_bpv5_0_0_create_consent_by_consent_request_id_email(self) -> None:
-        """Test case for o_bpv5_0_0_create_consent_by_consent_request_id_email
+    def test_create_consent_by_consent_request_id_email(self) -> None:
+        """Test case for create_consent_by_consent_request_id_email
 
         Create Consent By CONSENT_REQUEST_ID (EMAIL)
         """
         pass
 
-    def test_o_bpv5_0_0_create_consent_by_consent_request_id_implicit(self) -> None:
-        """Test case for o_bpv5_0_0_create_consent_by_consent_request_id_implicit
+    def test_create_consent_by_consent_request_id_implicit(self) -> None:
+        """Test case for create_consent_by_consent_request_id_implicit
 
         Create Consent By CONSENT_REQUEST_ID (IMPLICIT)
         """
         pass
 
-    def test_o_bpv5_0_0_create_consent_by_consent_request_id_sms(self) -> None:
-        """Test case for o_bpv5_0_0_create_consent_by_consent_request_id_sms
+    def test_create_consent_by_consent_request_id_sms(self) -> None:
+        """Test case for create_consent_by_consent_request_id_sms
 
         Create Consent By CONSENT_REQUEST_ID (SMS)
         """
         pass
 
-    def test_o_bpv5_0_0_create_consent_request(self) -> None:
-        """Test case for o_bpv5_0_0_create_consent_request
+    def test_create_consent_email(self) -> None:
+        """Test case for create_consent_email
 
-        Create Consent Request
+        Create Consent (EMAIL)
         """
         pass
 
-    def test_o_bpv5_0_0_get_consent_by_consent_request_id(self) -> None:
-        """Test case for o_bpv5_0_0_get_consent_by_consent_request_id
-
-        Get Consent By Consent Request Id via Consumer
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_consent_request(self) -> None:
-        """Test case for o_bpv5_0_0_get_consent_request
-
-        Get Consent Request
-        """
-        pass
-
-    def test_o_bpv5_1_0_create_consent_implicit(self) -> None:
-        """Test case for o_bpv5_1_0_create_consent_implicit
+    def test_create_consent_implicit(self) -> None:
+        """Test case for create_consent_implicit
 
         Create Consent (IMPLICIT)
         """
         pass
 
-    def test_o_bpv5_1_0_create_vrp_consent_request(self) -> None:
-        """Test case for o_bpv5_1_0_create_vrp_consent_request
+    def test_create_consent_request(self) -> None:
+        """Test case for create_consent_request
+
+        Create Consent Request
+        """
+        pass
+
+    def test_create_consent_sms(self) -> None:
+        """Test case for create_consent_sms
+
+        Create Consent (SMS)
+        """
+        pass
+
+    def test_create_vrp_consent_request(self) -> None:
+        """Test case for create_vrp_consent_request
 
         Create Consent Request VRP
         """
         pass
 
-    def test_o_bpv5_1_0_get_consent_by_consent_id(self) -> None:
-        """Test case for o_bpv5_1_0_get_consent_by_consent_id
+    def test_get_consent_by_consent_id(self) -> None:
+        """Test case for get_consent_by_consent_id
 
         Get Consent By Consent Id via User
         """
         pass
 
-    def test_o_bpv5_1_0_get_consent_by_consent_id_via_consumer(self) -> None:
-        """Test case for o_bpv5_1_0_get_consent_by_consent_id_via_consumer
+    def test_get_consent_by_consent_id_via_consumer(self) -> None:
+        """Test case for get_consent_by_consent_id_via_consumer
 
         Get Consent By Consent Id via Consumer
         """
         pass
 
-    def test_o_bpv5_1_0_get_consents(self) -> None:
-        """Test case for o_bpv5_1_0_get_consents
+    def test_get_consent_by_consent_request_id(self) -> None:
+        """Test case for get_consent_by_consent_request_id
+
+        Get Consent By Consent Request Id via Consumer
+        """
+        pass
+
+    def test_get_consent_infos(self) -> None:
+        """Test case for get_consent_infos
+
+        Get My Consents Info
+        """
+        pass
+
+    def test_get_consent_infos_by_bank(self) -> None:
+        """Test case for get_consent_infos_by_bank
+
+        Get My Consents Info At Bank
+        """
+        pass
+
+    def test_get_consent_request(self) -> None:
+        """Test case for get_consent_request
+
+        Get Consent Request
+        """
+        pass
+
+    def test_get_consents(self) -> None:
+        """Test case for get_consents
 
         Get Consents
         """
         pass
 
-    def test_o_bpv5_1_0_get_consents_at_bank(self) -> None:
-        """Test case for o_bpv5_1_0_get_consents_at_bank
+    def test_get_consents_at_bank(self) -> None:
+        """Test case for get_consents_at_bank
 
         Get Consents at Bank
         """
         pass
 
-    def test_o_bpv5_1_0_get_my_consents(self) -> None:
-        """Test case for o_bpv5_1_0_get_my_consents
+    def test_get_my_consents(self) -> None:
+        """Test case for get_my_consents
 
         Get My Consents
         """
         pass
 
-    def test_o_bpv5_1_0_get_my_consents_by_bank(self) -> None:
-        """Test case for o_bpv5_1_0_get_my_consents_by_bank
+    def test_get_my_consents_by_bank(self) -> None:
+        """Test case for get_my_consents_by_bank
 
         Get My Consents at Bank
         """
         pass
 
-    def test_o_bpv5_1_0_mtls_client_certificate_info(self) -> None:
-        """Test case for o_bpv5_1_0_mtls_client_certificate_info
+    def test_mtls_client_certificate_info(self) -> None:
+        """Test case for mtls_client_certificate_info
 
         Provide client's certificate info of a current call
         """
         pass
 
-    def test_o_bpv5_1_0_revoke_consent_at_bank(self) -> None:
-        """Test case for o_bpv5_1_0_revoke_consent_at_bank
+    def test_revoke_consent_at_bank(self) -> None:
+        """Test case for revoke_consent_at_bank
 
         Revoke Consent at Bank
         """
         pass
 
-    def test_o_bpv5_1_0_revoke_my_consent(self) -> None:
-        """Test case for o_bpv5_1_0_revoke_my_consent
+    def test_revoke_my_consent(self) -> None:
+        """Test case for revoke_my_consent
 
         Revoke My Consent
         """
         pass
 
-    def test_o_bpv5_1_0_self_revoke_consent(self) -> None:
-        """Test case for o_bpv5_1_0_self_revoke_consent
+    def test_self_revoke_consent(self) -> None:
+        """Test case for self_revoke_consent
 
         Revoke Consent used in the Current Call
         """
         pass
 
-    def test_o_bpv5_1_0_update_consent_account_access_by_consent_id(self) -> None:
-        """Test case for o_bpv5_1_0_update_consent_account_access_by_consent_id
+    def test_update_consent_account_access_by_consent_id(self) -> None:
+        """Test case for update_consent_account_access_by_consent_id
 
         Update Consent Account Access by CONSENT_ID
         """
         pass
 
-    def test_o_bpv5_1_0_update_consent_status_by_consent(self) -> None:
-        """Test case for o_bpv5_1_0_update_consent_status_by_consent
+    def test_update_consent_status(self) -> None:
+        """Test case for update_consent_status
+
+        Update Consent Status
+        """
+        pass
+
+    def test_update_consent_status_by_consent(self) -> None:
+        """Test case for update_consent_status_by_consent
 
         Update Consent Status by CONSENT_ID
         """
         pass
 
-    def test_o_bpv5_1_0_update_consent_user_id_by_consent_id(self) -> None:
-        """Test case for o_bpv5_1_0_update_consent_user_id_by_consent_id
+    def test_update_consent_user_id_by_consent_id(self) -> None:
+        """Test case for update_consent_user_id_by_consent_id
 
         Update Created by User of Consent by CONSENT_ID
         """

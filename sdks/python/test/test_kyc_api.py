@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,143 +27,143 @@ class TestKYCApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv2_0_0_add_kyc_check(self) -> None:
-        """Test case for o_bpv2_0_0_add_kyc_check
+    def test_add_kyc_check(self) -> None:
+        """Test case for add_kyc_check
 
         Add KYC Check
         """
         pass
 
-    def test_o_bpv2_0_0_add_kyc_document(self) -> None:
-        """Test case for o_bpv2_0_0_add_kyc_document
+    def test_add_kyc_document(self) -> None:
+        """Test case for add_kyc_document
 
         Add KYC Document
         """
         pass
 
-    def test_o_bpv2_0_0_add_kyc_media(self) -> None:
-        """Test case for o_bpv2_0_0_add_kyc_media
+    def test_add_kyc_media(self) -> None:
+        """Test case for add_kyc_media
 
         Add KYC Media
         """
         pass
 
-    def test_o_bpv2_0_0_add_kyc_status(self) -> None:
-        """Test case for o_bpv2_0_0_add_kyc_status
+    def test_add_kyc_status(self) -> None:
+        """Test case for add_kyc_status
 
         Add KYC Status
         """
         pass
 
-    def test_o_bpv2_0_0_get_kyc_checks(self) -> None:
-        """Test case for o_bpv2_0_0_get_kyc_checks
-
-        Get Customer KYC Checks
-        """
-        pass
-
-    def test_o_bpv2_0_0_get_kyc_documents(self) -> None:
-        """Test case for o_bpv2_0_0_get_kyc_documents
-
-        Get Customer KYC Documents
-        """
-        pass
-
-    def test_o_bpv2_0_0_get_kyc_media(self) -> None:
-        """Test case for o_bpv2_0_0_get_kyc_media
-
-        Get KYC Media for a customer
-        """
-        pass
-
-    def test_o_bpv2_0_0_get_kyc_statuses(self) -> None:
-        """Test case for o_bpv2_0_0_get_kyc_statuses
-
-        Get Customer KYC statuses
-        """
-        pass
-
-    def test_o_bpv3_1_0_create_tax_residence(self) -> None:
-        """Test case for o_bpv3_1_0_create_tax_residence
+    def test_create_tax_residence(self) -> None:
+        """Test case for create_tax_residence
 
         Create Tax Residence
         """
         pass
 
-    def test_o_bpv3_1_0_delete_customer_address(self) -> None:
-        """Test case for o_bpv3_1_0_delete_customer_address
-
-        Delete Customer Address
-        """
-        pass
-
-    def test_o_bpv3_1_0_delete_tax_residence(self) -> None:
-        """Test case for o_bpv3_1_0_delete_tax_residence
-
-        Delete Tax Residence
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_customer_addresses(self) -> None:
-        """Test case for o_bpv3_1_0_get_customer_addresses
-
-        Get Customer Addresses
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_tax_residence(self) -> None:
-        """Test case for o_bpv3_1_0_get_tax_residence
-
-        Get Tax Residences of Customer
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_user_invitation(self) -> None:
-        """Test case for o_bpv4_0_0_create_user_invitation
+    def test_create_user_invitation(self) -> None:
+        """Test case for create_user_invitation
 
         Create User Invitation
         """
         pass
 
-    def test_o_bpv4_0_0_get_customers_by_customer_phone_number(self) -> None:
-        """Test case for o_bpv4_0_0_get_customers_by_customer_phone_number
+    def test_delete_customer_address(self) -> None:
+        """Test case for delete_customer_address
 
-        Get Customers by MOBILE_PHONE_NUMBER
+        Delete Customer Address
         """
         pass
 
-    def test_o_bpv4_0_0_get_user_invitation_anonymous(self) -> None:
-        """Test case for o_bpv4_0_0_get_user_invitation_anonymous
+    def test_delete_tax_residence(self) -> None:
+        """Test case for delete_tax_residence
 
-        Get User Invitation Information
+        Delete Tax Residence
         """
         pass
 
-    def test_o_bpv5_0_0_get_customer_overview(self) -> None:
-        """Test case for o_bpv5_0_0_get_customer_overview
+    def test_get_customer_addresses(self) -> None:
+        """Test case for get_customer_addresses
 
-        Get Customer Overview
+        Get Customer Addresses
         """
         pass
 
-    def test_o_bpv5_0_0_get_customer_overview_flat(self) -> None:
-        """Test case for o_bpv5_0_0_get_customer_overview_flat
-
-        Get Customer Overview Flat
-        """
-        pass
-
-    def test_o_bpv6_0_0_get_customer_by_customer_number(self) -> None:
-        """Test case for o_bpv6_0_0_get_customer_by_customer_number
+    def test_get_customer_by_customer_number(self) -> None:
+        """Test case for get_customer_by_customer_number
 
         Get Customer by CUSTOMER_NUMBER
         """
         pass
 
-    def test_o_bpv6_0_0_get_customers_by_legal_name(self) -> None:
-        """Test case for o_bpv6_0_0_get_customers_by_legal_name
+    def test_get_customer_overview(self) -> None:
+        """Test case for get_customer_overview
+
+        Get Customer Overview
+        """
+        pass
+
+    def test_get_customer_overview_flat(self) -> None:
+        """Test case for get_customer_overview_flat
+
+        Get Customer Overview Flat
+        """
+        pass
+
+    def test_get_customers_by_customer_phone_number(self) -> None:
+        """Test case for get_customers_by_customer_phone_number
+
+        Get Customers by MOBILE_PHONE_NUMBER
+        """
+        pass
+
+    def test_get_customers_by_legal_name(self) -> None:
+        """Test case for get_customers_by_legal_name
 
         Get Customers by Legal Name
+        """
+        pass
+
+    def test_get_kyc_checks(self) -> None:
+        """Test case for get_kyc_checks
+
+        Get Customer KYC Checks
+        """
+        pass
+
+    def test_get_kyc_documents(self) -> None:
+        """Test case for get_kyc_documents
+
+        Get Customer KYC Documents
+        """
+        pass
+
+    def test_get_kyc_media(self) -> None:
+        """Test case for get_kyc_media
+
+        Get KYC Media for a customer
+        """
+        pass
+
+    def test_get_kyc_statuses(self) -> None:
+        """Test case for get_kyc_statuses
+
+        Get Customer KYC statuses
+        """
+        pass
+
+    def test_get_tax_residence(self) -> None:
+        """Test case for get_tax_residence
+
+        Get Tax Residences of Customer
+        """
+        pass
+
+    def test_get_user_invitation_anonymous(self) -> None:
+        """Test case for get_user_invitation_anonymous
+
+        Get User Invitation Information
         """
         pass
 

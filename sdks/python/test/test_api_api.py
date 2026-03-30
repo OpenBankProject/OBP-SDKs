@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,787 +27,836 @@ class TestAPIApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv1_4_0_get_bank_level_dynamic_resource_docs_obp(self) -> None:
-        """Test case for o_bpv1_4_0_get_bank_level_dynamic_resource_docs_obp
-
-        Get Bank Level Dynamic Resource Docs
-        """
-        pass
-
-    def test_o_bpv1_4_0_get_resource_docs_obp(self) -> None:
-        """Test case for o_bpv1_4_0_get_resource_docs_obp
-
-        Get Resource Docs
-        """
-        pass
-
-    def test_o_bpv1_4_0_get_resource_docs_open_api31(self) -> None:
-        """Test case for o_bpv1_4_0_get_resource_docs_open_api31
-
-        Get OpenAPI 3.1 documentation
-        """
-        pass
-
-    def test_o_bpv1_4_0_get_resource_docs_swagger(self) -> None:
-        """Test case for o_bpv1_4_0_get_resource_docs_swagger
-
-        Get Swagger documentation
-        """
-        pass
-
-    def test_o_bpv2_0_0_elastic_search_metrics(self) -> None:
-        """Test case for o_bpv2_0_0_elastic_search_metrics
-
-        Search API Metrics via Elasticsearch
-        """
-        pass
-
-    def test_o_bpv2_2_0_get_connector_metrics(self) -> None:
-        """Test case for o_bpv2_2_0_get_connector_metrics
-
-        Get Connector Metrics
-        """
-        pass
-
-    def test_o_bpv2_2_0_get_message_docs(self) -> None:
-        """Test case for o_bpv2_2_0_get_message_docs
-
-        Get Message Docs
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_adapter_info_for_bank(self) -> None:
-        """Test case for o_bpv3_0_0_get_adapter_info_for_bank
-
-        Get Adapter Info for a bank
-        """
-        pass
-
-    def test_o_bpv3_1_0_config(self) -> None:
-        """Test case for o_bpv3_1_0_config
-
-        Get API Configuration
-        """
-        pass
-
-    def test_o_bpv3_1_0_create_method_routing(self) -> None:
-        """Test case for o_bpv3_1_0_create_method_routing
-
-        Create MethodRouting
-        """
-        pass
-
-    def test_o_bpv3_1_0_delete_method_routing(self) -> None:
-        """Test case for o_bpv3_1_0_delete_method_routing
-
-        Delete MethodRouting
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_message_docs_swagger(self) -> None:
-        """Test case for o_bpv3_1_0_get_message_docs_swagger
-
-        Get Message Docs Swagger
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_method_routings(self) -> None:
-        """Test case for o_bpv3_1_0_get_method_routings
-
-        Get MethodRoutings
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_o_auth2_server_jwks_uris(self) -> None:
-        """Test case for o_bpv3_1_0_get_o_auth2_server_jwks_uris
-
-        Get JSON Web Key (JWK) URIs
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_obp_connector_loopback(self) -> None:
-        """Test case for o_bpv3_1_0_get_obp_connector_loopback
-
-        Get Connector Status (Loopback)
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_rate_limiting_info(self) -> None:
-        """Test case for o_bpv3_1_0_get_rate_limiting_info
-
-        Get Rate Limiting Info
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_server_jwk(self) -> None:
-        """Test case for o_bpv3_1_0_get_server_jwk
-
-        Get JSON Web Key (JWK)
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_method_routing(self) -> None:
-        """Test case for o_bpv3_1_0_update_method_routing
-
-        Update MethodRouting
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_bank_level_dynamic_endpoint(self) -> None:
-        """Test case for o_bpv4_0_0_create_bank_level_dynamic_endpoint
-
-        Create Bank Level Dynamic Endpoint
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_bank_level_endpoint_tag(self) -> None:
-        """Test case for o_bpv4_0_0_create_bank_level_endpoint_tag
-
-        Create Bank Level Endpoint Tag
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_dynamic_endpoint(self) -> None:
-        """Test case for o_bpv4_0_0_create_dynamic_endpoint
-
-        Create Dynamic Endpoint
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_system_level_endpoint_tag(self) -> None:
-        """Test case for o_bpv4_0_0_create_system_level_endpoint_tag
-
-        Create System Level Endpoint Tag
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_bank_level_dynamic_endpoint(self) -> None:
-        """Test case for o_bpv4_0_0_delete_bank_level_dynamic_endpoint
-
-         Delete Bank Level Dynamic Endpoint
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_bank_level_dynamic_entity(self) -> None:
-        """Test case for o_bpv4_0_0_delete_bank_level_dynamic_entity
-
-        Delete Bank Level Dynamic Entity
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_bank_level_endpoint_tag(self) -> None:
-        """Test case for o_bpv4_0_0_delete_bank_level_endpoint_tag
-
-        Delete Bank Level Endpoint Tag
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_dynamic_endpoint(self) -> None:
-        """Test case for o_bpv4_0_0_delete_dynamic_endpoint
-
-         Delete Dynamic Endpoint
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_my_dynamic_endpoint(self) -> None:
-        """Test case for o_bpv4_0_0_delete_my_dynamic_endpoint
-
-        Delete My Dynamic Endpoint
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_my_dynamic_entity(self) -> None:
-        """Test case for o_bpv4_0_0_delete_my_dynamic_entity
-
-        Delete My Dynamic Entity
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_system_dynamic_entity(self) -> None:
-        """Test case for o_bpv4_0_0_delete_system_dynamic_entity
-
-        Delete System Level Dynamic Entity
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_system_level_endpoint_tag(self) -> None:
-        """Test case for o_bpv4_0_0_delete_system_level_endpoint_tag
-
-        Delete System Level Endpoint Tag
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_bank_level_dynamic_endpoint(self) -> None:
-        """Test case for o_bpv4_0_0_get_bank_level_dynamic_endpoint
-
-         Get Bank Level Dynamic Endpoint
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_bank_level_dynamic_endpoints(self) -> None:
-        """Test case for o_bpv4_0_0_get_bank_level_dynamic_endpoints
-
-        Get Bank Level Dynamic Endpoints
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_bank_level_endpoint_tags(self) -> None:
-        """Test case for o_bpv4_0_0_get_bank_level_endpoint_tags
-
-        Get Bank Level Endpoint Tags
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_call_context(self) -> None:
-        """Test case for o_bpv4_0_0_get_call_context
-
-        Get the Call Context of a current call
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_dynamic_endpoint(self) -> None:
-        """Test case for o_bpv4_0_0_get_dynamic_endpoint
-
-        Get Dynamic Endpoint
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_dynamic_endpoints(self) -> None:
-        """Test case for o_bpv4_0_0_get_dynamic_endpoints
-
-         Get Dynamic Endpoints
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_mapper_database_info(self) -> None:
-        """Test case for o_bpv4_0_0_get_mapper_database_info
-
-        Get Mapper Database Info
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_my_dynamic_endpoints(self) -> None:
-        """Test case for o_bpv4_0_0_get_my_dynamic_endpoints
-
-        Get My Dynamic Endpoints
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_system_level_endpoint_tags(self) -> None:
-        """Test case for o_bpv4_0_0_get_system_level_endpoint_tags
-
-        Get System Level Endpoint Tags
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_bank_level_dynamic_endpoint_host(self) -> None:
-        """Test case for o_bpv4_0_0_update_bank_level_dynamic_endpoint_host
-
-         Update Bank Level Dynamic Endpoint Host
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_bank_level_endpoint_tag(self) -> None:
-        """Test case for o_bpv4_0_0_update_bank_level_endpoint_tag
-
-        Update Bank Level Endpoint Tag
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_dynamic_endpoint_host(self) -> None:
-        """Test case for o_bpv4_0_0_update_dynamic_endpoint_host
-
-         Update Dynamic Endpoint Host
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_system_level_endpoint_tag(self) -> None:
-        """Test case for o_bpv4_0_0_update_system_level_endpoint_tag
-
-        Update System Level Endpoint Tag
-        """
-        pass
-
-    def test_o_bpv4_0_0_verify_request_sign_response(self) -> None:
-        """Test case for o_bpv4_0_0_verify_request_sign_response
-
-        Verify Request and Sign Response of a current call
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_adapter_info(self) -> None:
-        """Test case for o_bpv5_0_0_get_adapter_info
-
-        Get Adapter Info
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_metrics_at_bank(self) -> None:
-        """Test case for o_bpv5_0_0_get_metrics_at_bank
-
-        Get Metrics at Bank
-        """
-        pass
-
-    def test_o_bpv5_1_0_create_regulated_entity(self) -> None:
-        """Test case for o_bpv5_1_0_create_regulated_entity
-
-        Create Regulated Entity
-        """
-        pass
-
-    def test_o_bpv5_1_0_create_regulated_entity_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_create_regulated_entity_attribute
-
-        Create Regulated Entity Attribute
-        """
-        pass
-
-    def test_o_bpv5_1_0_delete_regulated_entity(self) -> None:
-        """Test case for o_bpv5_1_0_delete_regulated_entity
-
-        Delete Regulated Entity
-        """
-        pass
-
-    def test_o_bpv5_1_0_delete_regulated_entity_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_delete_regulated_entity_attribute
-
-        Delete Regulated Entity Attribute
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_all_regulated_entity_attributes(self) -> None:
-        """Test case for o_bpv5_1_0_get_all_regulated_entity_attributes
-
-        Get All Regulated Entity Attributes
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_api_tags(self) -> None:
-        """Test case for o_bpv5_1_0_get_api_tags
-
-        Get API Tags
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_o_auth2_server_well_known(self) -> None:
-        """Test case for o_bpv5_1_0_get_o_auth2_server_well_known
-
-        Get Well Known URIs
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_regulated_entity_attribute_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_get_regulated_entity_attribute_by_id
-
-        Get Regulated Entity Attribute By ID
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_regulated_entity_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_get_regulated_entity_by_id
-
-        Get Regulated Entity
-        """
-        pass
-
-    def test_o_bpv5_1_0_log_cache_all_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_all_endpoint
-
-        Get All Level Log Cache
-        """
-        pass
-
-    def test_o_bpv5_1_0_log_cache_debug_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_debug_endpoint
-
-        Get Debug Level Log Cache
-        """
-        pass
-
-    def test_o_bpv5_1_0_log_cache_error_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_error_endpoint
-
-        Get Error Level Log Cache
-        """
-        pass
-
-    def test_o_bpv5_1_0_log_cache_info_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_info_endpoint
-
-        Get Info Level Log Cache
-        """
-        pass
-
-    def test_o_bpv5_1_0_log_cache_trace_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_trace_endpoint
-
-        Get Trace Level Log Cache
-        """
-        pass
-
-    def test_o_bpv5_1_0_log_cache_warning_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_warning_endpoint
-
-        Get Warning Level Log Cache
-        """
-        pass
-
-    def test_o_bpv5_1_0_regulated_entities(self) -> None:
-        """Test case for o_bpv5_1_0_regulated_entities
-
-        Get Regulated Entities
-        """
-        pass
-
-    def test_o_bpv5_1_0_suggested_session_timeout(self) -> None:
-        """Test case for o_bpv5_1_0_suggested_session_timeout
-
-        Get Suggested Session Timeout
-        """
-        pass
-
-    def test_o_bpv5_1_0_update_regulated_entity_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_update_regulated_entity_attribute
-
-        Update Regulated Entity Attribute
-        """
-        pass
-
-    def test_o_bpv5_1_0_waiting_for_godot(self) -> None:
-        """Test case for o_bpv5_1_0_waiting_for_godot
-
-        Waiting For Godot
-        """
-        pass
-
-    def test_o_bpv6_0_0_backup_bank_level_dynamic_entity(self) -> None:
-        """Test case for o_bpv6_0_0_backup_bank_level_dynamic_entity
+    def test_backup_bank_level_dynamic_entity(self) -> None:
+        """Test case for backup_bank_level_dynamic_entity
 
         Backup Bank Level Dynamic Entity
         """
         pass
 
-    def test_o_bpv6_0_0_backup_system_dynamic_entity(self) -> None:
-        """Test case for o_bpv6_0_0_backup_system_dynamic_entity
+    def test_backup_system_dynamic_entity(self) -> None:
+        """Test case for backup_system_dynamic_entity
 
         Backup System Level Dynamic Entity
         """
         pass
 
-    def test_o_bpv6_0_0_cleanup_orphaned_dynamic_entity_records(self) -> None:
-        """Test case for o_bpv6_0_0_cleanup_orphaned_dynamic_entity_records
+    def test_cleanup_orphaned_dynamic_entity_records(self) -> None:
+        """Test case for cleanup_orphaned_dynamic_entity_records
 
         Cleanup Orphaned Dynamic Entity Records
         """
         pass
 
-    def test_o_bpv6_0_0_create_api_product(self) -> None:
-        """Test case for o_bpv6_0_0_create_api_product
+    def test_config(self) -> None:
+        """Test case for config
+
+        Get API Configuration
+        """
+        pass
+
+    def test_create_api_product(self) -> None:
+        """Test case for create_api_product
 
         Create Api Product
         """
         pass
 
-    def test_o_bpv6_0_0_create_api_product_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_create_api_product_attribute
+    def test_create_api_product_attribute(self) -> None:
+        """Test case for create_api_product_attribute
 
         Create Api Product Attribute
         """
         pass
 
-    def test_o_bpv6_0_0_create_bank_level_dynamic_entity(self) -> None:
-        """Test case for o_bpv6_0_0_create_bank_level_dynamic_entity
+    def test_create_bank_level_dynamic_endpoint(self) -> None:
+        """Test case for create_bank_level_dynamic_endpoint
+
+        Create Bank Level Dynamic Endpoint
+        """
+        pass
+
+    def test_create_bank_level_dynamic_entity(self) -> None:
+        """Test case for create_bank_level_dynamic_entity
 
         Create Bank Level Dynamic Entity
         """
         pass
 
-    def test_o_bpv6_0_0_create_featured_api_collection(self) -> None:
-        """Test case for o_bpv6_0_0_create_featured_api_collection
+    def test_create_bank_level_endpoint_tag(self) -> None:
+        """Test case for create_bank_level_endpoint_tag
+
+        Create Bank Level Endpoint Tag
+        """
+        pass
+
+    def test_create_counterparty_attribute(self) -> None:
+        """Test case for create_counterparty_attribute
+
+        Create Counterparty Attribute
+        """
+        pass
+
+    def test_create_dynamic_endpoint(self) -> None:
+        """Test case for create_dynamic_endpoint
+
+        Create Dynamic Endpoint
+        """
+        pass
+
+    def test_create_featured_api_collection(self) -> None:
+        """Test case for create_featured_api_collection
 
         Create Featured Api Collection
         """
         pass
 
-    def test_o_bpv6_0_0_create_or_update_api_product(self) -> None:
-        """Test case for o_bpv6_0_0_create_or_update_api_product
+    def test_create_method_routing(self) -> None:
+        """Test case for create_method_routing
+
+        Create MethodRouting
+        """
+        pass
+
+    def test_create_or_update_api_product(self) -> None:
+        """Test case for create_or_update_api_product
 
         Create or Update Api Product
         """
         pass
 
-    def test_o_bpv6_0_0_create_system_dynamic_entity(self) -> None:
-        """Test case for o_bpv6_0_0_create_system_dynamic_entity
+    def test_create_regulated_entity(self) -> None:
+        """Test case for create_regulated_entity
+
+        Create Regulated Entity
+        """
+        pass
+
+    def test_create_regulated_entity_attribute(self) -> None:
+        """Test case for create_regulated_entity_attribute
+
+        Create Regulated Entity Attribute
+        """
+        pass
+
+    def test_create_system_dynamic_entity(self) -> None:
+        """Test case for create_system_dynamic_entity
 
         Create System Level Dynamic Entity
         """
         pass
 
-    def test_o_bpv6_0_0_delete_api_product(self) -> None:
-        """Test case for o_bpv6_0_0_delete_api_product
+    def test_create_system_level_endpoint_tag(self) -> None:
+        """Test case for create_system_level_endpoint_tag
+
+        Create System Level Endpoint Tag
+        """
+        pass
+
+    def test_delete_api_product(self) -> None:
+        """Test case for delete_api_product
 
         Delete Api Product
         """
         pass
 
-    def test_o_bpv6_0_0_delete_api_product_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_delete_api_product_attribute
+    def test_delete_api_product_attribute(self) -> None:
+        """Test case for delete_api_product_attribute
 
         Delete Api Product Attribute
         """
         pass
 
-    def test_o_bpv6_0_0_delete_featured_api_collection(self) -> None:
-        """Test case for o_bpv6_0_0_delete_featured_api_collection
+    def test_delete_bank_level_dynamic_endpoint(self) -> None:
+        """Test case for delete_bank_level_dynamic_endpoint
+
+         Delete Bank Level Dynamic Endpoint
+        """
+        pass
+
+    def test_delete_bank_level_dynamic_entity(self) -> None:
+        """Test case for delete_bank_level_dynamic_entity
+
+        Delete Bank Level Dynamic Entity
+        """
+        pass
+
+    def test_delete_bank_level_endpoint_tag(self) -> None:
+        """Test case for delete_bank_level_endpoint_tag
+
+        Delete Bank Level Endpoint Tag
+        """
+        pass
+
+    def test_delete_counterparty_attribute(self) -> None:
+        """Test case for delete_counterparty_attribute
+
+        Delete Counterparty Attribute
+        """
+        pass
+
+    def test_delete_dynamic_endpoint(self) -> None:
+        """Test case for delete_dynamic_endpoint
+
+         Delete Dynamic Endpoint
+        """
+        pass
+
+    def test_delete_featured_api_collection(self) -> None:
+        """Test case for delete_featured_api_collection
 
         Delete Featured Api Collection
         """
         pass
 
-    def test_o_bpv6_0_0_delete_system_dynamic_entity_cascade(self) -> None:
-        """Test case for o_bpv6_0_0_delete_system_dynamic_entity_cascade
+    def test_delete_method_routing(self) -> None:
+        """Test case for delete_method_routing
+
+        Delete MethodRouting
+        """
+        pass
+
+    def test_delete_my_dynamic_endpoint(self) -> None:
+        """Test case for delete_my_dynamic_endpoint
+
+        Delete My Dynamic Endpoint
+        """
+        pass
+
+    def test_delete_my_dynamic_entity(self) -> None:
+        """Test case for delete_my_dynamic_entity
+
+        Delete My Dynamic Entity
+        """
+        pass
+
+    def test_delete_regulated_entity(self) -> None:
+        """Test case for delete_regulated_entity
+
+        Delete Regulated Entity
+        """
+        pass
+
+    def test_delete_regulated_entity_attribute(self) -> None:
+        """Test case for delete_regulated_entity_attribute
+
+        Delete Regulated Entity Attribute
+        """
+        pass
+
+    def test_delete_system_dynamic_entity(self) -> None:
+        """Test case for delete_system_dynamic_entity
+
+        Delete System Level Dynamic Entity
+        """
+        pass
+
+    def test_delete_system_dynamic_entity_cascade(self) -> None:
+        """Test case for delete_system_dynamic_entity_cascade
 
         Delete System Level Dynamic Entity Cascade
         """
         pass
 
-    def test_o_bpv6_0_0_get_api_product(self) -> None:
-        """Test case for o_bpv6_0_0_get_api_product
+    def test_delete_system_level_endpoint_tag(self) -> None:
+        """Test case for delete_system_level_endpoint_tag
+
+        Delete System Level Endpoint Tag
+        """
+        pass
+
+    def test_elastic_search_metrics(self) -> None:
+        """Test case for elastic_search_metrics
+
+        Search API Metrics via Elasticsearch
+        """
+        pass
+
+    def test_get_adapter_info(self) -> None:
+        """Test case for get_adapter_info
+
+        Get Adapter Info
+        """
+        pass
+
+    def test_get_adapter_info_for_bank(self) -> None:
+        """Test case for get_adapter_info_for_bank
+
+        Get Adapter Info for a bank
+        """
+        pass
+
+    def test_get_all_counterparty_attributes(self) -> None:
+        """Test case for get_all_counterparty_attributes
+
+        Get All Counterparty Attributes
+        """
+        pass
+
+    def test_get_all_regulated_entity_attributes(self) -> None:
+        """Test case for get_all_regulated_entity_attributes
+
+        Get All Regulated Entity Attributes
+        """
+        pass
+
+    def test_get_api_product(self) -> None:
+        """Test case for get_api_product
 
         Get Api Product
         """
         pass
 
-    def test_o_bpv6_0_0_get_api_product_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_get_api_product_attribute
+    def test_get_api_product_attribute(self) -> None:
+        """Test case for get_api_product_attribute
 
         Get Api Product Attribute
         """
         pass
 
-    def test_o_bpv6_0_0_get_api_products(self) -> None:
-        """Test case for o_bpv6_0_0_get_api_products
+    def test_get_api_products(self) -> None:
+        """Test case for get_api_products
 
         Get Api Products
         """
         pass
 
-    def test_o_bpv6_0_0_get_available_personal_dynamic_entities(self) -> None:
-        """Test case for o_bpv6_0_0_get_available_personal_dynamic_entities
+    def test_get_api_tags(self) -> None:
+        """Test case for get_api_tags
+
+        Get API Tags
+        """
+        pass
+
+    def test_get_app_directory(self) -> None:
+        """Test case for get_app_directory
+
+        Get App Directory
+        """
+        pass
+
+    def test_get_available_personal_dynamic_entities(self) -> None:
+        """Test case for get_available_personal_dynamic_entities
 
         Get Available Personal Dynamic Entities
         """
         pass
 
-    def test_o_bpv6_0_0_get_bank_level_dynamic_entities(self) -> None:
-        """Test case for o_bpv6_0_0_get_bank_level_dynamic_entities
+    def test_get_bank_level_dynamic_endpoint(self) -> None:
+        """Test case for get_bank_level_dynamic_endpoint
+
+         Get Bank Level Dynamic Endpoint
+        """
+        pass
+
+    def test_get_bank_level_dynamic_endpoints(self) -> None:
+        """Test case for get_bank_level_dynamic_endpoints
+
+        Get Bank Level Dynamic Endpoints
+        """
+        pass
+
+    def test_get_bank_level_dynamic_entities(self) -> None:
+        """Test case for get_bank_level_dynamic_entities
 
         Get Bank Level Dynamic Entities
         """
         pass
 
-    def test_o_bpv6_0_0_get_cache_config(self) -> None:
-        """Test case for o_bpv6_0_0_get_cache_config
+    def test_get_bank_level_dynamic_resource_docs_obp(self) -> None:
+        """Test case for get_bank_level_dynamic_resource_docs_obp
+
+        Get Bank Level Dynamic Resource Docs
+        """
+        pass
+
+    def test_get_bank_level_endpoint_tags(self) -> None:
+        """Test case for get_bank_level_endpoint_tags
+
+        Get Bank Level Endpoint Tags
+        """
+        pass
+
+    def test_get_cache_config(self) -> None:
+        """Test case for get_cache_config
 
         Get Cache Configuration
         """
         pass
 
-    def test_o_bpv6_0_0_get_cache_info(self) -> None:
-        """Test case for o_bpv6_0_0_get_cache_info
+    def test_get_cache_info(self) -> None:
+        """Test case for get_cache_info
 
         Get Cache Information
         """
         pass
 
-    def test_o_bpv6_0_0_get_cache_namespaces(self) -> None:
-        """Test case for o_bpv6_0_0_get_cache_namespaces
+    def test_get_cache_namespaces(self) -> None:
+        """Test case for get_cache_namespaces
 
         Get Cache Namespaces
         """
         pass
 
-    def test_o_bpv6_0_0_get_config_props(self) -> None:
-        """Test case for o_bpv6_0_0_get_config_props
+    def test_get_call_context(self) -> None:
+        """Test case for get_call_context
+
+        Get the Call Context of a current call
+        """
+        pass
+
+    def test_get_config_props(self) -> None:
+        """Test case for get_config_props
 
         Get Config Props
         """
         pass
 
-    def test_o_bpv6_0_0_get_connector_call_counts(self) -> None:
-        """Test case for o_bpv6_0_0_get_connector_call_counts
+    def test_get_connector_call_counts(self) -> None:
+        """Test case for get_connector_call_counts
 
         Get Connector Call Counts
         """
         pass
 
-    def test_o_bpv6_0_0_get_connector_method_names(self) -> None:
-        """Test case for o_bpv6_0_0_get_connector_method_names
+    def test_get_connector_method_names(self) -> None:
+        """Test case for get_connector_method_names
 
         Get Connector Method Names
         """
         pass
 
-    def test_o_bpv6_0_0_get_connector_traces(self) -> None:
-        """Test case for o_bpv6_0_0_get_connector_traces
+    def test_get_connector_metrics(self) -> None:
+        """Test case for get_connector_metrics
+
+        Get Connector Metrics
+        """
+        pass
+
+    def test_get_connector_traces(self) -> None:
+        """Test case for get_connector_traces
 
         Get Connector Traces
         """
         pass
 
-    def test_o_bpv6_0_0_get_connectors(self) -> None:
-        """Test case for o_bpv6_0_0_get_connectors
+    def test_get_connectors(self) -> None:
+        """Test case for get_connectors
 
         Get Connectors
         """
         pass
 
-    def test_o_bpv6_0_0_get_current_consumer(self) -> None:
-        """Test case for o_bpv6_0_0_get_current_consumer
+    def test_get_counterparty_attribute_by_id(self) -> None:
+        """Test case for get_counterparty_attribute_by_id
+
+        Get Counterparty Attribute By ID
+        """
+        pass
+
+    def test_get_current_consumer(self) -> None:
+        """Test case for get_current_consumer
 
         Get Current Consumer
         """
         pass
 
-    def test_o_bpv6_0_0_get_database_pool_info(self) -> None:
-        """Test case for o_bpv6_0_0_get_database_pool_info
+    def test_get_database_pool_info(self) -> None:
+        """Test case for get_database_pool_info
 
         Get Database Pool Information
         """
         pass
 
-    def test_o_bpv6_0_0_get_dynamic_entity_diagnostics(self) -> None:
-        """Test case for o_bpv6_0_0_get_dynamic_entity_diagnostics
+    def test_get_dynamic_endpoint(self) -> None:
+        """Test case for get_dynamic_endpoint
+
+        Get Dynamic Endpoint
+        """
+        pass
+
+    def test_get_dynamic_endpoints(self) -> None:
+        """Test case for get_dynamic_endpoints
+
+         Get Dynamic Endpoints
+        """
+        pass
+
+    def test_get_dynamic_entity_diagnostics(self) -> None:
+        """Test case for get_dynamic_entity_diagnostics
 
         Get Dynamic Entity Diagnostics
         """
         pass
 
-    def test_o_bpv6_0_0_get_featured_api_collections_admin(self) -> None:
-        """Test case for o_bpv6_0_0_get_featured_api_collections_admin
+    def test_get_featured_api_collections_admin(self) -> None:
+        """Test case for get_featured_api_collections_admin
 
         Get Featured Api Collections (Admin)
         """
         pass
 
-    def test_o_bpv6_0_0_get_message_docs_json_schema(self) -> None:
-        """Test case for o_bpv6_0_0_get_message_docs_json_schema
+    def test_get_features(self) -> None:
+        """Test case for get_features
+
+        Get Features
+        """
+        pass
+
+    def test_get_mapper_database_info(self) -> None:
+        """Test case for get_mapper_database_info
+
+        Get Mapper Database Info
+        """
+        pass
+
+    def test_get_message_docs(self) -> None:
+        """Test case for get_message_docs
+
+        Get Message Docs
+        """
+        pass
+
+    def test_get_message_docs_json_schema(self) -> None:
+        """Test case for get_message_docs_json_schema
 
         Get Message Docs as JSON Schema
         """
         pass
 
-    def test_o_bpv6_0_0_get_metrics(self) -> None:
-        """Test case for o_bpv6_0_0_get_metrics
+    def test_get_message_docs_swagger(self) -> None:
+        """Test case for get_message_docs_swagger
+
+        Get Message Docs Swagger
+        """
+        pass
+
+    def test_get_method_routings(self) -> None:
+        """Test case for get_method_routings
+
+        Get MethodRoutings
+        """
+        pass
+
+    def test_get_metrics(self) -> None:
+        """Test case for get_metrics
 
         Get Metrics
         """
         pass
 
-    def test_o_bpv6_0_0_get_migrations(self) -> None:
-        """Test case for o_bpv6_0_0_get_migrations
+    def test_get_metrics_at_bank(self) -> None:
+        """Test case for get_metrics_at_bank
+
+        Get Metrics at Bank
+        """
+        pass
+
+    def test_get_migrations(self) -> None:
+        """Test case for get_migrations
 
         Get Database Migrations
         """
         pass
 
-    def test_o_bpv6_0_0_get_my_dynamic_entities(self) -> None:
-        """Test case for o_bpv6_0_0_get_my_dynamic_entities
+    def test_get_my_dynamic_endpoints(self) -> None:
+        """Test case for get_my_dynamic_endpoints
+
+        Get My Dynamic Endpoints
+        """
+        pass
+
+    def test_get_my_dynamic_entities(self) -> None:
+        """Test case for get_my_dynamic_entities
 
         Get My Dynamic Entities
         """
         pass
 
-    def test_o_bpv6_0_0_get_popular_apis(self) -> None:
-        """Test case for o_bpv6_0_0_get_popular_apis
+    def test_get_o_auth2_server_jwks_uris(self) -> None:
+        """Test case for get_o_auth2_server_jwks_uris
+
+        Get JSON Web Key (JWK) URIs
+        """
+        pass
+
+    def test_get_o_auth2_server_well_known(self) -> None:
+        """Test case for get_o_auth2_server_well_known
+
+        Get Well Known URIs
+        """
+        pass
+
+    def test_get_obp_connector_loopback(self) -> None:
+        """Test case for get_obp_connector_loopback
+
+        Get Connector Status (Loopback)
+        """
+        pass
+
+    def test_get_popular_apis(self) -> None:
+        """Test case for get_popular_apis
 
         Get Popular Endpoints
         """
         pass
 
-    def test_o_bpv6_0_0_get_reference_types(self) -> None:
-        """Test case for o_bpv6_0_0_get_reference_types
+    def test_get_rate_limiting_info(self) -> None:
+        """Test case for get_rate_limiting_info
+
+        Get Rate Limiting Info
+        """
+        pass
+
+    def test_get_reference_types(self) -> None:
+        """Test case for get_reference_types
 
         Get Reference Types for Dynamic Entities
         """
         pass
 
-    def test_o_bpv6_0_0_get_scanned_api_versions(self) -> None:
-        """Test case for o_bpv6_0_0_get_scanned_api_versions
+    def test_get_regulated_entity_attribute_by_id(self) -> None:
+        """Test case for get_regulated_entity_attribute_by_id
+
+        Get Regulated Entity Attribute By ID
+        """
+        pass
+
+    def test_get_regulated_entity_by_id(self) -> None:
+        """Test case for get_regulated_entity_by_id
+
+        Get Regulated Entity
+        """
+        pass
+
+    def test_get_resource_docs_obp(self) -> None:
+        """Test case for get_resource_docs_obp
+
+        Get Resource Docs
+        """
+        pass
+
+    def test_get_resource_docs_open_api31(self) -> None:
+        """Test case for get_resource_docs_open_api31
+
+        Get OpenAPI 3.1 documentation
+        """
+        pass
+
+    def test_get_resource_docs_swagger(self) -> None:
+        """Test case for get_resource_docs_swagger
+
+        Get Swagger documentation
+        """
+        pass
+
+    def test_get_scanned_api_versions(self) -> None:
+        """Test case for get_scanned_api_versions
 
         Get Scanned API Versions
         """
         pass
 
-    def test_o_bpv6_0_0_get_stored_procedure_connector_health(self) -> None:
-        """Test case for o_bpv6_0_0_get_stored_procedure_connector_health
+    def test_get_server_jwk(self) -> None:
+        """Test case for get_server_jwk
+
+        Get JSON Web Key (JWK)
+        """
+        pass
+
+    def test_get_stored_procedure_connector_health(self) -> None:
+        """Test case for get_stored_procedure_connector_health
 
         Get Stored Procedure Connector Health
         """
         pass
 
-    def test_o_bpv6_0_0_get_system_dynamic_entities(self) -> None:
-        """Test case for o_bpv6_0_0_get_system_dynamic_entities
+    def test_get_system_dynamic_entities(self) -> None:
+        """Test case for get_system_dynamic_entities
 
         Get System Dynamic Entities
         """
         pass
 
-    def test_o_bpv6_0_0_get_top_apis(self) -> None:
-        """Test case for o_bpv6_0_0_get_top_apis
+    def test_get_system_level_endpoint_tags(self) -> None:
+        """Test case for get_system_level_endpoint_tags
+
+        Get System Level Endpoint Tags
+        """
+        pass
+
+    def test_get_top_apis(self) -> None:
+        """Test case for get_top_apis
 
         Get Top APIs
         """
         pass
 
-    def test_o_bpv6_0_0_invalidate_cache_namespace(self) -> None:
-        """Test case for o_bpv6_0_0_invalidate_cache_namespace
+    def test_invalidate_cache_namespace(self) -> None:
+        """Test case for invalidate_cache_namespace
 
         Invalidate Cache Namespace
         """
         pass
 
-    def test_o_bpv6_0_0_root(self) -> None:
-        """Test case for o_bpv6_0_0_root
+    def test_log_cache_all_endpoint(self) -> None:
+        """Test case for log_cache_all_endpoint
+
+        Get All Level Log Cache
+        """
+        pass
+
+    def test_log_cache_debug_endpoint(self) -> None:
+        """Test case for log_cache_debug_endpoint
+
+        Get Debug Level Log Cache
+        """
+        pass
+
+    def test_log_cache_error_endpoint(self) -> None:
+        """Test case for log_cache_error_endpoint
+
+        Get Error Level Log Cache
+        """
+        pass
+
+    def test_log_cache_info_endpoint(self) -> None:
+        """Test case for log_cache_info_endpoint
+
+        Get Info Level Log Cache
+        """
+        pass
+
+    def test_log_cache_trace_endpoint(self) -> None:
+        """Test case for log_cache_trace_endpoint
+
+        Get Trace Level Log Cache
+        """
+        pass
+
+    def test_log_cache_warning_endpoint(self) -> None:
+        """Test case for log_cache_warning_endpoint
+
+        Get Warning Level Log Cache
+        """
+        pass
+
+    def test_regulated_entities(self) -> None:
+        """Test case for regulated_entities
+
+        Get Regulated Entities
+        """
+        pass
+
+    def test_root(self) -> None:
+        """Test case for root
 
         Get API Info (root)
         """
         pass
 
-    def test_o_bpv6_0_0_update_api_product_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_update_api_product_attribute
+    def test_suggested_session_timeout(self) -> None:
+        """Test case for suggested_session_timeout
+
+        Get Suggested Session Timeout
+        """
+        pass
+
+    def test_update_api_product_attribute(self) -> None:
+        """Test case for update_api_product_attribute
 
         Update Api Product Attribute
         """
         pass
 
-    def test_o_bpv6_0_0_update_bank_level_dynamic_entity(self) -> None:
-        """Test case for o_bpv6_0_0_update_bank_level_dynamic_entity
+    def test_update_bank_level_dynamic_endpoint_host(self) -> None:
+        """Test case for update_bank_level_dynamic_endpoint_host
+
+         Update Bank Level Dynamic Endpoint Host
+        """
+        pass
+
+    def test_update_bank_level_dynamic_entity(self) -> None:
+        """Test case for update_bank_level_dynamic_entity
 
         Update Bank Level Dynamic Entity
         """
         pass
 
-    def test_o_bpv6_0_0_update_featured_api_collection(self) -> None:
-        """Test case for o_bpv6_0_0_update_featured_api_collection
+    def test_update_bank_level_endpoint_tag(self) -> None:
+        """Test case for update_bank_level_endpoint_tag
+
+        Update Bank Level Endpoint Tag
+        """
+        pass
+
+    def test_update_counterparty_attribute(self) -> None:
+        """Test case for update_counterparty_attribute
+
+        Update Counterparty Attribute
+        """
+        pass
+
+    def test_update_dynamic_endpoint_host(self) -> None:
+        """Test case for update_dynamic_endpoint_host
+
+         Update Dynamic Endpoint Host
+        """
+        pass
+
+    def test_update_featured_api_collection(self) -> None:
+        """Test case for update_featured_api_collection
 
         Update Featured Api Collection
         """
         pass
 
-    def test_o_bpv6_0_0_update_my_dynamic_entity(self) -> None:
-        """Test case for o_bpv6_0_0_update_my_dynamic_entity
+    def test_update_method_routing(self) -> None:
+        """Test case for update_method_routing
+
+        Update MethodRouting
+        """
+        pass
+
+    def test_update_my_dynamic_entity(self) -> None:
+        """Test case for update_my_dynamic_entity
 
         Update My Dynamic Entity
         """
         pass
 
-    def test_o_bpv6_0_0_update_system_dynamic_entity(self) -> None:
-        """Test case for o_bpv6_0_0_update_system_dynamic_entity
+    def test_update_regulated_entity_attribute(self) -> None:
+        """Test case for update_regulated_entity_attribute
+
+        Update Regulated Entity Attribute
+        """
+        pass
+
+    def test_update_system_dynamic_entity(self) -> None:
+        """Test case for update_system_dynamic_entity
 
         Update System Level Dynamic Entity
+        """
+        pass
+
+    def test_update_system_level_endpoint_tag(self) -> None:
+        """Test case for update_system_level_endpoint_tag
+
+        Update System Level Endpoint Tag
+        """
+        pass
+
+    def test_verify_request_sign_response(self) -> None:
+        """Test case for verify_request_sign_response
+
+        Verify Request and Sign Response of a current call
+        """
+        pass
+
+    def test_waiting_for_godot(self) -> None:
+        """Test case for waiting_for_godot
+
+        Waiting For Godot
         """
         pass
 

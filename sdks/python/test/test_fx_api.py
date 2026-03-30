@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,24 +27,24 @@ class TestFXApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv2_2_0_create_fx(self) -> None:
-        """Test case for o_bpv2_2_0_create_fx
+    def test_create_fx(self) -> None:
+        """Test case for create_fx
 
         Create Fx
         """
         pass
 
-    def test_o_bpv2_2_0_get_current_fx_rate(self) -> None:
-        """Test case for o_bpv2_2_0_get_current_fx_rate
+    def test_get_currencies_at_bank(self) -> None:
+        """Test case for get_currencies_at_bank
 
-        Get Current FxRate
+        Get Currencies at a Bank
         """
         pass
 
-    def test_o_bpv5_1_0_get_currencies_at_bank(self) -> None:
-        """Test case for o_bpv5_1_0_get_currencies_at_bank
+    def test_get_current_fx_rate(self) -> None:
+        """Test case for get_current_fx_rate
 
-        Get Currencies at a Bank
+        Get Current FxRate
         """
         pass
 

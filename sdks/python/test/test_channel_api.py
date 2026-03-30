@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,43 +27,43 @@ class TestChannelApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv6_0_0_delete_signal_channel(self) -> None:
-        """Test case for o_bpv6_0_0_delete_signal_channel
+    def test_delete_signal_channel(self) -> None:
+        """Test case for delete_signal_channel
 
         Delete Signal Channel
         """
         pass
 
-    def test_o_bpv6_0_0_get_signal_channel_info(self) -> None:
-        """Test case for o_bpv6_0_0_get_signal_channel_info
+    def test_get_signal_channel_info(self) -> None:
+        """Test case for get_signal_channel_info
 
         Get Signal Channel Info
         """
         pass
 
-    def test_o_bpv6_0_0_get_signal_channels(self) -> None:
-        """Test case for o_bpv6_0_0_get_signal_channels
+    def test_get_signal_channels(self) -> None:
+        """Test case for get_signal_channels
 
         List Signal Channels
         """
         pass
 
-    def test_o_bpv6_0_0_get_signal_messages(self) -> None:
-        """Test case for o_bpv6_0_0_get_signal_messages
+    def test_get_signal_messages(self) -> None:
+        """Test case for get_signal_messages
 
         Get Signal Messages
         """
         pass
 
-    def test_o_bpv6_0_0_get_signal_stats(self) -> None:
-        """Test case for o_bpv6_0_0_get_signal_stats
+    def test_get_signal_stats(self) -> None:
+        """Test case for get_signal_stats
 
         Get Signal Channel Stats
         """
         pass
 
-    def test_o_bpv6_0_0_publish_signal_message(self) -> None:
-        """Test case for o_bpv6_0_0_publish_signal_message
+    def test_publish_signal_message(self) -> None:
+        """Test case for publish_signal_message
 
         Publish Signal Message
         """

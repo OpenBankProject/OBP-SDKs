@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,29 +27,29 @@ class TestAccountApplicationApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv3_1_0_create_account_application(self) -> None:
-        """Test case for o_bpv3_1_0_create_account_application
+    def test_create_account_application(self) -> None:
+        """Test case for create_account_application
 
         Create Account Application
         """
         pass
 
-    def test_o_bpv3_1_0_get_account_application(self) -> None:
-        """Test case for o_bpv3_1_0_get_account_application
+    def test_get_account_application(self) -> None:
+        """Test case for get_account_application
 
         Get Account Application by Id
         """
         pass
 
-    def test_o_bpv3_1_0_get_account_applications(self) -> None:
-        """Test case for o_bpv3_1_0_get_account_applications
+    def test_get_account_applications(self) -> None:
+        """Test case for get_account_applications
 
         Get Account Applications
         """
         pass
 
-    def test_o_bpv3_1_0_update_account_application_status(self) -> None:
-        """Test case for o_bpv3_1_0_update_account_application_status
+    def test_update_account_application_status(self) -> None:
+        """Test case for update_account_application_status
 
         Update Account Application Status
         """

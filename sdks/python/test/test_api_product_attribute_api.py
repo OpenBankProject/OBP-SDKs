@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,29 +27,29 @@ class TestApiProductAttributeApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv6_0_0_create_api_product_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_create_api_product_attribute
+    def test_create_api_product_attribute(self) -> None:
+        """Test case for create_api_product_attribute
 
         Create Api Product Attribute
         """
         pass
 
-    def test_o_bpv6_0_0_delete_api_product_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_delete_api_product_attribute
+    def test_delete_api_product_attribute(self) -> None:
+        """Test case for delete_api_product_attribute
 
         Delete Api Product Attribute
         """
         pass
 
-    def test_o_bpv6_0_0_get_api_product_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_get_api_product_attribute
+    def test_get_api_product_attribute(self) -> None:
+        """Test case for get_api_product_attribute
 
         Get Api Product Attribute
         """
         pass
 
-    def test_o_bpv6_0_0_update_api_product_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_update_api_product_attribute
+    def test_update_api_product_attribute(self) -> None:
+        """Test case for update_api_product_attribute
 
         Update Api Product Attribute
         """

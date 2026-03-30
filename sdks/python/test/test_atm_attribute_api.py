@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,36 +27,36 @@ class TestATMAttributeApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv5_1_0_create_atm_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_create_atm_attribute
+    def test_create_atm_attribute(self) -> None:
+        """Test case for create_atm_attribute
 
         Create ATM Attribute
         """
         pass
 
-    def test_o_bpv5_1_0_delete_atm_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_delete_atm_attribute
+    def test_delete_atm_attribute(self) -> None:
+        """Test case for delete_atm_attribute
 
         Delete ATM Attribute
         """
         pass
 
-    def test_o_bpv5_1_0_get_atm_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_get_atm_attribute
+    def test_get_atm_attribute(self) -> None:
+        """Test case for get_atm_attribute
 
         Get ATM Attribute By ATM_ATTRIBUTE_ID
         """
         pass
 
-    def test_o_bpv5_1_0_get_atm_attributes(self) -> None:
-        """Test case for o_bpv5_1_0_get_atm_attributes
+    def test_get_atm_attributes(self) -> None:
+        """Test case for get_atm_attributes
 
         Get ATM Attributes
         """
         pass
 
-    def test_o_bpv5_1_0_update_atm_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_update_atm_attribute
+    def test_update_atm_attribute(self) -> None:
+        """Test case for update_atm_attribute
 
         Update ATM Attribute
         """

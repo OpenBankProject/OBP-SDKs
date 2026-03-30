@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,78 +27,78 @@ class TestABACApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv6_0_0_create_abac_rule(self) -> None:
-        """Test case for o_bpv6_0_0_create_abac_rule
+    def test_create_abac_rule(self) -> None:
+        """Test case for create_abac_rule
 
         Create ABAC Rule
         """
         pass
 
-    def test_o_bpv6_0_0_delete_abac_rule(self) -> None:
-        """Test case for o_bpv6_0_0_delete_abac_rule
+    def test_delete_abac_rule(self) -> None:
+        """Test case for delete_abac_rule
 
         Delete ABAC Rule
         """
         pass
 
-    def test_o_bpv6_0_0_execute_abac_policy(self) -> None:
-        """Test case for o_bpv6_0_0_execute_abac_policy
+    def test_execute_abac_policy(self) -> None:
+        """Test case for execute_abac_policy
 
         Execute ABAC Policy
         """
         pass
 
-    def test_o_bpv6_0_0_execute_abac_rule(self) -> None:
-        """Test case for o_bpv6_0_0_execute_abac_rule
+    def test_execute_abac_rule(self) -> None:
+        """Test case for execute_abac_rule
 
         Execute ABAC Rule
         """
         pass
 
-    def test_o_bpv6_0_0_get_abac_policies(self) -> None:
-        """Test case for o_bpv6_0_0_get_abac_policies
+    def test_get_abac_policies(self) -> None:
+        """Test case for get_abac_policies
 
         Get ABAC Policies
         """
         pass
 
-    def test_o_bpv6_0_0_get_abac_rule(self) -> None:
-        """Test case for o_bpv6_0_0_get_abac_rule
+    def test_get_abac_rule(self) -> None:
+        """Test case for get_abac_rule
 
         Get ABAC Rule
         """
         pass
 
-    def test_o_bpv6_0_0_get_abac_rule_schema(self) -> None:
-        """Test case for o_bpv6_0_0_get_abac_rule_schema
+    def test_get_abac_rule_schema(self) -> None:
+        """Test case for get_abac_rule_schema
 
         Get ABAC Rule Schema
         """
         pass
 
-    def test_o_bpv6_0_0_get_abac_rules(self) -> None:
-        """Test case for o_bpv6_0_0_get_abac_rules
+    def test_get_abac_rules(self) -> None:
+        """Test case for get_abac_rules
 
         Get ABAC Rules
         """
         pass
 
-    def test_o_bpv6_0_0_get_abac_rules_by_policy(self) -> None:
-        """Test case for o_bpv6_0_0_get_abac_rules_by_policy
+    def test_get_abac_rules_by_policy(self) -> None:
+        """Test case for get_abac_rules_by_policy
 
         Get ABAC Rules by Policy
         """
         pass
 
-    def test_o_bpv6_0_0_update_abac_rule(self) -> None:
-        """Test case for o_bpv6_0_0_update_abac_rule
+    def test_update_abac_rule(self) -> None:
+        """Test case for update_abac_rule
 
         Update ABAC Rule
         """
         pass
 
-    def test_o_bpv6_0_0_validate_abac_rule(self) -> None:
-        """Test case for o_bpv6_0_0_validate_abac_rule
+    def test_validate_abac_rule(self) -> None:
+        """Test case for validate_abac_rule
 
         Validate ABAC Rule
         """

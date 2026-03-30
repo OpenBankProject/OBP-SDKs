@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,78 +27,78 @@ class TestDynamicResourceDocApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv4_0_0_build_dynamic_endpoint_template(self) -> None:
-        """Test case for o_bpv4_0_0_build_dynamic_endpoint_template
+    def test_build_dynamic_endpoint_template(self) -> None:
+        """Test case for build_dynamic_endpoint_template
 
         Create Dynamic Resource Doc endpoint code
         """
         pass
 
-    def test_o_bpv4_0_0_create_bank_level_dynamic_resource_doc(self) -> None:
-        """Test case for o_bpv4_0_0_create_bank_level_dynamic_resource_doc
+    def test_create_bank_level_dynamic_resource_doc(self) -> None:
+        """Test case for create_bank_level_dynamic_resource_doc
 
         Create Bank Level Dynamic Resource Doc
         """
         pass
 
-    def test_o_bpv4_0_0_create_dynamic_resource_doc(self) -> None:
-        """Test case for o_bpv4_0_0_create_dynamic_resource_doc
+    def test_create_dynamic_resource_doc(self) -> None:
+        """Test case for create_dynamic_resource_doc
 
         Create Dynamic Resource Doc
         """
         pass
 
-    def test_o_bpv4_0_0_delete_bank_level_dynamic_resource_doc(self) -> None:
-        """Test case for o_bpv4_0_0_delete_bank_level_dynamic_resource_doc
+    def test_delete_bank_level_dynamic_resource_doc(self) -> None:
+        """Test case for delete_bank_level_dynamic_resource_doc
 
         Delete Bank Level Dynamic Resource Doc
         """
         pass
 
-    def test_o_bpv4_0_0_delete_dynamic_resource_doc(self) -> None:
-        """Test case for o_bpv4_0_0_delete_dynamic_resource_doc
+    def test_delete_dynamic_resource_doc(self) -> None:
+        """Test case for delete_dynamic_resource_doc
 
         Delete Dynamic Resource Doc
         """
         pass
 
-    def test_o_bpv4_0_0_get_all_bank_level_dynamic_resource_docs(self) -> None:
-        """Test case for o_bpv4_0_0_get_all_bank_level_dynamic_resource_docs
+    def test_get_all_bank_level_dynamic_resource_docs(self) -> None:
+        """Test case for get_all_bank_level_dynamic_resource_docs
 
         Get all Bank Level Dynamic Resource Docs
         """
         pass
 
-    def test_o_bpv4_0_0_get_all_dynamic_resource_docs(self) -> None:
-        """Test case for o_bpv4_0_0_get_all_dynamic_resource_docs
+    def test_get_all_dynamic_resource_docs(self) -> None:
+        """Test case for get_all_dynamic_resource_docs
 
         Get all Dynamic Resource Docs
         """
         pass
 
-    def test_o_bpv4_0_0_get_bank_level_dynamic_resource_doc(self) -> None:
-        """Test case for o_bpv4_0_0_get_bank_level_dynamic_resource_doc
+    def test_get_bank_level_dynamic_resource_doc(self) -> None:
+        """Test case for get_bank_level_dynamic_resource_doc
 
         Get Bank Level Dynamic Resource Doc by Id
         """
         pass
 
-    def test_o_bpv4_0_0_get_dynamic_resource_doc(self) -> None:
-        """Test case for o_bpv4_0_0_get_dynamic_resource_doc
+    def test_get_dynamic_resource_doc(self) -> None:
+        """Test case for get_dynamic_resource_doc
 
         Get Dynamic Resource Doc by Id
         """
         pass
 
-    def test_o_bpv4_0_0_update_bank_level_dynamic_resource_doc(self) -> None:
-        """Test case for o_bpv4_0_0_update_bank_level_dynamic_resource_doc
+    def test_update_bank_level_dynamic_resource_doc(self) -> None:
+        """Test case for update_bank_level_dynamic_resource_doc
 
         Update Bank Level Dynamic Resource Doc
         """
         pass
 
-    def test_o_bpv4_0_0_update_dynamic_resource_doc(self) -> None:
-        """Test case for o_bpv4_0_0_update_dynamic_resource_doc
+    def test_update_dynamic_resource_doc(self) -> None:
+        """Test case for update_dynamic_resource_doc
 
         Update Dynamic Resource Doc
         """

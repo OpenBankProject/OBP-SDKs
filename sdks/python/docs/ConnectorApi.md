@@ -1,15 +1,15 @@
 # obp_python.ConnectorApi
 
-All URIs are relative to *https://apisandbox.openbankproject.com*
+All URIs are relative to *http://127.0.0.1:8080*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**o_bpv6_0_0_get_connectors**](ConnectorApi.md#o_bpv6_0_0_get_connectors) | **GET** /obp/v6.0.0/system/connectors | Get Connectors
-[**o_bpv6_0_0_get_stored_procedure_connector_health**](ConnectorApi.md#o_bpv6_0_0_get_stored_procedure_connector_health) | **GET** /obp/v6.0.0/system/connectors/stored_procedure_vDec2019/health | Get Stored Procedure Connector Health
+[**get_connectors**](ConnectorApi.md#get_connectors) | **GET** /obp/v6.0.0/system/connectors | Get Connectors
+[**get_stored_procedure_connector_health**](ConnectorApi.md#get_stored_procedure_connector_health) | **GET** /obp/v6.0.0/system/connectors/stored_procedure_vDec2019/health | Get Stored Procedure Connector Health
 
 
-# **o_bpv6_0_0_get_connectors**
-> OBPv600GetConnectors200Response o_bpv6_0_0_get_connectors()
+# **get_connectors**
+> GetConnectors200Response get_connectors()
 
 Get Connectors
 
@@ -39,8 +39,8 @@ This depends on the <code>connector</code> and <code>starConnector_supported_typ
 <p>Use this endpoint to discover which connectors are available when configuring Method Routing.<br />
 A connector is available for method routing if it matches the <code>connector</code> prop setting,<br />
 or if <code>connector=star</code> and the connector is listed in <code>starConnector_supported_types</code>.</p>
-<p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
-<p>CanGetConnectorNames entitlement is required.</p>
+<p>Authentication is Optional.</p>
+<p>User Authentication is Optional. The User need not be logged in.</p>
 <p><strong>JSON response body fields:</strong></p>
 <p><a href="/glossary#connector_name"><strong>connector_name</strong></a>:</p>
 <p><a href="/glossary#"><strong>connectors</strong></a>: connectors</p>
@@ -49,40 +49,19 @@ or if <code>connector=star</code> and the connector is listed in <code>starConne
 
 ### Example
 
-* OAuth Authentication (OAuth2):
-* Api Key Authentication (GatewayLogin):
-* Api Key Authentication (DirectLogin):
 
 ```python
 import obp_python
-from obp_python.models.obpv600_get_connectors200_response import OBPv600GetConnectors200Response
+from obp_python.models.get_connectors200_response import GetConnectors200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
-# The client must configure the authentication and authorization parameters
-# in accordance with the API server security policy.
-# Examples for each auth method are provided below, use the example that
-# satisfies your auth use case.
-
-configuration.access_token = os.environ["ACCESS_TOKEN"]
-
-# Configure API key authorization: GatewayLogin
-configuration.api_key['GatewayLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['GatewayLogin'] = 'Bearer'
-
-# Configure API key authorization: DirectLogin
-configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['DirectLogin'] = 'Bearer'
 
 # Enter a context with an instance of the API client
 with obp_python.ApiClient(configuration) as api_client:
@@ -91,11 +70,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get Connectors
-        api_response = api_instance.o_bpv6_0_0_get_connectors()
-        print("The response of ConnectorApi->o_bpv6_0_0_get_connectors:\n")
+        api_response = api_instance.get_connectors()
+        print("The response of ConnectorApi->get_connectors:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling ConnectorApi->o_bpv6_0_0_get_connectors: %s\n" % e)
+        print("Exception when calling ConnectorApi->get_connectors: %s\n" % e)
 ```
 
 
@@ -106,11 +85,11 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**OBPv600GetConnectors200Response**](OBPv600GetConnectors200Response.md)
+[**GetConnectors200Response**](GetConnectors200Response.md)
 
 ### Authorization
 
-[OAuth2](../README.md#OAuth2), [GatewayLogin](../README.md#GatewayLogin), [DirectLogin](../README.md#DirectLogin)
+No authorization required
 
 ### HTTP request headers
 
@@ -126,8 +105,8 @@ This endpoint does not need any parameter.
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv6_0_0_get_stored_procedure_connector_health**
-> OBPv600GetStoredProcedureConnectorHealth200Response o_bpv6_0_0_get_stored_procedure_connector_health()
+# **get_stored_procedure_connector_health**
+> GetStoredProcedureConnectorHealth200Response get_stored_procedure_connector_health()
 
 Get Stored Procedure Connector Health
 
@@ -164,14 +143,14 @@ The response time depends on the connection pool timeout and JDBC driver setting
 
 ```python
 import obp_python
-from obp_python.models.obpv600_get_stored_procedure_connector_health200_response import OBPv600GetStoredProcedureConnectorHealth200Response
+from obp_python.models.get_stored_procedure_connector_health200_response import GetStoredProcedureConnectorHealth200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -200,11 +179,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get Stored Procedure Connector Health
-        api_response = api_instance.o_bpv6_0_0_get_stored_procedure_connector_health()
-        print("The response of ConnectorApi->o_bpv6_0_0_get_stored_procedure_connector_health:\n")
+        api_response = api_instance.get_stored_procedure_connector_health()
+        print("The response of ConnectorApi->get_stored_procedure_connector_health:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling ConnectorApi->o_bpv6_0_0_get_stored_procedure_connector_health: %s\n" % e)
+        print("Exception when calling ConnectorApi->get_stored_procedure_connector_health: %s\n" % e)
 ```
 
 
@@ -215,7 +194,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**OBPv600GetStoredProcedureConnectorHealth200Response**](OBPv600GetStoredProcedureConnectorHealth200Response.md)
+[**GetStoredProcedureConnectorHealth200Response**](GetStoredProcedureConnectorHealth200Response.md)
 
 ### Authorization
 

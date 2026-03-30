@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,57 +27,57 @@ class TestCustomerAttributeApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv4_0_0_create_customer_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_create_customer_attribute
+    def test_create_customer_attribute(self) -> None:
+        """Test case for create_customer_attribute
 
         Create Customer Attribute
         """
         pass
 
-    def test_o_bpv4_0_0_create_or_update_customer_attribute_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_create_or_update_customer_attribute_attribute_definition
+    def test_create_or_update_customer_attribute_attribute_definition(self) -> None:
+        """Test case for create_or_update_customer_attribute_attribute_definition
 
         Create or Update Customer Attribute Definition
         """
         pass
 
-    def test_o_bpv4_0_0_delete_customer_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_delete_customer_attribute
+    def test_delete_customer_attribute(self) -> None:
+        """Test case for delete_customer_attribute
 
         Delete Customer Attribute
         """
         pass
 
-    def test_o_bpv4_0_0_delete_customer_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_delete_customer_attribute_definition
+    def test_delete_customer_attribute_definition(self) -> None:
+        """Test case for delete_customer_attribute_definition
 
         Delete Customer Attribute Definition
         """
         pass
 
-    def test_o_bpv4_0_0_get_customer_attribute_by_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_customer_attribute_by_id
+    def test_get_customer_attribute_by_id(self) -> None:
+        """Test case for get_customer_attribute_by_id
 
         Get Customer Attribute By Id
         """
         pass
 
-    def test_o_bpv4_0_0_get_customer_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_get_customer_attribute_definition
+    def test_get_customer_attribute_definition(self) -> None:
+        """Test case for get_customer_attribute_definition
 
         Get Customer Attribute Definition
         """
         pass
 
-    def test_o_bpv4_0_0_get_customer_attributes(self) -> None:
-        """Test case for o_bpv4_0_0_get_customer_attributes
+    def test_get_customer_attributes(self) -> None:
+        """Test case for get_customer_attributes
 
         Get Customer Attributes
         """
         pass
 
-    def test_o_bpv4_0_0_update_customer_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_update_customer_attribute
+    def test_update_customer_attribute(self) -> None:
+        """Test case for update_customer_attribute
 
         Update Customer Attribute
         """

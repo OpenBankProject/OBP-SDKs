@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,71 +27,71 @@ class TestMetricApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv2_0_0_elastic_search_metrics(self) -> None:
-        """Test case for o_bpv2_0_0_elastic_search_metrics
+    def test_elastic_search_metrics(self) -> None:
+        """Test case for elastic_search_metrics
 
         Search API Metrics via Elasticsearch
         """
         pass
 
-    def test_o_bpv2_2_0_get_connector_metrics(self) -> None:
-        """Test case for o_bpv2_2_0_get_connector_metrics
-
-        Get Connector Metrics
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_metrics_top_consumers(self) -> None:
-        """Test case for o_bpv3_1_0_get_metrics_top_consumers
-
-        Get Top Consumers
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_metrics_at_bank(self) -> None:
-        """Test case for o_bpv5_0_0_get_metrics_at_bank
-
-        Get Metrics at Bank
-        """
-        pass
-
-    def test_o_bpv6_0_0_get_aggregate_metrics(self) -> None:
-        """Test case for o_bpv6_0_0_get_aggregate_metrics
+    def test_get_aggregate_metrics(self) -> None:
+        """Test case for get_aggregate_metrics
 
         Get Aggregate Metrics
         """
         pass
 
-    def test_o_bpv6_0_0_get_connector_call_counts(self) -> None:
-        """Test case for o_bpv6_0_0_get_connector_call_counts
+    def test_get_connector_call_counts(self) -> None:
+        """Test case for get_connector_call_counts
 
         Get Connector Call Counts
         """
         pass
 
-    def test_o_bpv6_0_0_get_connector_traces(self) -> None:
-        """Test case for o_bpv6_0_0_get_connector_traces
+    def test_get_connector_metrics(self) -> None:
+        """Test case for get_connector_metrics
+
+        Get Connector Metrics
+        """
+        pass
+
+    def test_get_connector_traces(self) -> None:
+        """Test case for get_connector_traces
 
         Get Connector Traces
         """
         pass
 
-    def test_o_bpv6_0_0_get_metrics(self) -> None:
-        """Test case for o_bpv6_0_0_get_metrics
+    def test_get_metrics(self) -> None:
+        """Test case for get_metrics
 
         Get Metrics
         """
         pass
 
-    def test_o_bpv6_0_0_get_popular_apis(self) -> None:
-        """Test case for o_bpv6_0_0_get_popular_apis
+    def test_get_metrics_at_bank(self) -> None:
+        """Test case for get_metrics_at_bank
+
+        Get Metrics at Bank
+        """
+        pass
+
+    def test_get_metrics_top_consumers(self) -> None:
+        """Test case for get_metrics_top_consumers
+
+        Get Top Consumers
+        """
+        pass
+
+    def test_get_popular_apis(self) -> None:
+        """Test case for get_popular_apis
 
         Get Popular Endpoints
         """
         pass
 
-    def test_o_bpv6_0_0_get_top_apis(self) -> None:
-        """Test case for o_bpv6_0_0_get_top_apis
+    def test_get_top_apis(self) -> None:
+        """Test case for get_top_apis
 
         Get Top APIs
         """

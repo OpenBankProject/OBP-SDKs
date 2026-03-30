@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,22 +27,22 @@ class TestOwnerViewRequiredApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv5_1_0_create_user_with_account_access_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_create_user_with_account_access_by_id
+    def test_create_user_with_account_access_by_id(self) -> None:
+        """Test case for create_user_with_account_access_by_id
 
         Create (DAuth) User with Account Access
         """
         pass
 
-    def test_o_bpv5_1_0_grant_user_access_to_view_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_grant_user_access_to_view_by_id
+    def test_grant_user_access_to_view_by_id(self) -> None:
+        """Test case for grant_user_access_to_view_by_id
 
         Grant User access to View
         """
         pass
 
-    def test_o_bpv5_1_0_revoke_user_access_to_view_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_revoke_user_access_to_view_by_id
+    def test_revoke_user_access_to_view_by_id(self) -> None:
+        """Test case for revoke_user_access_to_view_by_id
 
         Revoke User access to View
         """

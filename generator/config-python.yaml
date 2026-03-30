@@ -1,10 +1,10 @@
 generatorName: python
 outputDir: ../sdks/python
-inputSpec: ../openapi-spec/obp-openapi.json
+inputSpec: ../openapi-spec/obp-openapi-simplified.json
 additionalProperties:
   packageName: obp_python
   projectName: obp-python
   packageVersion: "1.0.0"
   packageUrl: https://github.com/OpenBankProject/OBP-SDKs
   developerOrganization: TESOBE GmbH
-  licenseInfo: Apache-2.0
+  licenseInfo: AGPL-3.0

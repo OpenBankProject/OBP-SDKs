@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,164 +27,164 @@ class TestBankApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv2_0_0_get_transaction_types(self) -> None:
-        """Test case for o_bpv2_0_0_get_transaction_types
-
-        Get Transaction Types at Bank
-        """
-        pass
-
-    def test_o_bpv2_1_0_create_transaction_type(self) -> None:
-        """Test case for o_bpv2_1_0_create_transaction_type
-
-        Create Transaction Type at bank
-        """
-        pass
-
-    def test_o_bpv2_1_0_get_transaction_request_types_supported_by_bank(self) -> None:
-        """Test case for o_bpv2_1_0_get_transaction_request_types_supported_by_bank
-
-        Get Transaction Request Types at Bank
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_branch(self) -> None:
-        """Test case for o_bpv3_0_0_get_branch
-
-        Get Branch
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_branches(self) -> None:
-        """Test case for o_bpv3_0_0_get_branches
-
-        Get Branches for a Bank
-        """
-        pass
-
-    def test_o_bpv3_1_0_create_account_webhook(self) -> None:
-        """Test case for o_bpv3_1_0_create_account_webhook
+    def test_create_account_webhook(self) -> None:
+        """Test case for create_account_webhook
 
         Create an Account Webhook
         """
         pass
 
-    def test_o_bpv3_1_0_enable_disable_account_webhook(self) -> None:
-        """Test case for o_bpv3_1_0_enable_disable_account_webhook
-
-        Enable/Disable an Account Webhook
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_account_webhooks(self) -> None:
-        """Test case for o_bpv3_1_0_get_account_webhooks
-
-        Get Account Webhooks
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_bank_account_notification_webhook(self) -> None:
-        """Test case for o_bpv4_0_0_create_bank_account_notification_webhook
-
-        Create bank level Account Notification Webhook
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_bank_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_create_bank_attribute
-
-        Create Bank Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_or_update_bank_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_create_or_update_bank_attribute_definition
-
-        Create or Update Bank Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_settlement_account(self) -> None:
-        """Test case for o_bpv4_0_0_create_settlement_account
-
-        Create Settlement Account
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_system_account_notification_webhook(self) -> None:
-        """Test case for o_bpv4_0_0_create_system_account_notification_webhook
-
-        Create system level Account Notification Webhook
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_bank_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_delete_bank_attribute
-
-        Delete Bank Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_bank_cascade(self) -> None:
-        """Test case for o_bpv4_0_0_delete_bank_cascade
-
-        Delete Bank Cascade
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_bank_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_get_bank_attribute
-
-        Get Bank Attribute By BANK_ATTRIBUTE_ID
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_bank_attributes(self) -> None:
-        """Test case for o_bpv4_0_0_get_bank_attributes
-
-        Get Bank Attributes
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_settlement_accounts(self) -> None:
-        """Test case for o_bpv4_0_0_get_settlement_accounts
-
-        Get Settlement accounts at Bank
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_bank_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_update_bank_attribute
-
-        Update Bank Attribute
-        """
-        pass
-
-    def test_o_bpv5_0_0_update_bank(self) -> None:
-        """Test case for o_bpv5_0_0_update_bank
-
-        Update Bank
-        """
-        pass
-
-    def test_o_bpv6_0_0_create_bank(self) -> None:
-        """Test case for o_bpv6_0_0_create_bank
+    def test_create_bank(self) -> None:
+        """Test case for create_bank
 
         Create Bank
         """
         pass
 
-    def test_o_bpv6_0_0_get_bank(self) -> None:
-        """Test case for o_bpv6_0_0_get_bank
+    def test_create_bank_account_notification_webhook(self) -> None:
+        """Test case for create_bank_account_notification_webhook
+
+        Create bank level Account Notification Webhook
+        """
+        pass
+
+    def test_create_bank_attribute(self) -> None:
+        """Test case for create_bank_attribute
+
+        Create Bank Attribute
+        """
+        pass
+
+    def test_create_or_update_bank_attribute_definition(self) -> None:
+        """Test case for create_or_update_bank_attribute_definition
+
+        Create or Update Bank Attribute Definition
+        """
+        pass
+
+    def test_create_settlement_account(self) -> None:
+        """Test case for create_settlement_account
+
+        Create Settlement Account
+        """
+        pass
+
+    def test_create_system_account_notification_webhook(self) -> None:
+        """Test case for create_system_account_notification_webhook
+
+        Create system level Account Notification Webhook
+        """
+        pass
+
+    def test_create_transaction_type(self) -> None:
+        """Test case for create_transaction_type
+
+        Create Transaction Type at bank
+        """
+        pass
+
+    def test_delete_bank_attribute(self) -> None:
+        """Test case for delete_bank_attribute
+
+        Delete Bank Attribute
+        """
+        pass
+
+    def test_delete_bank_cascade(self) -> None:
+        """Test case for delete_bank_cascade
+
+        Delete Bank Cascade
+        """
+        pass
+
+    def test_enable_disable_account_webhook(self) -> None:
+        """Test case for enable_disable_account_webhook
+
+        Enable/Disable an Account Webhook
+        """
+        pass
+
+    def test_get_account_webhooks(self) -> None:
+        """Test case for get_account_webhooks
+
+        Get Account Webhooks
+        """
+        pass
+
+    def test_get_bank(self) -> None:
+        """Test case for get_bank
 
         Get Bank
         """
         pass
 
-    def test_o_bpv6_0_0_get_banks(self) -> None:
-        """Test case for o_bpv6_0_0_get_banks
+    def test_get_bank_attribute(self) -> None:
+        """Test case for get_bank_attribute
+
+        Get Bank Attribute By BANK_ATTRIBUTE_ID
+        """
+        pass
+
+    def test_get_bank_attributes(self) -> None:
+        """Test case for get_bank_attributes
+
+        Get Bank Attributes
+        """
+        pass
+
+    def test_get_banks(self) -> None:
+        """Test case for get_banks
 
         Get Banks
+        """
+        pass
+
+    def test_get_branch(self) -> None:
+        """Test case for get_branch
+
+        Get Branch
+        """
+        pass
+
+    def test_get_branches(self) -> None:
+        """Test case for get_branches
+
+        Get Branches for a Bank
+        """
+        pass
+
+    def test_get_settlement_accounts(self) -> None:
+        """Test case for get_settlement_accounts
+
+        Get Settlement accounts at Bank
+        """
+        pass
+
+    def test_get_transaction_request_types_supported_by_bank(self) -> None:
+        """Test case for get_transaction_request_types_supported_by_bank
+
+        Get Transaction Request Types at Bank
+        """
+        pass
+
+    def test_get_transaction_types(self) -> None:
+        """Test case for get_transaction_types
+
+        Get Transaction Types at Bank
+        """
+        pass
+
+    def test_update_bank(self) -> None:
+        """Test case for update_bank
+
+        Update Bank
+        """
+        pass
+
+    def test_update_bank_attribute(self) -> None:
+        """Test case for update_bank_attribute
+
+        Update Bank Attribute
         """
         pass
 

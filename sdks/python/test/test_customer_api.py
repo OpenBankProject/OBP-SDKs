@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,563 +27,563 @@ class TestCustomerApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv1_4_0_add_customer_message(self) -> None:
-        """Test case for o_bpv1_4_0_add_customer_message
+    def test_add_customer_message(self) -> None:
+        """Test case for add_customer_message
 
         Create Customer Message
         """
         pass
 
-    def test_o_bpv1_4_0_get_crm_events(self) -> None:
-        """Test case for o_bpv1_4_0_get_crm_events
-
-        Get CRM Events
-        """
-        pass
-
-    def test_o_bpv1_4_0_get_customers_messages(self) -> None:
-        """Test case for o_bpv1_4_0_get_customers_messages
-
-        Get Customer Messages for all Customers
-        """
-        pass
-
-    def test_o_bpv2_0_0_add_kyc_check(self) -> None:
-        """Test case for o_bpv2_0_0_add_kyc_check
+    def test_add_kyc_check(self) -> None:
+        """Test case for add_kyc_check
 
         Add KYC Check
         """
         pass
 
-    def test_o_bpv2_0_0_add_kyc_document(self) -> None:
-        """Test case for o_bpv2_0_0_add_kyc_document
+    def test_add_kyc_document(self) -> None:
+        """Test case for add_kyc_document
 
         Add KYC Document
         """
         pass
 
-    def test_o_bpv2_0_0_add_kyc_media(self) -> None:
-        """Test case for o_bpv2_0_0_add_kyc_media
+    def test_add_kyc_media(self) -> None:
+        """Test case for add_kyc_media
 
         Add KYC Media
         """
         pass
 
-    def test_o_bpv2_0_0_add_kyc_status(self) -> None:
-        """Test case for o_bpv2_0_0_add_kyc_status
+    def test_add_kyc_status(self) -> None:
+        """Test case for add_kyc_status
 
         Add KYC Status
         """
         pass
 
-    def test_o_bpv2_0_0_add_social_media_handle(self) -> None:
-        """Test case for o_bpv2_0_0_add_social_media_handle
+    def test_add_social_media_handle(self) -> None:
+        """Test case for add_social_media_handle
 
         Create Customer Social Media Handle
         """
         pass
 
-    def test_o_bpv2_0_0_get_kyc_checks(self) -> None:
-        """Test case for o_bpv2_0_0_get_kyc_checks
-
-        Get Customer KYC Checks
-        """
-        pass
-
-    def test_o_bpv2_0_0_get_kyc_documents(self) -> None:
-        """Test case for o_bpv2_0_0_get_kyc_documents
-
-        Get Customer KYC Documents
-        """
-        pass
-
-    def test_o_bpv2_0_0_get_kyc_media(self) -> None:
-        """Test case for o_bpv2_0_0_get_kyc_media
-
-        Get KYC Media for a customer
-        """
-        pass
-
-    def test_o_bpv2_0_0_get_kyc_statuses(self) -> None:
-        """Test case for o_bpv2_0_0_get_kyc_statuses
-
-        Get Customer KYC statuses
-        """
-        pass
-
-    def test_o_bpv2_0_0_get_social_media_handles(self) -> None:
-        """Test case for o_bpv2_0_0_get_social_media_handles
-
-        Get Customer Social Media Handles
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_customers_for_user(self) -> None:
-        """Test case for o_bpv3_0_0_get_customers_for_user
-
-        Get Customers for Current User
-        """
-        pass
-
-    def test_o_bpv3_1_0_create_customer_address(self) -> None:
-        """Test case for o_bpv3_1_0_create_customer_address
-
-        Create Address
-        """
-        pass
-
-    def test_o_bpv3_1_0_create_meeting(self) -> None:
-        """Test case for o_bpv3_1_0_create_meeting
-
-        Create Meeting (video conference/call)
-        """
-        pass
-
-    def test_o_bpv3_1_0_create_tax_residence(self) -> None:
-        """Test case for o_bpv3_1_0_create_tax_residence
-
-        Create Tax Residence
-        """
-        pass
-
-    def test_o_bpv3_1_0_delete_customer_address(self) -> None:
-        """Test case for o_bpv3_1_0_delete_customer_address
-
-        Delete Customer Address
-        """
-        pass
-
-    def test_o_bpv3_1_0_delete_tax_residence(self) -> None:
-        """Test case for o_bpv3_1_0_delete_tax_residence
-
-        Delete Tax Residence
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_customer_addresses(self) -> None:
-        """Test case for o_bpv3_1_0_get_customer_addresses
-
-        Get Customer Addresses
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_firehose_customers(self) -> None:
-        """Test case for o_bpv3_1_0_get_firehose_customers
-
-        Get Firehose Customers
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_meeting(self) -> None:
-        """Test case for o_bpv3_1_0_get_meeting
-
-        Get Meeting
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_meetings(self) -> None:
-        """Test case for o_bpv3_1_0_get_meetings
-
-        Get Meetings
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_tax_residence(self) -> None:
-        """Test case for o_bpv3_1_0_get_tax_residence
-
-        Get Tax Residences of Customer
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_customer_address(self) -> None:
-        """Test case for o_bpv3_1_0_update_customer_address
-
-        Update the Address of a Customer
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_customer_branch(self) -> None:
-        """Test case for o_bpv3_1_0_update_customer_branch
-
-        Update the Branch of a Customer
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_customer_credit_limit(self) -> None:
-        """Test case for o_bpv3_1_0_update_customer_credit_limit
-
-        Update the credit limit of a Customer
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_customer_credit_rating_and_source(self) -> None:
-        """Test case for o_bpv3_1_0_update_customer_credit_rating_and_source
-
-        Update the credit rating and source of a Customer
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_customer_data(self) -> None:
-        """Test case for o_bpv3_1_0_update_customer_data
-
-        Update the other data of a Customer
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_customer_email(self) -> None:
-        """Test case for o_bpv3_1_0_update_customer_email
-
-        Update the email of a Customer
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_customer_identity(self) -> None:
-        """Test case for o_bpv3_1_0_update_customer_identity
-
-        Update the identity data of a Customer
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_customer_mobile_number(self) -> None:
-        """Test case for o_bpv3_1_0_update_customer_mobile_number
-
-        Update the mobile number of a Customer
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_customer_number(self) -> None:
-        """Test case for o_bpv3_1_0_update_customer_number
-
-        Update the number of a Customer
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_customer_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_create_customer_attribute
-
-        Create Customer Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_customer_message(self) -> None:
-        """Test case for o_bpv4_0_0_create_customer_message
-
-        Create Customer Message
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_or_update_customer_attribute_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_create_or_update_customer_attribute_attribute_definition
-
-        Create or Update Customer Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_user_customer_links(self) -> None:
-        """Test case for o_bpv4_0_0_create_user_customer_links
-
-        Create User Customer Link
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_customer_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_delete_customer_attribute
-
-        Delete Customer Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_customer_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_delete_customer_attribute_definition
-
-        Delete Customer Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_customer_cascade(self) -> None:
-        """Test case for o_bpv4_0_0_delete_customer_cascade
-
-        Delete Customer Cascade
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_user_customer_link(self) -> None:
-        """Test case for o_bpv4_0_0_delete_user_customer_link
-
-        Delete User Customer Link
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_correlated_users_info_by_customer_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_correlated_users_info_by_customer_id
-
-        Get Correlated User Info by Customer
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_customer_attribute_by_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_customer_attribute_by_id
-
-        Get Customer Attribute By Id
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_customer_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_get_customer_attribute_definition
-
-        Get Customer Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_customer_attributes(self) -> None:
-        """Test case for o_bpv4_0_0_get_customer_attributes
-
-        Get Customer Attributes
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_customer_messages(self) -> None:
-        """Test case for o_bpv4_0_0_get_customer_messages
-
-        Get Customer Messages for a Customer
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_customers_by_customer_phone_number(self) -> None:
-        """Test case for o_bpv4_0_0_get_customers_by_customer_phone_number
-
-        Get Customers by MOBILE_PHONE_NUMBER
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_customers_minimal_at_any_bank(self) -> None:
-        """Test case for o_bpv4_0_0_get_customers_minimal_at_any_bank
-
-        Get Customers Minimal at Any Bank
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_my_correlated_entities(self) -> None:
-        """Test case for o_bpv4_0_0_get_my_correlated_entities
-
-        Get Correlated Entities for the current User
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_user_customer_links_by_customer_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_user_customer_links_by_customer_id
-
-        Get User Customer Links by Customer
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_user_customer_links_by_user_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_user_customer_links_by_user_id
-
-        Get User Customer Links by User
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_customer_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_update_customer_attribute
-
-        Update Customer Attribute
-        """
-        pass
-
-    def test_o_bpv5_0_0_create_customer_account_link(self) -> None:
-        """Test case for o_bpv5_0_0_create_customer_account_link
-
-        Create Customer Account Link
-        """
-        pass
-
-    def test_o_bpv5_0_0_delete_customer_account_link_by_id(self) -> None:
-        """Test case for o_bpv5_0_0_delete_customer_account_link_by_id
-
-        Delete Customer Account Link
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_customer_account_link_by_id(self) -> None:
-        """Test case for o_bpv5_0_0_get_customer_account_link_by_id
-
-        Get Customer Account Link by Id
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_customer_account_links_by_bank_id_account_id(self) -> None:
-        """Test case for o_bpv5_0_0_get_customer_account_links_by_bank_id_account_id
-
-        Get Customer Account Links by ACCOUNT_ID
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_customer_account_links_by_customer_id(self) -> None:
-        """Test case for o_bpv5_0_0_get_customer_account_links_by_customer_id
-
-        Get Customer Account Links by CUSTOMER_ID
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_customer_overview(self) -> None:
-        """Test case for o_bpv5_0_0_get_customer_overview
-
-        Get Customer Overview
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_customer_overview_flat(self) -> None:
-        """Test case for o_bpv5_0_0_get_customer_overview_flat
-
-        Get Customer Overview Flat
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_customers_minimal_at_one_bank(self) -> None:
-        """Test case for o_bpv5_0_0_get_customers_minimal_at_one_bank
-
-        Get Customers Minimal at Bank
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_my_customers_at_any_bank(self) -> None:
-        """Test case for o_bpv5_0_0_get_my_customers_at_any_bank
-
-        Get My Customers
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_my_customers_at_bank(self) -> None:
-        """Test case for o_bpv5_0_0_get_my_customers_at_bank
-
-        Get My Customers at Bank
-        """
-        pass
-
-    def test_o_bpv5_0_0_update_customer_account_link_by_id(self) -> None:
-        """Test case for o_bpv5_0_0_update_customer_account_link_by_id
-
-        Update Customer Account Link by Id
-        """
-        pass
-
-    def test_o_bpv5_1_0_create_agent(self) -> None:
-        """Test case for o_bpv5_1_0_create_agent
+    def test_create_agent(self) -> None:
+        """Test case for create_agent
 
         Create Agent
         """
         pass
 
-    def test_o_bpv5_1_0_get_customers_for_user_ids_only(self) -> None:
-        """Test case for o_bpv5_1_0_get_customers_for_user_ids_only
-
-        Get Customers for Current User (IDs only)
-        """
-        pass
-
-    def test_o_bpv5_1_0_update_agent_status(self) -> None:
-        """Test case for o_bpv5_1_0_update_agent_status
-
-        Update Agent status
-        """
-        pass
-
-    def test_o_bpv6_0_0_create_corporate_customer(self) -> None:
-        """Test case for o_bpv6_0_0_create_corporate_customer
+    def test_create_corporate_customer(self) -> None:
+        """Test case for create_corporate_customer
 
         Create Corporate Customer
         """
         pass
 
-    def test_o_bpv6_0_0_create_customer(self) -> None:
-        """Test case for o_bpv6_0_0_create_customer
+    def test_create_customer(self) -> None:
+        """Test case for create_customer
 
         Create Customer
         """
         pass
 
-    def test_o_bpv6_0_0_create_retail_customer(self) -> None:
-        """Test case for o_bpv6_0_0_create_retail_customer
+    def test_create_customer_account_link(self) -> None:
+        """Test case for create_customer_account_link
+
+        Create Customer Account Link
+        """
+        pass
+
+    def test_create_customer_address(self) -> None:
+        """Test case for create_customer_address
+
+        Create Address
+        """
+        pass
+
+    def test_create_customer_attribute(self) -> None:
+        """Test case for create_customer_attribute
+
+        Create Customer Attribute
+        """
+        pass
+
+    def test_create_customer_message(self) -> None:
+        """Test case for create_customer_message
+
+        Create Customer Message
+        """
+        pass
+
+    def test_create_meeting(self) -> None:
+        """Test case for create_meeting
+
+        Create Meeting (video conference/call)
+        """
+        pass
+
+    def test_create_or_update_customer_attribute_attribute_definition(self) -> None:
+        """Test case for create_or_update_customer_attribute_attribute_definition
+
+        Create or Update Customer Attribute Definition
+        """
+        pass
+
+    def test_create_retail_customer(self) -> None:
+        """Test case for create_retail_customer
 
         Create Retail Customer
         """
         pass
 
-    def test_o_bpv6_0_0_get_corporate_customer_by_customer_id(self) -> None:
-        """Test case for o_bpv6_0_0_get_corporate_customer_by_customer_id
+    def test_create_tax_residence(self) -> None:
+        """Test case for create_tax_residence
+
+        Create Tax Residence
+        """
+        pass
+
+    def test_create_user_customer_links(self) -> None:
+        """Test case for create_user_customer_links
+
+        Create User Customer Link
+        """
+        pass
+
+    def test_delete_customer_account_link_by_id(self) -> None:
+        """Test case for delete_customer_account_link_by_id
+
+        Delete Customer Account Link
+        """
+        pass
+
+    def test_delete_customer_address(self) -> None:
+        """Test case for delete_customer_address
+
+        Delete Customer Address
+        """
+        pass
+
+    def test_delete_customer_attribute(self) -> None:
+        """Test case for delete_customer_attribute
+
+        Delete Customer Attribute
+        """
+        pass
+
+    def test_delete_customer_attribute_definition(self) -> None:
+        """Test case for delete_customer_attribute_definition
+
+        Delete Customer Attribute Definition
+        """
+        pass
+
+    def test_delete_customer_cascade(self) -> None:
+        """Test case for delete_customer_cascade
+
+        Delete Customer Cascade
+        """
+        pass
+
+    def test_delete_tax_residence(self) -> None:
+        """Test case for delete_tax_residence
+
+        Delete Tax Residence
+        """
+        pass
+
+    def test_delete_user_customer_link(self) -> None:
+        """Test case for delete_user_customer_link
+
+        Delete User Customer Link
+        """
+        pass
+
+    def test_get_corporate_customer_by_customer_id(self) -> None:
+        """Test case for get_corporate_customer_by_customer_id
 
         Get Corporate Customer by CUSTOMER_ID
         """
         pass
 
-    def test_o_bpv6_0_0_get_corporate_customer_subsidiaries(self) -> None:
-        """Test case for o_bpv6_0_0_get_corporate_customer_subsidiaries
+    def test_get_corporate_customer_subsidiaries(self) -> None:
+        """Test case for get_corporate_customer_subsidiaries
 
         Get Corporate Customer Subsidiaries
         """
         pass
 
-    def test_o_bpv6_0_0_get_corporate_customers_at_one_bank(self) -> None:
-        """Test case for o_bpv6_0_0_get_corporate_customers_at_one_bank
+    def test_get_corporate_customers_at_one_bank(self) -> None:
+        """Test case for get_corporate_customers_at_one_bank
 
         Get Corporate Customers at Bank
         """
         pass
 
-    def test_o_bpv6_0_0_get_customer_by_customer_id(self) -> None:
-        """Test case for o_bpv6_0_0_get_customer_by_customer_id
+    def test_get_correlated_users_info_by_customer_id(self) -> None:
+        """Test case for get_correlated_users_info_by_customer_id
+
+        Get Correlated User Info by Customer
+        """
+        pass
+
+    def test_get_crm_events(self) -> None:
+        """Test case for get_crm_events
+
+        Get CRM Events
+        """
+        pass
+
+    def test_get_customer_account_link_by_id(self) -> None:
+        """Test case for get_customer_account_link_by_id
+
+        Get Customer Account Link by Id
+        """
+        pass
+
+    def test_get_customer_account_links_by_bank_id_account_id(self) -> None:
+        """Test case for get_customer_account_links_by_bank_id_account_id
+
+        Get Customer Account Links by ACCOUNT_ID
+        """
+        pass
+
+    def test_get_customer_account_links_by_customer_id(self) -> None:
+        """Test case for get_customer_account_links_by_customer_id
+
+        Get Customer Account Links by CUSTOMER_ID
+        """
+        pass
+
+    def test_get_customer_addresses(self) -> None:
+        """Test case for get_customer_addresses
+
+        Get Customer Addresses
+        """
+        pass
+
+    def test_get_customer_attribute_by_id(self) -> None:
+        """Test case for get_customer_attribute_by_id
+
+        Get Customer Attribute By Id
+        """
+        pass
+
+    def test_get_customer_attribute_definition(self) -> None:
+        """Test case for get_customer_attribute_definition
+
+        Get Customer Attribute Definition
+        """
+        pass
+
+    def test_get_customer_attributes(self) -> None:
+        """Test case for get_customer_attributes
+
+        Get Customer Attributes
+        """
+        pass
+
+    def test_get_customer_by_customer_id(self) -> None:
+        """Test case for get_customer_by_customer_id
 
         Get Customer by CUSTOMER_ID
         """
         pass
 
-    def test_o_bpv6_0_0_get_customer_by_customer_number(self) -> None:
-        """Test case for o_bpv6_0_0_get_customer_by_customer_number
+    def test_get_customer_by_customer_number(self) -> None:
+        """Test case for get_customer_by_customer_number
 
         Get Customer by CUSTOMER_NUMBER
         """
         pass
 
-    def test_o_bpv6_0_0_get_customer_children(self) -> None:
-        """Test case for o_bpv6_0_0_get_customer_children
+    def test_get_customer_children(self) -> None:
+        """Test case for get_customer_children
 
         Get Customer Children
         """
         pass
 
-    def test_o_bpv6_0_0_get_customers_at_all_banks(self) -> None:
-        """Test case for o_bpv6_0_0_get_customers_at_all_banks
+    def test_get_customer_messages(self) -> None:
+        """Test case for get_customer_messages
+
+        Get Customer Messages for a Customer
+        """
+        pass
+
+    def test_get_customer_overview(self) -> None:
+        """Test case for get_customer_overview
+
+        Get Customer Overview
+        """
+        pass
+
+    def test_get_customer_overview_flat(self) -> None:
+        """Test case for get_customer_overview_flat
+
+        Get Customer Overview Flat
+        """
+        pass
+
+    def test_get_customers_at_all_banks(self) -> None:
+        """Test case for get_customers_at_all_banks
 
         Get Customers at All Banks
         """
         pass
 
-    def test_o_bpv6_0_0_get_customers_at_one_bank(self) -> None:
-        """Test case for o_bpv6_0_0_get_customers_at_one_bank
+    def test_get_customers_at_one_bank(self) -> None:
+        """Test case for get_customers_at_one_bank
 
         Get Customers at Bank
         """
         pass
 
-    def test_o_bpv6_0_0_get_customers_by_legal_name(self) -> None:
-        """Test case for o_bpv6_0_0_get_customers_by_legal_name
+    def test_get_customers_by_customer_phone_number(self) -> None:
+        """Test case for get_customers_by_customer_phone_number
+
+        Get Customers by MOBILE_PHONE_NUMBER
+        """
+        pass
+
+    def test_get_customers_by_legal_name(self) -> None:
+        """Test case for get_customers_by_legal_name
 
         Get Customers by Legal Name
         """
         pass
 
-    def test_o_bpv6_0_0_get_retail_customer_by_customer_id(self) -> None:
-        """Test case for o_bpv6_0_0_get_retail_customer_by_customer_id
+    def test_get_customers_for_user(self) -> None:
+        """Test case for get_customers_for_user
+
+        Get Customers for Current User
+        """
+        pass
+
+    def test_get_customers_for_user_ids_only(self) -> None:
+        """Test case for get_customers_for_user_ids_only
+
+        Get Customers for Current User (IDs only)
+        """
+        pass
+
+    def test_get_customers_messages(self) -> None:
+        """Test case for get_customers_messages
+
+        Get Customer Messages for all Customers
+        """
+        pass
+
+    def test_get_customers_minimal_at_any_bank(self) -> None:
+        """Test case for get_customers_minimal_at_any_bank
+
+        Get Customers Minimal at Any Bank
+        """
+        pass
+
+    def test_get_customers_minimal_at_one_bank(self) -> None:
+        """Test case for get_customers_minimal_at_one_bank
+
+        Get Customers Minimal at Bank
+        """
+        pass
+
+    def test_get_firehose_customers(self) -> None:
+        """Test case for get_firehose_customers
+
+        Get Firehose Customers
+        """
+        pass
+
+    def test_get_kyc_checks(self) -> None:
+        """Test case for get_kyc_checks
+
+        Get Customer KYC Checks
+        """
+        pass
+
+    def test_get_kyc_documents(self) -> None:
+        """Test case for get_kyc_documents
+
+        Get Customer KYC Documents
+        """
+        pass
+
+    def test_get_kyc_media(self) -> None:
+        """Test case for get_kyc_media
+
+        Get KYC Media for a customer
+        """
+        pass
+
+    def test_get_kyc_statuses(self) -> None:
+        """Test case for get_kyc_statuses
+
+        Get Customer KYC statuses
+        """
+        pass
+
+    def test_get_meeting(self) -> None:
+        """Test case for get_meeting
+
+        Get Meeting
+        """
+        pass
+
+    def test_get_meetings(self) -> None:
+        """Test case for get_meetings
+
+        Get Meetings
+        """
+        pass
+
+    def test_get_my_correlated_entities(self) -> None:
+        """Test case for get_my_correlated_entities
+
+        Get Correlated Entities for the current User
+        """
+        pass
+
+    def test_get_my_customers_at_any_bank(self) -> None:
+        """Test case for get_my_customers_at_any_bank
+
+        Get My Customers
+        """
+        pass
+
+    def test_get_my_customers_at_bank(self) -> None:
+        """Test case for get_my_customers_at_bank
+
+        Get My Customers at Bank
+        """
+        pass
+
+    def test_get_retail_customer_by_customer_id(self) -> None:
+        """Test case for get_retail_customer_by_customer_id
 
         Get Retail Customer by CUSTOMER_ID
         """
         pass
 
-    def test_o_bpv6_0_0_get_retail_customers_at_one_bank(self) -> None:
-        """Test case for o_bpv6_0_0_get_retail_customers_at_one_bank
+    def test_get_retail_customers_at_one_bank(self) -> None:
+        """Test case for get_retail_customers_at_one_bank
 
         Get Retail Customers at Bank
+        """
+        pass
+
+    def test_get_social_media_handles(self) -> None:
+        """Test case for get_social_media_handles
+
+        Get Customer Social Media Handles
+        """
+        pass
+
+    def test_get_tax_residence(self) -> None:
+        """Test case for get_tax_residence
+
+        Get Tax Residences of Customer
+        """
+        pass
+
+    def test_get_user_customer_links_by_customer_id(self) -> None:
+        """Test case for get_user_customer_links_by_customer_id
+
+        Get User Customer Links by Customer
+        """
+        pass
+
+    def test_get_user_customer_links_by_user_id(self) -> None:
+        """Test case for get_user_customer_links_by_user_id
+
+        Get User Customer Links by User
+        """
+        pass
+
+    def test_update_agent_status(self) -> None:
+        """Test case for update_agent_status
+
+        Update Agent status
+        """
+        pass
+
+    def test_update_customer_account_link_by_id(self) -> None:
+        """Test case for update_customer_account_link_by_id
+
+        Update Customer Account Link by Id
+        """
+        pass
+
+    def test_update_customer_address(self) -> None:
+        """Test case for update_customer_address
+
+        Update the Address of a Customer
+        """
+        pass
+
+    def test_update_customer_attribute(self) -> None:
+        """Test case for update_customer_attribute
+
+        Update Customer Attribute
+        """
+        pass
+
+    def test_update_customer_branch(self) -> None:
+        """Test case for update_customer_branch
+
+        Update the Branch of a Customer
+        """
+        pass
+
+    def test_update_customer_credit_limit(self) -> None:
+        """Test case for update_customer_credit_limit
+
+        Update the credit limit of a Customer
+        """
+        pass
+
+    def test_update_customer_credit_rating_and_source(self) -> None:
+        """Test case for update_customer_credit_rating_and_source
+
+        Update the credit rating and source of a Customer
+        """
+        pass
+
+    def test_update_customer_data(self) -> None:
+        """Test case for update_customer_data
+
+        Update the other data of a Customer
+        """
+        pass
+
+    def test_update_customer_email(self) -> None:
+        """Test case for update_customer_email
+
+        Update the email of a Customer
+        """
+        pass
+
+    def test_update_customer_identity(self) -> None:
+        """Test case for update_customer_identity
+
+        Update the identity data of a Customer
+        """
+        pass
+
+    def test_update_customer_mobile_number(self) -> None:
+        """Test case for update_customer_mobile_number
+
+        Update the mobile number of a Customer
+        """
+        pass
+
+    def test_update_customer_number(self) -> None:
+        """Test case for update_customer_number
+
+        Update the number of a Customer
         """
         pass
 

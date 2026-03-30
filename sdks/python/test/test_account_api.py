@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,584 +27,591 @@ class TestAccountApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv1_2_1_delete_view_for_bank_account(self) -> None:
-        """Test case for o_bpv1_2_1_delete_view_for_bank_account
-
-        Delete Custom View
-        """
-        pass
-
-    def test_o_bpv2_0_0_get_permissions_for_bank_account(self) -> None:
-        """Test case for o_bpv2_0_0_get_permissions_for_bank_account
-
-        Get access
-        """
-        pass
-
-    def test_o_bpv2_0_0_public_accounts_all_banks(self) -> None:
-        """Test case for o_bpv2_0_0_public_accounts_all_banks
-
-        Get Public Accounts at all Banks
-        """
-        pass
-
-    def test_o_bpv2_0_0_public_accounts_at_one_bank(self) -> None:
-        """Test case for o_bpv2_0_0_public_accounts_at_one_bank
-
-        Get Public Accounts at Bank
-        """
-        pass
-
-    def test_o_bpv3_0_0_core_private_accounts_all_banks(self) -> None:
-        """Test case for o_bpv3_0_0_core_private_accounts_all_banks
-
-        Get Accounts at all Banks (private)
-        """
-        pass
-
-    def test_o_bpv3_0_0_create_view_for_bank_account(self) -> None:
-        """Test case for o_bpv3_0_0_create_view_for_bank_account
-
-        Create Custom View
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_accounts_held(self) -> None:
-        """Test case for o_bpv3_0_0_get_accounts_held
-
-        Get Accounts Held
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_core_transactions_for_bank_account(self) -> None:
-        """Test case for o_bpv3_0_0_get_core_transactions_for_bank_account
-
-        Get Transactions for Account (Core)
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_other_account_by_id_for_bank_account(self) -> None:
-        """Test case for o_bpv3_0_0_get_other_account_by_id_for_bank_account
-
-        Get Other Account by Id
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_other_accounts_for_bank_account(self) -> None:
-        """Test case for o_bpv3_0_0_get_other_accounts_for_bank_account
-
-        Get Other Accounts of one Account
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_permission_for_user_for_bank_account(self) -> None:
-        """Test case for o_bpv3_0_0_get_permission_for_user_for_bank_account
-
-        Get Account access for User
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_private_account_idsby_bank_id(self) -> None:
-        """Test case for o_bpv3_0_0_get_private_account_idsby_bank_id
-
-        Get Accounts at Bank (IDs only)
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_public_account_by_id(self) -> None:
-        """Test case for o_bpv3_0_0_get_public_account_by_id
-
-        Get Public Account by Id
-        """
-        pass
-
-    def test_o_bpv3_0_0_private_accounts_at_one_bank(self) -> None:
-        """Test case for o_bpv3_0_0_private_accounts_at_one_bank
-
-        Get Accounts at Bank (Minimal)
-        """
-        pass
-
-    def test_o_bpv3_0_0_update_view_for_bank_account(self) -> None:
-        """Test case for o_bpv3_0_0_update_view_for_bank_account
-
-        Update Custom View
-        """
-        pass
-
-    def test_o_bpv3_1_0_check_funds_available(self) -> None:
-        """Test case for o_bpv3_1_0_check_funds_available
-
-        Check Available Funds
-        """
-        pass
-
-    def test_o_bpv3_1_0_create_account_application(self) -> None:
-        """Test case for o_bpv3_1_0_create_account_application
-
-        Create Account Application
-        """
-        pass
-
-    def test_o_bpv3_1_0_create_account_attribute(self) -> None:
-        """Test case for o_bpv3_1_0_create_account_attribute
-
-        Create Account Attribute
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_account_application(self) -> None:
-        """Test case for o_bpv3_1_0_get_account_application
-
-        Get Account Application by Id
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_account_applications(self) -> None:
-        """Test case for o_bpv3_1_0_get_account_applications
-
-        Get Account Applications
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_checkbook_orders(self) -> None:
-        """Test case for o_bpv3_1_0_get_checkbook_orders
-
-        Get Checkbook orders
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_account(self) -> None:
-        """Test case for o_bpv3_1_0_update_account
-
-        Update Account
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_account_application_status(self) -> None:
-        """Test case for o_bpv3_1_0_update_account_application_status
-
-        Update Account Application Status
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_account_attribute(self) -> None:
-        """Test case for o_bpv3_1_0_update_account_attribute
-
-        Update Account Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_add_account(self) -> None:
-        """Test case for o_bpv4_0_0_add_account
+    def test_add_account(self) -> None:
+        """Test case for add_account
 
         Create Account (POST)
         """
         pass
 
-    def test_o_bpv4_0_0_add_tag_for_view_on_account(self) -> None:
-        """Test case for o_bpv4_0_0_add_tag_for_view_on_account
+    def test_add_tag_for_view_on_account(self) -> None:
+        """Test case for add_tag_for_view_on_account
 
         Create a tag on account
         """
         pass
 
-    def test_o_bpv4_0_0_create_counterparty(self) -> None:
-        """Test case for o_bpv4_0_0_create_counterparty
+    def test_check_funds_available(self) -> None:
+        """Test case for check_funds_available
 
-        Create Counterparty (Explicit)
+        Check Available Funds
         """
         pass
 
-    def test_o_bpv4_0_0_create_counterparty_for_any_account(self) -> None:
-        """Test case for o_bpv4_0_0_create_counterparty_for_any_account
+    def test_core_private_accounts_all_banks(self) -> None:
+        """Test case for core_private_accounts_all_banks
 
-        Create Counterparty for any account (Explicit)
+        Get Accounts at all Banks (private)
         """
         pass
 
-    def test_o_bpv4_0_0_create_direct_debit(self) -> None:
-        """Test case for o_bpv4_0_0_create_direct_debit
-
-        Create Direct Debit
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_direct_debit_management(self) -> None:
-        """Test case for o_bpv4_0_0_create_direct_debit_management
-
-        Create Direct Debit (management)
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_or_update_account_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_create_or_update_account_attribute_definition
-
-        Create or Update Account Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_standing_order(self) -> None:
-        """Test case for o_bpv4_0_0_create_standing_order
-
-        Create Standing Order
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_standing_order_management(self) -> None:
-        """Test case for o_bpv4_0_0_create_standing_order_management
-
-        Create Standing Order (management)
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_account_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_delete_account_attribute_definition
-
-        Delete Account Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_account_cascade(self) -> None:
-        """Test case for o_bpv4_0_0_delete_account_cascade
-
-        Delete Account Cascade
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_counterparty_for_any_account(self) -> None:
-        """Test case for o_bpv4_0_0_delete_counterparty_for_any_account
-
-        Delete Counterparty for any account (Explicit)
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_explicit_counterparty(self) -> None:
-        """Test case for o_bpv4_0_0_delete_explicit_counterparty
-
-        Delete Counterparty (Explicit)
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_tag_for_view_on_account(self) -> None:
-        """Test case for o_bpv4_0_0_delete_tag_for_view_on_account
-
-        Delete a tag on account
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_account_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_get_account_attribute_definition
-
-        Get Account Attribute Definition
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_account_by_account_routing(self) -> None:
-        """Test case for o_bpv4_0_0_get_account_by_account_routing
-
-        Get Account by Account Routing
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_accounts_by_account_routing_regex(self) -> None:
-        """Test case for o_bpv4_0_0_get_accounts_by_account_routing_regex
-
-        Get Accounts by Account Routing Regex
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_accounts_minimal_by_customer_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_accounts_minimal_by_customer_id
-
-        Get Accounts Minimal for a Customer
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_counterparties_for_any_account(self) -> None:
-        """Test case for o_bpv4_0_0_get_counterparties_for_any_account
-
-        Get Counterparties for any account (Explicit)
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_counterparty_by_id_for_any_account(self) -> None:
-        """Test case for o_bpv4_0_0_get_counterparty_by_id_for_any_account
-
-        Get Counterparty by Id for any account (Explicit)
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_counterparty_by_name_for_any_account(self) -> None:
-        """Test case for o_bpv4_0_0_get_counterparty_by_name_for_any_account
-
-        Get Counterparty by name for any account (Explicit) 
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_explicit_counterparties_for_account(self) -> None:
-        """Test case for o_bpv4_0_0_get_explicit_counterparties_for_account
-
-        Get Counterparties (Explicit)
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_fast_firehose_accounts_at_one_bank(self) -> None:
-        """Test case for o_bpv4_0_0_get_fast_firehose_accounts_at_one_bank
-
-        Get Fast Firehose Accounts at Bank
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_firehose_accounts_at_one_bank(self) -> None:
-        """Test case for o_bpv4_0_0_get_firehose_accounts_at_one_bank
-
-        Get Firehose Accounts at Bank
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_private_account_by_id_full(self) -> None:
-        """Test case for o_bpv4_0_0_get_private_account_by_id_full
-
-        Get Account by Id (Full)
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_tags_for_view_on_account(self) -> None:
-        """Test case for o_bpv4_0_0_get_tags_for_view_on_account
-
-        Get tags on account
-        """
-        pass
-
-    def test_o_bpv4_0_0_iban_checker(self) -> None:
-        """Test case for o_bpv4_0_0_iban_checker
-
-        Validate and check IBAN
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_account_label(self) -> None:
-        """Test case for o_bpv4_0_0_update_account_label
-
-        Update Account Label
-        """
-        pass
-
-    def test_o_bpv5_0_0_create_account(self) -> None:
-        """Test case for o_bpv5_0_0_create_account
+    def test_create_account(self) -> None:
+        """Test case for create_account
 
         Create Account (PUT)
         """
         pass
 
-    def test_o_bpv5_0_0_create_customer_account_link(self) -> None:
-        """Test case for o_bpv5_0_0_create_customer_account_link
+    def test_create_account_application(self) -> None:
+        """Test case for create_account_application
 
-        Create Customer Account Link
+        Create Account Application
         """
         pass
 
-    def test_o_bpv5_0_0_get_views_for_bank_account(self) -> None:
-        """Test case for o_bpv5_0_0_get_views_for_bank_account
+    def test_create_account_attribute(self) -> None:
+        """Test case for create_account_attribute
 
-        Get Views for Account
+        Create Account Attribute
         """
         pass
 
-    def test_o_bpv5_1_0_create_bank_account_balance(self) -> None:
-        """Test case for o_bpv5_1_0_create_bank_account_balance
+    def test_create_bank_account_balance(self) -> None:
+        """Test case for create_bank_account_balance
 
         Create Bank Account Balance
         """
         pass
 
-    def test_o_bpv5_1_0_create_custom_view(self) -> None:
-        """Test case for o_bpv5_1_0_create_custom_view
+    def test_create_counterparty(self) -> None:
+        """Test case for create_counterparty
+
+        Create Counterparty (Explicit)
+        """
+        pass
+
+    def test_create_counterparty_for_any_account(self) -> None:
+        """Test case for create_counterparty_for_any_account
+
+        Create Counterparty for any account (Explicit)
+        """
+        pass
+
+    def test_create_custom_view(self) -> None:
+        """Test case for create_custom_view
 
         Create Custom View
         """
         pass
 
-    def test_o_bpv5_1_0_create_user_with_account_access_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_create_user_with_account_access_by_id
-
-        Create (DAuth) User with Account Access
-        """
-        pass
-
-    def test_o_bpv5_1_0_delete_bank_account_balance(self) -> None:
-        """Test case for o_bpv5_1_0_delete_bank_account_balance
-
-        Delete Bank Account Balance
-        """
-        pass
-
-    def test_o_bpv5_1_0_delete_custom_view(self) -> None:
-        """Test case for o_bpv5_1_0_delete_custom_view
-
-        Delete Custom View
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_account_access_by_user_id(self) -> None:
-        """Test case for o_bpv5_1_0_get_account_access_by_user_id
-
-        Get Account Access by USER_ID
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_accounts_held_by_user(self) -> None:
-        """Test case for o_bpv5_1_0_get_accounts_held_by_user
-
-        Get Accounts Held By User
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_accounts_held_by_user_at_bank(self) -> None:
-        """Test case for o_bpv5_1_0_get_accounts_held_by_user_at_bank
-
-        Get Accounts Held By User
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_agent(self) -> None:
-        """Test case for o_bpv5_1_0_get_agent
-
-        Get Agent
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_agents(self) -> None:
-        """Test case for o_bpv5_1_0_get_agents
-
-        Get Agents at Bank
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_all_bank_account_balances(self) -> None:
-        """Test case for o_bpv5_1_0_get_all_bank_account_balances
-
-        Get All Bank Account Balances
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_bank_account_balance_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_get_bank_account_balance_by_id
-
-        Get Bank Account Balance By ID
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_bank_account_balances(self) -> None:
-        """Test case for o_bpv5_1_0_get_bank_account_balances
-
-        Get Account Balances by BANK_ID and ACCOUNT_ID through the VIEW_ID
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_bank_accounts_balances(self) -> None:
-        """Test case for o_bpv5_1_0_get_bank_accounts_balances
-
-        Get Account Balances by BANK_ID
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_bank_accounts_balances_through_view(self) -> None:
-        """Test case for o_bpv5_1_0_get_bank_accounts_balances_through_view
-
-        Get Account Balances by BANK_ID through the VIEW_ID
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_core_account_by_id_through_view(self) -> None:
-        """Test case for o_bpv5_1_0_get_core_account_by_id_through_view
-
-        Get Account by Id (Core) through the VIEW_ID
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_custom_view(self) -> None:
-        """Test case for o_bpv5_1_0_get_custom_view
-
-        Get Custom View
-        """
-        pass
-
-    def test_o_bpv5_1_0_grant_user_access_to_view_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_grant_user_access_to_view_by_id
-
-        Grant User access to View
-        """
-        pass
-
-    def test_o_bpv5_1_0_revoke_user_access_to_view_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_revoke_user_access_to_view_by_id
-
-        Revoke User access to View
-        """
-        pass
-
-    def test_o_bpv5_1_0_update_bank_account_balance(self) -> None:
-        """Test case for o_bpv5_1_0_update_bank_account_balance
-
-        Update Bank Account Balance
-        """
-        pass
-
-    def test_o_bpv5_1_0_update_custom_view(self) -> None:
-        """Test case for o_bpv5_1_0_update_custom_view
-
-        Update Custom View
-        """
-        pass
-
-    def test_o_bpv6_0_0_create_custom_view_management(self) -> None:
-        """Test case for o_bpv6_0_0_create_custom_view_management
+    def test_create_custom_view_management(self) -> None:
+        """Test case for create_custom_view_management
 
         Create Custom View (Management)
         """
         pass
 
-    def test_o_bpv6_0_0_get_account_directory(self) -> None:
-        """Test case for o_bpv6_0_0_get_account_directory
+    def test_create_customer_account_link(self) -> None:
+        """Test case for create_customer_account_link
+
+        Create Customer Account Link
+        """
+        pass
+
+    def test_create_direct_debit(self) -> None:
+        """Test case for create_direct_debit
+
+        Create Direct Debit
+        """
+        pass
+
+    def test_create_direct_debit_management(self) -> None:
+        """Test case for create_direct_debit_management
+
+        Create Direct Debit (management)
+        """
+        pass
+
+    def test_create_or_update_account_attribute_definition(self) -> None:
+        """Test case for create_or_update_account_attribute_definition
+
+        Create or Update Account Attribute Definition
+        """
+        pass
+
+    def test_create_standing_order(self) -> None:
+        """Test case for create_standing_order
+
+        Create Standing Order
+        """
+        pass
+
+    def test_create_standing_order_management(self) -> None:
+        """Test case for create_standing_order_management
+
+        Create Standing Order (management)
+        """
+        pass
+
+    def test_create_user_with_account_access_by_id(self) -> None:
+        """Test case for create_user_with_account_access_by_id
+
+        Create (DAuth) User with Account Access
+        """
+        pass
+
+    def test_create_view_for_bank_account(self) -> None:
+        """Test case for create_view_for_bank_account
+
+        Create Custom View
+        """
+        pass
+
+    def test_delete_account_attribute_definition(self) -> None:
+        """Test case for delete_account_attribute_definition
+
+        Delete Account Attribute Definition
+        """
+        pass
+
+    def test_delete_account_cascade(self) -> None:
+        """Test case for delete_account_cascade
+
+        Delete Account Cascade
+        """
+        pass
+
+    def test_delete_bank_account_balance(self) -> None:
+        """Test case for delete_bank_account_balance
+
+        Delete Bank Account Balance
+        """
+        pass
+
+    def test_delete_counterparty_for_any_account(self) -> None:
+        """Test case for delete_counterparty_for_any_account
+
+        Delete Counterparty for any account (Explicit)
+        """
+        pass
+
+    def test_delete_custom_view(self) -> None:
+        """Test case for delete_custom_view
+
+        Delete Custom View
+        """
+        pass
+
+    def test_delete_explicit_counterparty(self) -> None:
+        """Test case for delete_explicit_counterparty
+
+        Delete Counterparty (Explicit)
+        """
+        pass
+
+    def test_delete_tag_for_view_on_account(self) -> None:
+        """Test case for delete_tag_for_view_on_account
+
+        Delete a tag on account
+        """
+        pass
+
+    def test_delete_view_for_bank_account(self) -> None:
+        """Test case for delete_view_for_bank_account
+
+        Delete Custom View
+        """
+        pass
+
+    def test_get_account_access_by_user_id(self) -> None:
+        """Test case for get_account_access_by_user_id
+
+        Get Account Access by USER_ID
+        """
+        pass
+
+    def test_get_account_application(self) -> None:
+        """Test case for get_account_application
+
+        Get Account Application by Id
+        """
+        pass
+
+    def test_get_account_applications(self) -> None:
+        """Test case for get_account_applications
+
+        Get Account Applications
+        """
+        pass
+
+    def test_get_account_attribute_definition(self) -> None:
+        """Test case for get_account_attribute_definition
+
+        Get Account Attribute Definition
+        """
+        pass
+
+    def test_get_account_by_account_routing(self) -> None:
+        """Test case for get_account_by_account_routing
+
+        Get Account by Account Routing
+        """
+        pass
+
+    def test_get_account_directory(self) -> None:
+        """Test case for get_account_directory
 
         Get Account Directory at Bank
         """
         pass
 
-    def test_o_bpv6_0_0_get_accounts_at_bank(self) -> None:
-        """Test case for o_bpv6_0_0_get_accounts_at_bank
+    def test_get_accounts_at_bank(self) -> None:
+        """Test case for get_accounts_at_bank
 
         Get Accounts at Bank
         """
         pass
 
-    def test_o_bpv6_0_0_get_core_account_by_id_v600(self) -> None:
-        """Test case for o_bpv6_0_0_get_core_account_by_id_v600
+    def test_get_accounts_by_account_routing_regex(self) -> None:
+        """Test case for get_accounts_by_account_routing_regex
+
+        Get Accounts by Account Routing Regex
+        """
+        pass
+
+    def test_get_accounts_held(self) -> None:
+        """Test case for get_accounts_held
+
+        Get Accounts Held
+        """
+        pass
+
+    def test_get_accounts_held_by_user(self) -> None:
+        """Test case for get_accounts_held_by_user
+
+        Get Accounts Held By User
+        """
+        pass
+
+    def test_get_accounts_held_by_user_at_bank(self) -> None:
+        """Test case for get_accounts_held_by_user_at_bank
+
+        Get Accounts Held By User
+        """
+        pass
+
+    def test_get_accounts_minimal_by_customer_id(self) -> None:
+        """Test case for get_accounts_minimal_by_customer_id
+
+        Get Accounts Minimal for a Customer
+        """
+        pass
+
+    def test_get_agent(self) -> None:
+        """Test case for get_agent
+
+        Get Agent
+        """
+        pass
+
+    def test_get_agents(self) -> None:
+        """Test case for get_agents
+
+        Get Agents at Bank
+        """
+        pass
+
+    def test_get_all_bank_account_balances(self) -> None:
+        """Test case for get_all_bank_account_balances
+
+        Get All Bank Account Balances
+        """
+        pass
+
+    def test_get_bank_account_balance_by_id(self) -> None:
+        """Test case for get_bank_account_balance_by_id
+
+        Get Bank Account Balance By ID
+        """
+        pass
+
+    def test_get_bank_account_balances(self) -> None:
+        """Test case for get_bank_account_balances
+
+        Get Account Balances by BANK_ID and ACCOUNT_ID through the VIEW_ID
+        """
+        pass
+
+    def test_get_bank_accounts_balances(self) -> None:
+        """Test case for get_bank_accounts_balances
+
+        Get Account Balances by BANK_ID
+        """
+        pass
+
+    def test_get_bank_accounts_balances_through_view(self) -> None:
+        """Test case for get_bank_accounts_balances_through_view
+
+        Get Account Balances by BANK_ID through the VIEW_ID
+        """
+        pass
+
+    def test_get_checkbook_orders(self) -> None:
+        """Test case for get_checkbook_orders
+
+        Get Checkbook orders
+        """
+        pass
+
+    def test_get_core_account_by_id_through_view(self) -> None:
+        """Test case for get_core_account_by_id_through_view
+
+        Get Account by Id (Core) through the VIEW_ID
+        """
+        pass
+
+    def test_get_core_account_by_id_v600(self) -> None:
+        """Test case for get_core_account_by_id_v600
 
         Get Account by Id (Core)
         """
         pass
 
-    def test_o_bpv6_0_0_get_holding_account_by_releaser(self) -> None:
-        """Test case for o_bpv6_0_0_get_holding_account_by_releaser
+    def test_get_core_transactions_for_bank_account(self) -> None:
+        """Test case for get_core_transactions_for_bank_account
+
+        Get Transactions for Account (Core)
+        """
+        pass
+
+    def test_get_counterparties_for_any_account(self) -> None:
+        """Test case for get_counterparties_for_any_account
+
+        Get Counterparties for any account (Explicit)
+        """
+        pass
+
+    def test_get_counterparty_by_id_for_any_account(self) -> None:
+        """Test case for get_counterparty_by_id_for_any_account
+
+        Get Counterparty by Id for any account (Explicit)
+        """
+        pass
+
+    def test_get_counterparty_by_name_for_any_account(self) -> None:
+        """Test case for get_counterparty_by_name_for_any_account
+
+        Get Counterparty by name for any account (Explicit) 
+        """
+        pass
+
+    def test_get_custom_view(self) -> None:
+        """Test case for get_custom_view
+
+        Get Custom View
+        """
+        pass
+
+    def test_get_explicit_counterparties_for_account(self) -> None:
+        """Test case for get_explicit_counterparties_for_account
+
+        Get Counterparties (Explicit)
+        """
+        pass
+
+    def test_get_fast_firehose_accounts_at_one_bank(self) -> None:
+        """Test case for get_fast_firehose_accounts_at_one_bank
+
+        Get Fast Firehose Accounts at Bank
+        """
+        pass
+
+    def test_get_firehose_accounts_at_one_bank(self) -> None:
+        """Test case for get_firehose_accounts_at_one_bank
+
+        Get Firehose Accounts at Bank
+        """
+        pass
+
+    def test_get_holding_account_by_releaser(self) -> None:
+        """Test case for get_holding_account_by_releaser
 
         Get Holding Accounts By Releaser
         """
         pass
 
-    def test_o_bpv6_0_0_get_transactions_for_bank_account(self) -> None:
-        """Test case for o_bpv6_0_0_get_transactions_for_bank_account
+    def test_get_other_account_by_id_for_bank_account(self) -> None:
+        """Test case for get_other_account_by_id_for_bank_account
+
+        Get Other Account by Id
+        """
+        pass
+
+    def test_get_other_accounts_for_bank_account(self) -> None:
+        """Test case for get_other_accounts_for_bank_account
+
+        Get Other Accounts of one Account
+        """
+        pass
+
+    def test_get_permission_for_user_for_bank_account(self) -> None:
+        """Test case for get_permission_for_user_for_bank_account
+
+        Get Account access for User
+        """
+        pass
+
+    def test_get_permissions_for_bank_account(self) -> None:
+        """Test case for get_permissions_for_bank_account
+
+        Get access
+        """
+        pass
+
+    def test_get_private_account_by_id_full(self) -> None:
+        """Test case for get_private_account_by_id_full
+
+        Get Account by Id (Full)
+        """
+        pass
+
+    def test_get_private_account_idsby_bank_id(self) -> None:
+        """Test case for get_private_account_idsby_bank_id
+
+        Get Accounts at Bank (IDs only)
+        """
+        pass
+
+    def test_get_public_account_by_id(self) -> None:
+        """Test case for get_public_account_by_id
+
+        Get Public Account by Id
+        """
+        pass
+
+    def test_get_tags_for_view_on_account(self) -> None:
+        """Test case for get_tags_for_view_on_account
+
+        Get tags on account
+        """
+        pass
+
+    def test_get_transactions_for_bank_account(self) -> None:
+        """Test case for get_transactions_for_bank_account
 
         Get Transactions for Account (Full)
         """
         pass
 
-    def test_o_bpv6_0_0_has_account_access(self) -> None:
-        """Test case for o_bpv6_0_0_has_account_access
+    def test_get_users_with_account_access(self) -> None:
+        """Test case for get_users_with_account_access
+
+        Get Users With Account Access
+        """
+        pass
+
+    def test_get_views_for_bank_account(self) -> None:
+        """Test case for get_views_for_bank_account
+
+        Get Views for Account
+        """
+        pass
+
+    def test_grant_user_access_to_view_by_id(self) -> None:
+        """Test case for grant_user_access_to_view_by_id
+
+        Grant User access to View
+        """
+        pass
+
+    def test_has_account_access(self) -> None:
+        """Test case for has_account_access
 
         Has Account Access
+        """
+        pass
+
+    def test_iban_checker(self) -> None:
+        """Test case for iban_checker
+
+        Validate and check IBAN
+        """
+        pass
+
+    def test_private_accounts_at_one_bank(self) -> None:
+        """Test case for private_accounts_at_one_bank
+
+        Get Accounts at Bank (Minimal)
+        """
+        pass
+
+    def test_public_accounts_all_banks(self) -> None:
+        """Test case for public_accounts_all_banks
+
+        Get Public Accounts at all Banks
+        """
+        pass
+
+    def test_public_accounts_at_one_bank(self) -> None:
+        """Test case for public_accounts_at_one_bank
+
+        Get Public Accounts at Bank
+        """
+        pass
+
+    def test_revoke_user_access_to_view_by_id(self) -> None:
+        """Test case for revoke_user_access_to_view_by_id
+
+        Revoke User access to View
+        """
+        pass
+
+    def test_update_account(self) -> None:
+        """Test case for update_account
+
+        Update Account
+        """
+        pass
+
+    def test_update_account_application_status(self) -> None:
+        """Test case for update_account_application_status
+
+        Update Account Application Status
+        """
+        pass
+
+    def test_update_account_attribute(self) -> None:
+        """Test case for update_account_attribute
+
+        Update Account Attribute
+        """
+        pass
+
+    def test_update_account_label(self) -> None:
+        """Test case for update_account_label
+
+        Update Account Label
+        """
+        pass
+
+    def test_update_bank_account_balance(self) -> None:
+        """Test case for update_bank_account_balance
+
+        Update Bank Account Balance
+        """
+        pass
+
+    def test_update_custom_view(self) -> None:
+        """Test case for update_custom_view
+
+        Update Custom View
+        """
+        pass
+
+    def test_update_view_for_bank_account(self) -> None:
+        """Test case for update_view_for_bank_account
+
+        Update Custom View
         """
         pass
 

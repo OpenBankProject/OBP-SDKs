@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,122 +27,122 @@ class TestATMApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv4_0_0_update_atm_accessibility_features(self) -> None:
-        """Test case for o_bpv4_0_0_update_atm_accessibility_features
-
-        Update ATM Accessibility Features
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_atm_location_categories(self) -> None:
-        """Test case for o_bpv4_0_0_update_atm_location_categories
-
-        Update ATM Location Categories
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_atm_notes(self) -> None:
-        """Test case for o_bpv4_0_0_update_atm_notes
-
-        Update ATM Notes
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_atm_services(self) -> None:
-        """Test case for o_bpv4_0_0_update_atm_services
-
-        Update ATM Services
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_atm_supported_currencies(self) -> None:
-        """Test case for o_bpv4_0_0_update_atm_supported_currencies
-
-        Update ATM Supported Currencies
-        """
-        pass
-
-    def test_o_bpv4_0_0_update_atm_supported_languages(self) -> None:
-        """Test case for o_bpv4_0_0_update_atm_supported_languages
-
-        Update ATM Supported Languages
-        """
-        pass
-
-    def test_o_bpv5_0_0_head_atms(self) -> None:
-        """Test case for o_bpv5_0_0_head_atms
-
-        Head Bank ATMS
-        """
-        pass
-
-    def test_o_bpv5_1_0_create_atm(self) -> None:
-        """Test case for o_bpv5_1_0_create_atm
+    def test_create_atm(self) -> None:
+        """Test case for create_atm
 
         Create ATM
         """
         pass
 
-    def test_o_bpv5_1_0_create_atm_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_create_atm_attribute
+    def test_create_atm_attribute(self) -> None:
+        """Test case for create_atm_attribute
 
         Create ATM Attribute
         """
         pass
 
-    def test_o_bpv5_1_0_delete_atm(self) -> None:
-        """Test case for o_bpv5_1_0_delete_atm
+    def test_delete_atm(self) -> None:
+        """Test case for delete_atm
 
         Delete ATM
         """
         pass
 
-    def test_o_bpv5_1_0_delete_atm_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_delete_atm_attribute
+    def test_delete_atm_attribute(self) -> None:
+        """Test case for delete_atm_attribute
 
         Delete ATM Attribute
         """
         pass
 
-    def test_o_bpv5_1_0_get_atm(self) -> None:
-        """Test case for o_bpv5_1_0_get_atm
+    def test_get_atm(self) -> None:
+        """Test case for get_atm
 
         Get Bank ATM
         """
         pass
 
-    def test_o_bpv5_1_0_get_atm_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_get_atm_attribute
+    def test_get_atm_attribute(self) -> None:
+        """Test case for get_atm_attribute
 
         Get ATM Attribute By ATM_ATTRIBUTE_ID
         """
         pass
 
-    def test_o_bpv5_1_0_get_atm_attributes(self) -> None:
-        """Test case for o_bpv5_1_0_get_atm_attributes
+    def test_get_atm_attributes(self) -> None:
+        """Test case for get_atm_attributes
 
         Get ATM Attributes
         """
         pass
 
-    def test_o_bpv5_1_0_get_atms(self) -> None:
-        """Test case for o_bpv5_1_0_get_atms
+    def test_get_atms(self) -> None:
+        """Test case for get_atms
 
         Get Bank ATMS
         """
         pass
 
-    def test_o_bpv5_1_0_update_atm(self) -> None:
-        """Test case for o_bpv5_1_0_update_atm
+    def test_head_atms(self) -> None:
+        """Test case for head_atms
+
+        Head Bank ATMS
+        """
+        pass
+
+    def test_update_atm(self) -> None:
+        """Test case for update_atm
 
         UPDATE ATM
         """
         pass
 
-    def test_o_bpv5_1_0_update_atm_attribute(self) -> None:
-        """Test case for o_bpv5_1_0_update_atm_attribute
+    def test_update_atm_accessibility_features(self) -> None:
+        """Test case for update_atm_accessibility_features
+
+        Update ATM Accessibility Features
+        """
+        pass
+
+    def test_update_atm_attribute(self) -> None:
+        """Test case for update_atm_attribute
 
         Update ATM Attribute
+        """
+        pass
+
+    def test_update_atm_location_categories(self) -> None:
+        """Test case for update_atm_location_categories
+
+        Update ATM Location Categories
+        """
+        pass
+
+    def test_update_atm_notes(self) -> None:
+        """Test case for update_atm_notes
+
+        Update ATM Notes
+        """
+        pass
+
+    def test_update_atm_services(self) -> None:
+        """Test case for update_atm_services
+
+        Update ATM Services
+        """
+        pass
+
+    def test_update_atm_supported_currencies(self) -> None:
+        """Test case for update_atm_supported_currencies
+
+        Update ATM Supported Currencies
+        """
+        pass
+
+    def test_update_atm_supported_languages(self) -> None:
+        """Test case for update_atm_supported_languages
+
+        Update ATM Supported Languages
         """
         pass
 

@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,120 +27,113 @@ class TestRoleApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv2_0_0_add_entitlement(self) -> None:
-        """Test case for o_bpv2_0_0_add_entitlement
+    def test_add_entitlement(self) -> None:
+        """Test case for add_entitlement
 
         Add Entitlement for a User
         """
         pass
 
-    def test_o_bpv2_0_0_delete_entitlement(self) -> None:
-        """Test case for o_bpv2_0_0_delete_entitlement
-
-        Delete Entitlement
-        """
-        pass
-
-    def test_o_bpv2_1_0_get_entitlements_by_bank_and_user(self) -> None:
-        """Test case for o_bpv2_1_0_get_entitlements_by_bank_and_user
-
-        Get Entitlements for User at Bank
-        """
-        pass
-
-    def test_o_bpv2_1_0_get_roles(self) -> None:
-        """Test case for o_bpv2_1_0_get_roles
-
-        Get Roles
-        """
-        pass
-
-    def test_o_bpv3_0_0_add_entitlement_request(self) -> None:
-        """Test case for o_bpv3_0_0_add_entitlement_request
+    def test_add_entitlement_request(self) -> None:
+        """Test case for add_entitlement_request
 
         Create Entitlement Request for current User
         """
         pass
 
-    def test_o_bpv3_0_0_delete_entitlement_request(self) -> None:
-        """Test case for o_bpv3_0_0_delete_entitlement_request
-
-        Delete Entitlement Request
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_all_entitlement_requests(self) -> None:
-        """Test case for o_bpv3_0_0_get_all_entitlement_requests
-
-        Get all Entitlement Requests
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_entitlement_requests(self) -> None:
-        """Test case for o_bpv3_0_0_get_entitlement_requests
-
-        Get Entitlement Requests for a User
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_entitlement_requests_for_current_user(self) -> None:
-        """Test case for o_bpv3_0_0_get_entitlement_requests_for_current_user
-
-        Get Entitlement Requests for the current User
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_entitlements_for_current_user(self) -> None:
-        """Test case for o_bpv3_0_0_get_entitlements_for_current_user
-
-        Get Entitlements for the current User
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_all_entitlements(self) -> None:
-        """Test case for o_bpv3_1_0_get_all_entitlements
-
-        Get all Entitlements
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_user_with_roles(self) -> None:
-        """Test case for o_bpv4_0_0_create_user_with_roles
+    def test_create_user_with_roles(self) -> None:
+        """Test case for create_user_with_roles
 
         Create (DAuth) User with Roles
         """
         pass
 
-    def test_o_bpv4_0_0_get_entitlements(self) -> None:
-        """Test case for o_bpv4_0_0_get_entitlements
-
-        Get Entitlements for User
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_entitlements_for_bank(self) -> None:
-        """Test case for o_bpv4_0_0_get_entitlements_for_bank
-
-        Get Entitlements for One Bank
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_entitlements_and_permissions(self) -> None:
-        """Test case for o_bpv5_1_0_get_entitlements_and_permissions
-
-        Get Entitlements and Permissions for a User
-        """
-        pass
-
-    def test_o_bpv6_0_0_delete_entitlement(self) -> None:
-        """Test case for o_bpv6_0_0_delete_entitlement
+    def test_delete_entitlement(self) -> None:
+        """Test case for delete_entitlement
 
         Delete Entitlement
         """
         pass
 
-    def test_o_bpv6_0_0_get_roles_with_entitlement_counts_at_all_banks(self) -> None:
-        """Test case for o_bpv6_0_0_get_roles_with_entitlement_counts_at_all_banks
+    def test_delete_entitlement_request(self) -> None:
+        """Test case for delete_entitlement_request
+
+        Delete Entitlement Request
+        """
+        pass
+
+    def test_get_all_entitlement_requests(self) -> None:
+        """Test case for get_all_entitlement_requests
+
+        Get all Entitlement Requests
+        """
+        pass
+
+    def test_get_all_entitlements(self) -> None:
+        """Test case for get_all_entitlements
+
+        Get all Entitlements
+        """
+        pass
+
+    def test_get_entitlement_requests(self) -> None:
+        """Test case for get_entitlement_requests
+
+        Get Entitlement Requests for a User
+        """
+        pass
+
+    def test_get_entitlement_requests_for_current_user(self) -> None:
+        """Test case for get_entitlement_requests_for_current_user
+
+        Get Entitlement Requests for the current User
+        """
+        pass
+
+    def test_get_entitlements(self) -> None:
+        """Test case for get_entitlements
+
+        Get Entitlements for User
+        """
+        pass
+
+    def test_get_entitlements_and_permissions(self) -> None:
+        """Test case for get_entitlements_and_permissions
+
+        Get Entitlements and Permissions for a User
+        """
+        pass
+
+    def test_get_entitlements_by_bank_and_user(self) -> None:
+        """Test case for get_entitlements_by_bank_and_user
+
+        Get Entitlements for User at Bank
+        """
+        pass
+
+    def test_get_entitlements_for_bank(self) -> None:
+        """Test case for get_entitlements_for_bank
+
+        Get Entitlements for One Bank
+        """
+        pass
+
+    def test_get_entitlements_for_current_user(self) -> None:
+        """Test case for get_entitlements_for_current_user
+
+        Get Entitlements for the current User
+        """
+        pass
+
+    def test_get_roles(self) -> None:
+        """Test case for get_roles
+
+        Get Roles
+        """
+        pass
+
+    def test_get_roles_with_entitlement_counts_at_all_banks(self) -> None:
+        """Test case for get_roles_with_entitlement_counts_at_all_banks
 
         Get Roles with Entitlement Counts
         """

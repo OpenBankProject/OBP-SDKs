@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,15 +27,15 @@ class TestVRPApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv5_0_0_create_consent_by_consent_request_id_email(self) -> None:
-        """Test case for o_bpv5_0_0_create_consent_by_consent_request_id_email
+    def test_create_consent_by_consent_request_id_email(self) -> None:
+        """Test case for create_consent_by_consent_request_id_email
 
         Create Consent By CONSENT_REQUEST_ID (EMAIL)
         """
         pass
 
-    def test_o_bpv5_1_0_create_vrp_consent_request(self) -> None:
-        """Test case for o_bpv5_1_0_create_vrp_consent_request
+    def test_create_vrp_consent_request(self) -> None:
+        """Test case for create_vrp_consent_request
 
         Create Consent Request VRP
         """

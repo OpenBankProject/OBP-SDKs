@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,50 +27,50 @@ class TestTransactionRequestAttributeApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv4_0_0_create_or_update_transaction_request_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_create_or_update_transaction_request_attribute_definition
+    def test_create_or_update_transaction_request_attribute_definition(self) -> None:
+        """Test case for create_or_update_transaction_request_attribute_definition
 
         Create or Update Transaction Request Attribute Definition
         """
         pass
 
-    def test_o_bpv4_0_0_create_transaction_request_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_attribute
+    def test_create_transaction_request_attribute(self) -> None:
+        """Test case for create_transaction_request_attribute
 
         Create Transaction Request Attribute
         """
         pass
 
-    def test_o_bpv4_0_0_delete_transaction_request_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_delete_transaction_request_attribute_definition
+    def test_delete_transaction_request_attribute_definition(self) -> None:
+        """Test case for delete_transaction_request_attribute_definition
 
         Delete Transaction Request Attribute Definition
         """
         pass
 
-    def test_o_bpv4_0_0_get_transaction_request_attribute_by_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_transaction_request_attribute_by_id
+    def test_get_transaction_request_attribute_by_id(self) -> None:
+        """Test case for get_transaction_request_attribute_by_id
 
         Get Transaction Request Attribute By Id
         """
         pass
 
-    def test_o_bpv4_0_0_get_transaction_request_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_get_transaction_request_attribute_definition
+    def test_get_transaction_request_attribute_definition(self) -> None:
+        """Test case for get_transaction_request_attribute_definition
 
         Get Transaction Request Attribute Definition
         """
         pass
 
-    def test_o_bpv4_0_0_get_transaction_request_attributes(self) -> None:
-        """Test case for o_bpv4_0_0_get_transaction_request_attributes
+    def test_get_transaction_request_attributes(self) -> None:
+        """Test case for get_transaction_request_attributes
 
         Get Transaction Request Attributes
         """
         pass
 
-    def test_o_bpv4_0_0_update_transaction_request_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_update_transaction_request_attribute
+    def test_update_transaction_request_attribute(self) -> None:
+        """Test case for update_transaction_request_attribute
 
         Update Transaction Request Attribute
         """

@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,87 +27,87 @@ class TestCardApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv1_3_0_get_cards(self) -> None:
-        """Test case for o_bpv1_3_0_get_cards
+    def test_add_card_for_bank(self) -> None:
+        """Test case for add_card_for_bank
 
-        Get cards for the current user
+        Create Card
         """
         pass
 
-    def test_o_bpv3_1_0_create_card_attribute(self) -> None:
-        """Test case for o_bpv3_1_0_create_card_attribute
+    def test_create_card_attribute(self) -> None:
+        """Test case for create_card_attribute
 
         Create Card Attribute
         """
         pass
 
-    def test_o_bpv3_1_0_delete_card_for_bank(self) -> None:
-        """Test case for o_bpv3_1_0_delete_card_for_bank
-
-        Delete Card
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_card_for_bank(self) -> None:
-        """Test case for o_bpv3_1_0_get_card_for_bank
-
-        Get Card By Id
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_cards_for_bank(self) -> None:
-        """Test case for o_bpv3_1_0_get_cards_for_bank
-
-        Get Cards for the specified bank
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_status_of_credit_card_order(self) -> None:
-        """Test case for o_bpv3_1_0_get_status_of_credit_card_order
-
-        Get status of Credit Card order 
-        """
-        pass
-
-    def test_o_bpv3_1_0_update_card_attribute(self) -> None:
-        """Test case for o_bpv3_1_0_update_card_attribute
-
-        Update Card Attribute
-        """
-        pass
-
-    def test_o_bpv3_1_0_updated_card_for_bank(self) -> None:
-        """Test case for o_bpv3_1_0_updated_card_for_bank
-
-        Update Card
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_or_update_card_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_create_or_update_card_attribute_definition
+    def test_create_or_update_card_attribute_definition(self) -> None:
+        """Test case for create_or_update_card_attribute_definition
 
         Create or Update Card Attribute Definition
         """
         pass
 
-    def test_o_bpv4_0_0_delete_card_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_delete_card_attribute_definition
+    def test_delete_card_attribute_definition(self) -> None:
+        """Test case for delete_card_attribute_definition
 
         Delete Card Attribute Definition
         """
         pass
 
-    def test_o_bpv4_0_0_get_card_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_get_card_attribute_definition
+    def test_delete_card_for_bank(self) -> None:
+        """Test case for delete_card_for_bank
+
+        Delete Card
+        """
+        pass
+
+    def test_get_card_attribute_definition(self) -> None:
+        """Test case for get_card_attribute_definition
 
         Get Card Attribute Definition
         """
         pass
 
-    def test_o_bpv5_0_0_add_card_for_bank(self) -> None:
-        """Test case for o_bpv5_0_0_add_card_for_bank
+    def test_get_card_for_bank(self) -> None:
+        """Test case for get_card_for_bank
 
-        Create Card
+        Get Card By Id
+        """
+        pass
+
+    def test_get_cards(self) -> None:
+        """Test case for get_cards
+
+        Get cards for the current user
+        """
+        pass
+
+    def test_get_cards_for_bank(self) -> None:
+        """Test case for get_cards_for_bank
+
+        Get Cards for the specified bank
+        """
+        pass
+
+    def test_get_status_of_credit_card_order(self) -> None:
+        """Test case for get_status_of_credit_card_order
+
+        Get status of Credit Card order 
+        """
+        pass
+
+    def test_update_card_attribute(self) -> None:
+        """Test case for update_card_attribute
+
+        Update Card Attribute
+        """
+        pass
+
+    def test_updated_card_for_bank(self) -> None:
+        """Test case for updated_card_for_bank
+
+        Update Card
         """
         pass
 

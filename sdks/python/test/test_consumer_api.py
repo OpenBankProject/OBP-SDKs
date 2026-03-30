@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,183 +27,176 @@ class TestConsumerApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv3_0_0_delete_scope(self) -> None:
-        """Test case for o_bpv3_0_0_delete_scope
-
-        Delete Consumer Scope
-        """
-        pass
-
-    def test_o_bpv3_1_0_enable_disable_consumers(self) -> None:
-        """Test case for o_bpv3_1_0_enable_disable_consumers
-
-        Enable or Disable Consumers
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_calls_limit(self) -> None:
-        """Test case for o_bpv3_1_0_get_calls_limit
-
-        Get Rate Limits for a Consumer
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_consumers_for_current_user(self) -> None:
-        """Test case for o_bpv3_1_0_get_consumers_for_current_user
-
-        Get Consumers (logged in User)
-        """
-        pass
-
-    def test_o_bpv4_0_0_add_scope(self) -> None:
-        """Test case for o_bpv4_0_0_add_scope
+    def test_add_scope(self) -> None:
+        """Test case for add_scope
 
         Create Scope for a Consumer
         """
         pass
 
-    def test_o_bpv4_0_0_calls_limit(self) -> None:
-        """Test case for o_bpv4_0_0_calls_limit
+    def test_calls_limit(self) -> None:
+        """Test case for calls_limit
 
         Set Rate Limits / Call Limits per Consumer
         """
         pass
 
-    def test_o_bpv4_0_0_get_scopes(self) -> None:
-        """Test case for o_bpv4_0_0_get_scopes
-
-        Get Scopes for Consumer
-        """
-        pass
-
-    def test_o_bpv5_1_0_create_consumer(self) -> None:
-        """Test case for o_bpv5_1_0_create_consumer
-
-        Create a Consumer
-        """
-        pass
-
-    def test_o_bpv5_1_0_create_consumer_dynamic_registration(self) -> None:
-        """Test case for o_bpv5_1_0_create_consumer_dynamic_registration
-
-        Create a Consumer(Dynamic Registration)
-        """
-        pass
-
-    def test_o_bpv5_1_0_create_my_consumer(self) -> None:
-        """Test case for o_bpv5_1_0_create_my_consumer
-
-        Create a Consumer
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_calls_limit(self) -> None:
-        """Test case for o_bpv5_1_0_get_calls_limit
-
-        Get Rate Limits for a Consumer
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_consumers(self) -> None:
-        """Test case for o_bpv5_1_0_get_consumers
-
-        Get Consumers
-        """
-        pass
-
-    def test_o_bpv5_1_0_update_consumer_certificate(self) -> None:
-        """Test case for o_bpv5_1_0_update_consumer_certificate
-
-        Update Consumer Certificate
-        """
-        pass
-
-    def test_o_bpv5_1_0_update_consumer_logo_url(self) -> None:
-        """Test case for o_bpv5_1_0_update_consumer_logo_url
-
-        Update Consumer LogoURL
-        """
-        pass
-
-    def test_o_bpv5_1_0_update_consumer_name(self) -> None:
-        """Test case for o_bpv5_1_0_update_consumer_name
-
-        Update Consumer Name
-        """
-        pass
-
-    def test_o_bpv5_1_0_update_consumer_redirect_url(self) -> None:
-        """Test case for o_bpv5_1_0_update_consumer_redirect_url
-
-        Update Consumer RedirectURL
-        """
-        pass
-
-    def test_o_bpv6_0_0_create_call_limits(self) -> None:
-        """Test case for o_bpv6_0_0_create_call_limits
+    def test_create_call_limits(self) -> None:
+        """Test case for create_call_limits
 
         Create Rate Limits for a Consumer
         """
         pass
 
-    def test_o_bpv6_0_0_delete_call_limits(self) -> None:
-        """Test case for o_bpv6_0_0_delete_call_limits
+    def test_create_consumer(self) -> None:
+        """Test case for create_consumer
+
+        Create a Consumer
+        """
+        pass
+
+    def test_create_consumer_dynamic_registration(self) -> None:
+        """Test case for create_consumer_dynamic_registration
+
+        Create a Consumer(Dynamic Registration)
+        """
+        pass
+
+    def test_create_my_consumer(self) -> None:
+        """Test case for create_my_consumer
+
+        Create a Consumer
+        """
+        pass
+
+    def test_delete_call_limits(self) -> None:
+        """Test case for delete_call_limits
 
         Delete Rate Limit by Rate Limiting ID
         """
         pass
 
-    def test_o_bpv6_0_0_get_active_rate_limits_at_date(self) -> None:
-        """Test case for o_bpv6_0_0_get_active_rate_limits_at_date
+    def test_delete_scope(self) -> None:
+        """Test case for delete_scope
+
+        Delete Consumer Scope
+        """
+        pass
+
+    def test_enable_disable_consumers(self) -> None:
+        """Test case for enable_disable_consumers
+
+        Enable or Disable Consumers
+        """
+        pass
+
+    def test_get_active_rate_limits_at_date(self) -> None:
+        """Test case for get_active_rate_limits_at_date
 
         Get Active Rate Limits for Hour
         """
         pass
 
-    def test_o_bpv6_0_0_get_active_rate_limits_now(self) -> None:
-        """Test case for o_bpv6_0_0_get_active_rate_limits_now
+    def test_get_active_rate_limits_now(self) -> None:
+        """Test case for get_active_rate_limits_now
 
         Get Active Rate Limits (Current)
         """
         pass
 
-    def test_o_bpv6_0_0_get_consumer(self) -> None:
-        """Test case for o_bpv6_0_0_get_consumer
+    def test_get_calls_limit(self) -> None:
+        """Test case for get_calls_limit
+
+        Get Rate Limits for a Consumer
+        """
+        pass
+
+    def test_get_consumer(self) -> None:
+        """Test case for get_consumer
 
         Get Consumer
         """
         pass
 
-    def test_o_bpv6_0_0_get_consumer_call_counters(self) -> None:
-        """Test case for o_bpv6_0_0_get_consumer_call_counters
+    def test_get_consumer_call_counters(self) -> None:
+        """Test case for get_consumer_call_counters
 
         Get Call Counts for Consumer
         """
         pass
 
-    def test_o_bpv6_0_0_get_current_consumer(self) -> None:
-        """Test case for o_bpv6_0_0_get_current_consumer
+    def test_get_consumers(self) -> None:
+        """Test case for get_consumers
+
+        Get Consumers
+        """
+        pass
+
+    def test_get_consumers_for_current_user(self) -> None:
+        """Test case for get_consumers_for_current_user
+
+        Get Consumers (logged in User)
+        """
+        pass
+
+    def test_get_current_consumer(self) -> None:
+        """Test case for get_current_consumer
 
         Get Current Consumer
         """
         pass
 
-    def test_o_bpv6_0_0_get_oidc_client(self) -> None:
-        """Test case for o_bpv6_0_0_get_oidc_client
+    def test_get_oidc_client(self) -> None:
+        """Test case for get_oidc_client
 
         Get OIDC Client
         """
         pass
 
-    def test_o_bpv6_0_0_update_rate_limits(self) -> None:
-        """Test case for o_bpv6_0_0_update_rate_limits
+    def test_get_scopes(self) -> None:
+        """Test case for get_scopes
+
+        Get Scopes for Consumer
+        """
+        pass
+
+    def test_update_consumer_certificate(self) -> None:
+        """Test case for update_consumer_certificate
+
+        Update Consumer Certificate
+        """
+        pass
+
+    def test_update_consumer_logo_url(self) -> None:
+        """Test case for update_consumer_logo_url
+
+        Update Consumer LogoURL
+        """
+        pass
+
+    def test_update_consumer_name(self) -> None:
+        """Test case for update_consumer_name
+
+        Update Consumer Name
+        """
+        pass
+
+    def test_update_consumer_redirect_url(self) -> None:
+        """Test case for update_consumer_redirect_url
+
+        Update Consumer RedirectURL
+        """
+        pass
+
+    def test_update_rate_limits(self) -> None:
+        """Test case for update_rate_limits
 
         Set Rate Limits / Call Limits per Consumer
         """
         pass
 
-    def test_o_bpv6_0_0_verify_oidc_client(self) -> None:
-        """Test case for o_bpv6_0_0_verify_oidc_client
+    def test_verify_oidc_client(self) -> None:
+        """Test case for verify_oidc_client
 
         Verify OIDC Client
         """

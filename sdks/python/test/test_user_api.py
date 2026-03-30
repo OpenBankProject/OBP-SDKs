@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,491 +27,477 @@ class TestUserApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv2_0_0_add_entitlement(self) -> None:
-        """Test case for o_bpv2_0_0_add_entitlement
+    def test_add_entitlement(self) -> None:
+        """Test case for add_entitlement
 
         Add Entitlement for a User
         """
         pass
 
-    def test_o_bpv2_0_0_delete_entitlement(self) -> None:
-        """Test case for o_bpv2_0_0_delete_entitlement
-
-        Delete Entitlement
-        """
-        pass
-
-    def test_o_bpv2_0_0_get_permissions_for_bank_account(self) -> None:
-        """Test case for o_bpv2_0_0_get_permissions_for_bank_account
-
-        Get access
-        """
-        pass
-
-    def test_o_bpv2_1_0_get_entitlements_by_bank_and_user(self) -> None:
-        """Test case for o_bpv2_1_0_get_entitlements_by_bank_and_user
-
-        Get Entitlements for User at Bank
-        """
-        pass
-
-    def test_o_bpv3_0_0_add_entitlement_request(self) -> None:
-        """Test case for o_bpv3_0_0_add_entitlement_request
+    def test_add_entitlement_request(self) -> None:
+        """Test case for add_entitlement_request
 
         Create Entitlement Request for current User
         """
         pass
 
-    def test_o_bpv3_0_0_delete_entitlement_request(self) -> None:
-        """Test case for o_bpv3_0_0_delete_entitlement_request
-
-        Delete Entitlement Request
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_all_entitlement_requests(self) -> None:
-        """Test case for o_bpv3_0_0_get_all_entitlement_requests
-
-        Get all Entitlement Requests
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_customers_for_user(self) -> None:
-        """Test case for o_bpv3_0_0_get_customers_for_user
-
-        Get Customers for Current User
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_entitlement_requests(self) -> None:
-        """Test case for o_bpv3_0_0_get_entitlement_requests
-
-        Get Entitlement Requests for a User
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_entitlement_requests_for_current_user(self) -> None:
-        """Test case for o_bpv3_0_0_get_entitlement_requests_for_current_user
-
-        Get Entitlement Requests for the current User
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_entitlements_for_current_user(self) -> None:
-        """Test case for o_bpv3_0_0_get_entitlements_for_current_user
-
-        Get Entitlements for the current User
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_permission_for_user_for_bank_account(self) -> None:
-        """Test case for o_bpv3_0_0_get_permission_for_user_for_bank_account
-
-        Get Account access for User
-        """
-        pass
-
-    def test_o_bpv3_1_0_delete_user_auth_context_by_id(self) -> None:
-        """Test case for o_bpv3_1_0_delete_user_auth_context_by_id
-
-        Delete User Auth Context
-        """
-        pass
-
-    def test_o_bpv3_1_0_delete_user_auth_contexts(self) -> None:
-        """Test case for o_bpv3_1_0_delete_user_auth_contexts
-
-        Delete User's Auth Contexts
-        """
-        pass
-
-    def test_o_bpv3_1_0_refresh_user(self) -> None:
-        """Test case for o_bpv3_1_0_refresh_user
-
-        Refresh User
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_user_customer_links(self) -> None:
-        """Test case for o_bpv4_0_0_create_user_customer_links
-
-        Create User Customer Link
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_user_with_roles(self) -> None:
-        """Test case for o_bpv4_0_0_create_user_with_roles
-
-        Create (DAuth) User with Roles
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_user(self) -> None:
-        """Test case for o_bpv4_0_0_delete_user
-
-        Delete a User
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_current_user_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_current_user_id
-
-        Get User Id (Current)
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_customers_minimal_at_any_bank(self) -> None:
-        """Test case for o_bpv4_0_0_get_customers_minimal_at_any_bank
-
-        Get Customers Minimal at Any Bank
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_entitlements(self) -> None:
-        """Test case for o_bpv4_0_0_get_entitlements
-
-        Get Entitlements for User
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_entitlements_for_bank(self) -> None:
-        """Test case for o_bpv4_0_0_get_entitlements_for_bank
-
-        Get Entitlements for One Bank
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_logout_link(self) -> None:
-        """Test case for o_bpv4_0_0_get_logout_link
-
-        Get Logout Link
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_my_spaces(self) -> None:
-        """Test case for o_bpv4_0_0_get_my_spaces
-
-        Get My Spaces
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_user_by_user_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_user_by_user_id
-
-        Get User by USER_ID
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_users_by_email(self) -> None:
-        """Test case for o_bpv4_0_0_get_users_by_email
-
-        Get Users by Email Address
-        """
-        pass
-
-    def test_o_bpv5_0_0_answer_user_auth_context_update_challenge(self) -> None:
-        """Test case for o_bpv5_0_0_answer_user_auth_context_update_challenge
-
-        Answer User Auth Context Update Challenge
-        """
-        pass
-
-    def test_o_bpv5_0_0_create_user_auth_context(self) -> None:
-        """Test case for o_bpv5_0_0_create_user_auth_context
-
-        Create User Auth Context
-        """
-        pass
-
-    def test_o_bpv5_0_0_create_user_auth_context_update_request(self) -> None:
-        """Test case for o_bpv5_0_0_create_user_auth_context_update_request
-
-        Create User Auth Context Update Request
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_customers_minimal_at_one_bank(self) -> None:
-        """Test case for o_bpv5_0_0_get_customers_minimal_at_one_bank
-
-        Get Customers Minimal at Bank
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_my_customers_at_any_bank(self) -> None:
-        """Test case for o_bpv5_0_0_get_my_customers_at_any_bank
-
-        Get My Customers
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_user_auth_contexts(self) -> None:
-        """Test case for o_bpv5_0_0_get_user_auth_contexts
-
-        Get User Auth Contexts
-        """
-        pass
-
-    def test_o_bpv5_1_0_create_user_with_account_access_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_create_user_with_account_access_by_id
-
-        Create (DAuth) User with Account Access
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_customers_for_user_ids_only(self) -> None:
-        """Test case for o_bpv5_1_0_get_customers_for_user_ids_only
-
-        Get Customers for Current User (IDs only)
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_entitlements_and_permissions(self) -> None:
-        """Test case for o_bpv5_1_0_get_entitlements_and_permissions
-
-        Get Entitlements and Permissions for a User
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_user_by_provider_and_username(self) -> None:
-        """Test case for o_bpv5_1_0_get_user_by_provider_and_username
-
-        Get User by USERNAME
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_user_lock_status(self) -> None:
-        """Test case for o_bpv5_1_0_get_user_lock_status
-
-        Get User Lock Status
-        """
-        pass
-
-    def test_o_bpv5_1_0_grant_user_access_to_view_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_grant_user_access_to_view_by_id
-
-        Grant User access to View
-        """
-        pass
-
-    def test_o_bpv5_1_0_lock_user_by_provider_and_username(self) -> None:
-        """Test case for o_bpv5_1_0_lock_user_by_provider_and_username
-
-        Lock the user
-        """
-        pass
-
-    def test_o_bpv5_1_0_revoke_user_access_to_view_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_revoke_user_access_to_view_by_id
-
-        Revoke User access to View
-        """
-        pass
-
-    def test_o_bpv5_1_0_sync_external_user(self) -> None:
-        """Test case for o_bpv5_1_0_sync_external_user
-
-        Sync User
-        """
-        pass
-
-    def test_o_bpv5_1_0_unlock_user_by_provider_and_username(self) -> None:
-        """Test case for o_bpv5_1_0_unlock_user_by_provider_and_username
-
-        Unlock the user
-        """
-        pass
-
-    def test_o_bpv5_1_0_validate_user_by_user_id(self) -> None:
-        """Test case for o_bpv5_1_0_validate_user_by_user_id
-
-        Validate a user
-        """
-        pass
-
-    def test_o_bpv6_0_0_add_user_to_group(self) -> None:
-        """Test case for o_bpv6_0_0_add_user_to_group
+    def test_add_user_to_group(self) -> None:
+        """Test case for add_user_to_group
 
         Grant User Membership to Group Entitlements
         """
         pass
 
-    def test_o_bpv6_0_0_create_personal_data_field(self) -> None:
-        """Test case for o_bpv6_0_0_create_personal_data_field
+    def test_answer_user_auth_context_update_challenge(self) -> None:
+        """Test case for answer_user_auth_context_update_challenge
+
+        Answer User Auth Context Update Challenge
+        """
+        pass
+
+    def test_create_personal_data_field(self) -> None:
+        """Test case for create_personal_data_field
 
         Create Personal Data Field
         """
         pass
 
-    def test_o_bpv6_0_0_create_user(self) -> None:
-        """Test case for o_bpv6_0_0_create_user
+    def test_create_user(self) -> None:
+        """Test case for create_user
 
         Create User (v6.0.0)
         """
         pass
 
-    def test_o_bpv6_0_0_create_user_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_create_user_attribute
+    def test_create_user_attribute(self) -> None:
+        """Test case for create_user_attribute
 
         Create User Attribute
         """
         pass
 
-    def test_o_bpv6_0_0_delete_entitlement(self) -> None:
-        """Test case for o_bpv6_0_0_delete_entitlement
+    def test_create_user_auth_context(self) -> None:
+        """Test case for create_user_auth_context
+
+        Create User Auth Context
+        """
+        pass
+
+    def test_create_user_auth_context_update_request(self) -> None:
+        """Test case for create_user_auth_context_update_request
+
+        Create User Auth Context Update Request
+        """
+        pass
+
+    def test_create_user_customer_links(self) -> None:
+        """Test case for create_user_customer_links
+
+        Create User Customer Link
+        """
+        pass
+
+    def test_create_user_with_account_access_by_id(self) -> None:
+        """Test case for create_user_with_account_access_by_id
+
+        Create (DAuth) User with Account Access
+        """
+        pass
+
+    def test_create_user_with_roles(self) -> None:
+        """Test case for create_user_with_roles
+
+        Create (DAuth) User with Roles
+        """
+        pass
+
+    def test_delete_entitlement(self) -> None:
+        """Test case for delete_entitlement
 
         Delete Entitlement
         """
         pass
 
-    def test_o_bpv6_0_0_delete_personal_data_field(self) -> None:
-        """Test case for o_bpv6_0_0_delete_personal_data_field
+    def test_delete_entitlement_request(self) -> None:
+        """Test case for delete_entitlement_request
+
+        Delete Entitlement Request
+        """
+        pass
+
+    def test_delete_personal_data_field(self) -> None:
+        """Test case for delete_personal_data_field
 
         Delete Personal Data Field
         """
         pass
 
-    def test_o_bpv6_0_0_delete_user_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_delete_user_attribute
+    def test_delete_user(self) -> None:
+        """Test case for delete_user
+
+        Delete a User
+        """
+        pass
+
+    def test_delete_user_attribute(self) -> None:
+        """Test case for delete_user_attribute
 
         Delete User Attribute
         """
         pass
 
-    def test_o_bpv6_0_0_direct_login_endpoint(self) -> None:
-        """Test case for o_bpv6_0_0_direct_login_endpoint
+    def test_delete_user_auth_context_by_id(self) -> None:
+        """Test case for delete_user_auth_context_by_id
+
+        Delete User Auth Context
+        """
+        pass
+
+    def test_delete_user_auth_contexts(self) -> None:
+        """Test case for delete_user_auth_contexts
+
+        Delete User's Auth Contexts
+        """
+        pass
+
+    def test_direct_login_endpoint(self) -> None:
+        """Test case for direct_login_endpoint
 
         Direct Login
         """
         pass
 
-    def test_o_bpv6_0_0_get_current_user(self) -> None:
-        """Test case for o_bpv6_0_0_get_current_user
+    def test_get_all_entitlement_requests(self) -> None:
+        """Test case for get_all_entitlement_requests
+
+        Get all Entitlement Requests
+        """
+        pass
+
+    def test_get_current_user(self) -> None:
+        """Test case for get_current_user
 
         Get User (Current)
         """
         pass
 
-    def test_o_bpv6_0_0_get_customers_at_all_banks(self) -> None:
-        """Test case for o_bpv6_0_0_get_customers_at_all_banks
+    def test_get_current_user_id(self) -> None:
+        """Test case for get_current_user_id
+
+        Get User Id (Current)
+        """
+        pass
+
+    def test_get_customers_at_all_banks(self) -> None:
+        """Test case for get_customers_at_all_banks
 
         Get Customers at All Banks
         """
         pass
 
-    def test_o_bpv6_0_0_get_customers_at_one_bank(self) -> None:
-        """Test case for o_bpv6_0_0_get_customers_at_one_bank
+    def test_get_customers_at_one_bank(self) -> None:
+        """Test case for get_customers_at_one_bank
 
         Get Customers at Bank
         """
         pass
 
-    def test_o_bpv6_0_0_get_personal_data_field_by_id(self) -> None:
-        """Test case for o_bpv6_0_0_get_personal_data_field_by_id
+    def test_get_customers_for_user(self) -> None:
+        """Test case for get_customers_for_user
+
+        Get Customers for Current User
+        """
+        pass
+
+    def test_get_customers_for_user_ids_only(self) -> None:
+        """Test case for get_customers_for_user_ids_only
+
+        Get Customers for Current User (IDs only)
+        """
+        pass
+
+    def test_get_customers_minimal_at_any_bank(self) -> None:
+        """Test case for get_customers_minimal_at_any_bank
+
+        Get Customers Minimal at Any Bank
+        """
+        pass
+
+    def test_get_customers_minimal_at_one_bank(self) -> None:
+        """Test case for get_customers_minimal_at_one_bank
+
+        Get Customers Minimal at Bank
+        """
+        pass
+
+    def test_get_entitlement_requests(self) -> None:
+        """Test case for get_entitlement_requests
+
+        Get Entitlement Requests for a User
+        """
+        pass
+
+    def test_get_entitlement_requests_for_current_user(self) -> None:
+        """Test case for get_entitlement_requests_for_current_user
+
+        Get Entitlement Requests for the current User
+        """
+        pass
+
+    def test_get_entitlements(self) -> None:
+        """Test case for get_entitlements
+
+        Get Entitlements for User
+        """
+        pass
+
+    def test_get_entitlements_and_permissions(self) -> None:
+        """Test case for get_entitlements_and_permissions
+
+        Get Entitlements and Permissions for a User
+        """
+        pass
+
+    def test_get_entitlements_by_bank_and_user(self) -> None:
+        """Test case for get_entitlements_by_bank_and_user
+
+        Get Entitlements for User at Bank
+        """
+        pass
+
+    def test_get_entitlements_for_bank(self) -> None:
+        """Test case for get_entitlements_for_bank
+
+        Get Entitlements for One Bank
+        """
+        pass
+
+    def test_get_entitlements_for_current_user(self) -> None:
+        """Test case for get_entitlements_for_current_user
+
+        Get Entitlements for the current User
+        """
+        pass
+
+    def test_get_logout_link(self) -> None:
+        """Test case for get_logout_link
+
+        Get Logout Link
+        """
+        pass
+
+    def test_get_my_customers_at_any_bank(self) -> None:
+        """Test case for get_my_customers_at_any_bank
+
+        Get My Customers
+        """
+        pass
+
+    def test_get_my_spaces(self) -> None:
+        """Test case for get_my_spaces
+
+        Get My Spaces
+        """
+        pass
+
+    def test_get_permission_for_user_for_bank_account(self) -> None:
+        """Test case for get_permission_for_user_for_bank_account
+
+        Get Account access for User
+        """
+        pass
+
+    def test_get_permissions_for_bank_account(self) -> None:
+        """Test case for get_permissions_for_bank_account
+
+        Get access
+        """
+        pass
+
+    def test_get_personal_data_field_by_id(self) -> None:
+        """Test case for get_personal_data_field_by_id
 
         Get Personal Data Field By Id
         """
         pass
 
-    def test_o_bpv6_0_0_get_personal_data_fields(self) -> None:
-        """Test case for o_bpv6_0_0_get_personal_data_fields
+    def test_get_personal_data_fields(self) -> None:
+        """Test case for get_personal_data_fields
 
         Get Personal Data Fields
         """
         pass
 
-    def test_o_bpv6_0_0_get_providers(self) -> None:
-        """Test case for o_bpv6_0_0_get_providers
+    def test_get_providers(self) -> None:
+        """Test case for get_providers
 
         Get Providers
         """
         pass
 
-    def test_o_bpv6_0_0_get_user_attribute_by_id(self) -> None:
-        """Test case for o_bpv6_0_0_get_user_attribute_by_id
+    def test_get_user_attribute_by_id(self) -> None:
+        """Test case for get_user_attribute_by_id
 
         Get User Attribute By Id
         """
         pass
 
-    def test_o_bpv6_0_0_get_user_attributes(self) -> None:
-        """Test case for o_bpv6_0_0_get_user_attributes
+    def test_get_user_attributes(self) -> None:
+        """Test case for get_user_attributes
 
         Get User Attributes
         """
         pass
 
-    def test_o_bpv6_0_0_get_user_by_user_id(self) -> None:
-        """Test case for o_bpv6_0_0_get_user_by_user_id
+    def test_get_user_auth_contexts(self) -> None:
+        """Test case for get_user_auth_contexts
+
+        Get User Auth Contexts
+        """
+        pass
+
+    def test_get_user_by_provider_and_username(self) -> None:
+        """Test case for get_user_by_provider_and_username
+
+        Get User by USERNAME
+        """
+        pass
+
+    def test_get_user_by_user_id(self) -> None:
+        """Test case for get_user_by_user_id
 
         Get User by USER_ID
         """
         pass
 
-    def test_o_bpv6_0_0_get_user_group_memberships(self) -> None:
-        """Test case for o_bpv6_0_0_get_user_group_memberships
+    def test_get_user_group_memberships(self) -> None:
+        """Test case for get_user_group_memberships
 
         Get User's Group Memberships
         """
         pass
 
-    def test_o_bpv6_0_0_get_users(self) -> None:
-        """Test case for o_bpv6_0_0_get_users
+    def test_get_user_lock_status(self) -> None:
+        """Test case for get_user_lock_status
+
+        Get User Lock Status
+        """
+        pass
+
+    def test_get_users(self) -> None:
+        """Test case for get_users
 
         Get all Users
         """
         pass
 
-    def test_o_bpv6_0_0_remove_user_from_group(self) -> None:
-        """Test case for o_bpv6_0_0_remove_user_from_group
+    def test_get_users_by_email(self) -> None:
+        """Test case for get_users_by_email
+
+        Get Users by Email Address
+        """
+        pass
+
+    def test_grant_user_access_to_view_by_id(self) -> None:
+        """Test case for grant_user_access_to_view_by_id
+
+        Grant User access to View
+        """
+        pass
+
+    def test_lock_user_by_provider_and_username(self) -> None:
+        """Test case for lock_user_by_provider_and_username
+
+        Lock the user
+        """
+        pass
+
+    def test_refresh_user(self) -> None:
+        """Test case for refresh_user
+
+        Refresh User
+        """
+        pass
+
+    def test_remove_user_from_group(self) -> None:
+        """Test case for remove_user_from_group
 
         Remove User from Group
         """
         pass
 
-    def test_o_bpv6_0_0_reset_password_complete(self) -> None:
-        """Test case for o_bpv6_0_0_reset_password_complete
+    def test_reset_password_complete(self) -> None:
+        """Test case for reset_password_complete
 
         Complete Password Reset
         """
         pass
 
-    def test_o_bpv6_0_0_reset_password_url(self) -> None:
-        """Test case for o_bpv6_0_0_reset_password_url
+    def test_reset_password_url(self) -> None:
+        """Test case for reset_password_url
 
         Create Password Reset URL and Send Email
         """
         pass
 
-    def test_o_bpv6_0_0_reset_password_url_anonymous(self) -> None:
-        """Test case for o_bpv6_0_0_reset_password_url_anonymous
+    def test_reset_password_url_anonymous(self) -> None:
+        """Test case for reset_password_url_anonymous
 
         Request Password Reset Email
         """
         pass
 
-    def test_o_bpv6_0_0_update_personal_data_field(self) -> None:
-        """Test case for o_bpv6_0_0_update_personal_data_field
+    def test_revoke_user_access_to_view_by_id(self) -> None:
+        """Test case for revoke_user_access_to_view_by_id
+
+        Revoke User access to View
+        """
+        pass
+
+    def test_sync_external_user(self) -> None:
+        """Test case for sync_external_user
+
+        Sync User
+        """
+        pass
+
+    def test_unlock_user_by_provider_and_username(self) -> None:
+        """Test case for unlock_user_by_provider_and_username
+
+        Unlock the user
+        """
+        pass
+
+    def test_update_personal_data_field(self) -> None:
+        """Test case for update_personal_data_field
 
         Update Personal Data Field
         """
         pass
 
-    def test_o_bpv6_0_0_update_user_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_update_user_attribute
+    def test_update_user_attribute(self) -> None:
+        """Test case for update_user_attribute
 
         Update User Attribute
         """
         pass
 
-    def test_o_bpv6_0_0_validate_user_email(self) -> None:
-        """Test case for o_bpv6_0_0_validate_user_email
+    def test_validate_user_by_user_id(self) -> None:
+        """Test case for validate_user_by_user_id
+
+        Validate a user
+        """
+        pass
+
+    def test_validate_user_email(self) -> None:
+        """Test case for validate_user_email
 
         Validate User Email
         """
         pass
 
-    def test_o_bpv6_0_0_verify_user_credentials(self) -> None:
-        """Test case for o_bpv6_0_0_verify_user_credentials
+    def test_verify_user_credentials(self) -> None:
+        """Test case for verify_user_credentials
 
         Verify User Credentials
         """

@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,164 +27,164 @@ class TestApiCollectionApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv4_0_0_create_my_api_collection(self) -> None:
-        """Test case for o_bpv4_0_0_create_my_api_collection
-
-        Create My Api Collection
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_my_api_collection_endpoint(self) -> None:
-        """Test case for o_bpv4_0_0_create_my_api_collection_endpoint
-
-        Create My Api Collection Endpoint
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_my_api_collection_endpoint_by_id(self) -> None:
-        """Test case for o_bpv4_0_0_create_my_api_collection_endpoint_by_id
-
-        Create My Api Collection Endpoint By Id
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_my_api_collection(self) -> None:
-        """Test case for o_bpv4_0_0_delete_my_api_collection
-
-        Delete My Api Collection
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_my_api_collection_endpoint(self) -> None:
-        """Test case for o_bpv4_0_0_delete_my_api_collection_endpoint
-
-        Delete My Api Collection Endpoint
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_my_api_collection_endpoint_by_id(self) -> None:
-        """Test case for o_bpv4_0_0_delete_my_api_collection_endpoint_by_id
-
-        Delete My Api Collection Endpoint By Id
-        """
-        pass
-
-    def test_o_bpv4_0_0_delete_my_api_collection_endpoint_by_operation_id(self) -> None:
-        """Test case for o_bpv4_0_0_delete_my_api_collection_endpoint_by_operation_id
-
-        Delete My Api Collection Endpoint By Id
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_api_collection_endpoints(self) -> None:
-        """Test case for o_bpv4_0_0_get_api_collection_endpoints
-
-        Get Api Collection Endpoints
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_api_collections_for_user(self) -> None:
-        """Test case for o_bpv4_0_0_get_api_collections_for_user
-
-        Get Api Collections for User
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_featured_api_collections(self) -> None:
-        """Test case for o_bpv4_0_0_get_featured_api_collections
-
-        Get Featured Api Collections
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_my_api_collection_by_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_my_api_collection_by_id
-
-        Get My Api Collection By Id
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_my_api_collection_by_name(self) -> None:
-        """Test case for o_bpv4_0_0_get_my_api_collection_by_name
-
-        Get My Api Collection By Name
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_my_api_collection_endpoint(self) -> None:
-        """Test case for o_bpv4_0_0_get_my_api_collection_endpoint
-
-        Get My Api Collection Endpoint
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_my_api_collection_endpoints(self) -> None:
-        """Test case for o_bpv4_0_0_get_my_api_collection_endpoints
-
-        Get My Api Collection Endpoints
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_my_api_collection_endpoints_by_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_my_api_collection_endpoints_by_id
-
-        Get My Api Collection Endpoints By Id
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_my_api_collections(self) -> None:
-        """Test case for o_bpv4_0_0_get_my_api_collections
-
-        Get My Api Collections
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_sharable_api_collection_by_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_sharable_api_collection_by_id
-
-        Get Sharable Api Collection By Id
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_all_api_collections(self) -> None:
-        """Test case for o_bpv5_1_0_get_all_api_collections
-
-        Get All API Collections
-        """
-        pass
-
-    def test_o_bpv5_1_0_update_my_api_collection(self) -> None:
-        """Test case for o_bpv5_1_0_update_my_api_collection
-
-        Update My Api Collection By API_COLLECTION_ID
-        """
-        pass
-
-    def test_o_bpv6_0_0_create_featured_api_collection(self) -> None:
-        """Test case for o_bpv6_0_0_create_featured_api_collection
+    def test_create_featured_api_collection(self) -> None:
+        """Test case for create_featured_api_collection
 
         Create Featured Api Collection
         """
         pass
 
-    def test_o_bpv6_0_0_delete_featured_api_collection(self) -> None:
-        """Test case for o_bpv6_0_0_delete_featured_api_collection
+    def test_create_my_api_collection(self) -> None:
+        """Test case for create_my_api_collection
+
+        Create My Api Collection
+        """
+        pass
+
+    def test_create_my_api_collection_endpoint(self) -> None:
+        """Test case for create_my_api_collection_endpoint
+
+        Create My Api Collection Endpoint
+        """
+        pass
+
+    def test_create_my_api_collection_endpoint_by_id(self) -> None:
+        """Test case for create_my_api_collection_endpoint_by_id
+
+        Create My Api Collection Endpoint By Id
+        """
+        pass
+
+    def test_delete_featured_api_collection(self) -> None:
+        """Test case for delete_featured_api_collection
 
         Delete Featured Api Collection
         """
         pass
 
-    def test_o_bpv6_0_0_get_featured_api_collections_admin(self) -> None:
-        """Test case for o_bpv6_0_0_get_featured_api_collections_admin
+    def test_delete_my_api_collection(self) -> None:
+        """Test case for delete_my_api_collection
+
+        Delete My Api Collection
+        """
+        pass
+
+    def test_delete_my_api_collection_endpoint(self) -> None:
+        """Test case for delete_my_api_collection_endpoint
+
+        Delete My Api Collection Endpoint
+        """
+        pass
+
+    def test_delete_my_api_collection_endpoint_by_id(self) -> None:
+        """Test case for delete_my_api_collection_endpoint_by_id
+
+        Delete My Api Collection Endpoint By Id
+        """
+        pass
+
+    def test_delete_my_api_collection_endpoint_by_operation_id(self) -> None:
+        """Test case for delete_my_api_collection_endpoint_by_operation_id
+
+        Delete My Api Collection Endpoint By Id
+        """
+        pass
+
+    def test_get_all_api_collections(self) -> None:
+        """Test case for get_all_api_collections
+
+        Get All API Collections
+        """
+        pass
+
+    def test_get_api_collection_endpoints(self) -> None:
+        """Test case for get_api_collection_endpoints
+
+        Get Api Collection Endpoints
+        """
+        pass
+
+    def test_get_api_collections_for_user(self) -> None:
+        """Test case for get_api_collections_for_user
+
+        Get Api Collections for User
+        """
+        pass
+
+    def test_get_featured_api_collections(self) -> None:
+        """Test case for get_featured_api_collections
+
+        Get Featured Api Collections
+        """
+        pass
+
+    def test_get_featured_api_collections_admin(self) -> None:
+        """Test case for get_featured_api_collections_admin
 
         Get Featured Api Collections (Admin)
         """
         pass
 
-    def test_o_bpv6_0_0_update_featured_api_collection(self) -> None:
-        """Test case for o_bpv6_0_0_update_featured_api_collection
+    def test_get_my_api_collection_by_id(self) -> None:
+        """Test case for get_my_api_collection_by_id
+
+        Get My Api Collection By Id
+        """
+        pass
+
+    def test_get_my_api_collection_by_name(self) -> None:
+        """Test case for get_my_api_collection_by_name
+
+        Get My Api Collection By Name
+        """
+        pass
+
+    def test_get_my_api_collection_endpoint(self) -> None:
+        """Test case for get_my_api_collection_endpoint
+
+        Get My Api Collection Endpoint
+        """
+        pass
+
+    def test_get_my_api_collection_endpoints(self) -> None:
+        """Test case for get_my_api_collection_endpoints
+
+        Get My Api Collection Endpoints
+        """
+        pass
+
+    def test_get_my_api_collection_endpoints_by_id(self) -> None:
+        """Test case for get_my_api_collection_endpoints_by_id
+
+        Get My Api Collection Endpoints By Id
+        """
+        pass
+
+    def test_get_my_api_collections(self) -> None:
+        """Test case for get_my_api_collections
+
+        Get My Api Collections
+        """
+        pass
+
+    def test_get_sharable_api_collection_by_id(self) -> None:
+        """Test case for get_sharable_api_collection_by_id
+
+        Get Sharable Api Collection By Id
+        """
+        pass
+
+    def test_update_featured_api_collection(self) -> None:
+        """Test case for update_featured_api_collection
 
         Update Featured Api Collection
+        """
+        pass
+
+    def test_update_my_api_collection(self) -> None:
+        """Test case for update_my_api_collection
+
+        Update My Api Collection By API_COLLECTION_ID
         """
         pass
 

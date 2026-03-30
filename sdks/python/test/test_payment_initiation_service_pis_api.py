@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,157 +27,157 @@ class TestPaymentInitiationServicePISApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv1_4_0_get_transaction_request_types(self) -> None:
-        """Test case for o_bpv1_4_0_get_transaction_request_types
-
-        Get Transaction Request Types for Account
-        """
-        pass
-
-    def test_o_bpv2_1_0_create_transaction_request_sandbox_tan(self) -> None:
-        """Test case for o_bpv2_1_0_create_transaction_request_sandbox_tan
-
-        Create Transaction Request (SANDBOX_TAN)
-        """
-        pass
-
-    def test_o_bpv4_0_0_answer_transaction_request_challenge(self) -> None:
-        """Test case for o_bpv4_0_0_answer_transaction_request_challenge
+    def test_answer_transaction_request_challenge(self) -> None:
+        """Test case for answer_transaction_request_challenge
 
         Answer Transaction Request Challenge
         """
         pass
 
-    def test_o_bpv4_0_0_create_transaction_request_account(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_account
+    def test_create_transaction_request_account(self) -> None:
+        """Test case for create_transaction_request_account
 
         Create Transaction Request (ACCOUNT)
         """
         pass
 
-    def test_o_bpv4_0_0_create_transaction_request_account_otp(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_account_otp
+    def test_create_transaction_request_account_otp(self) -> None:
+        """Test case for create_transaction_request_account_otp
 
         Create Transaction Request (ACCOUNT_OTP)
         """
         pass
 
-    def test_o_bpv4_0_0_create_transaction_request_agent_cash_with_drawal(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_agent_cash_with_drawal
+    def test_create_transaction_request_agent_cash_with_drawal(self) -> None:
+        """Test case for create_transaction_request_agent_cash_with_drawal
 
         Create Transaction Request (AGENT_CASH_WITHDRAWAL)
         """
         pass
 
-    def test_o_bpv4_0_0_create_transaction_request_card(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_card
+    def test_create_transaction_request_card(self) -> None:
+        """Test case for create_transaction_request_card
 
         Create Transaction Request (CARD)
         """
         pass
 
-    def test_o_bpv4_0_0_create_transaction_request_counterparty(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_counterparty
-
-        Create Transaction Request (COUNTERPARTY)
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_transaction_request_free_form(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_free_form
-
-        Create Transaction Request (FREE_FORM)
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_transaction_request_refund(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_refund
-
-        Create Transaction Request (REFUND)
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_transaction_request_sepa(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_sepa
-
-        Create Transaction Request (SEPA)
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_transaction_request_simple(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_simple
-
-        Create Transaction Request (SIMPLE)
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_counterparties_for_any_account(self) -> None:
-        """Test case for o_bpv4_0_0_get_counterparties_for_any_account
-
-        Get Counterparties for any account (Explicit)
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_explicit_counterparties_for_account(self) -> None:
-        """Test case for o_bpv4_0_0_get_explicit_counterparties_for_account
-
-        Get Counterparties (Explicit)
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_explicit_counterparty_by_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_explicit_counterparty_by_id
-
-        Get Counterparty by Id (Explicit)
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_transaction_request(self) -> None:
-        """Test case for o_bpv4_0_0_get_transaction_request
-
-        Get Transaction Request
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_transaction_request_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_get_transaction_request_by_id
-
-        Get Transaction Request by ID
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_transaction_requests(self) -> None:
-        """Test case for o_bpv5_1_0_get_transaction_requests
-
-        Get Transaction Requests
-        """
-        pass
-
-    def test_o_bpv6_0_0_create_transaction_request_cardano(self) -> None:
-        """Test case for o_bpv6_0_0_create_transaction_request_cardano
+    def test_create_transaction_request_cardano(self) -> None:
+        """Test case for create_transaction_request_cardano
 
         Create Transaction Request (CARDANO)
         """
         pass
 
-    def test_o_bpv6_0_0_create_transaction_request_eth_send_raw_transaction(self) -> None:
-        """Test case for o_bpv6_0_0_create_transaction_request_eth_send_raw_transaction
+    def test_create_transaction_request_counterparty(self) -> None:
+        """Test case for create_transaction_request_counterparty
+
+        Create Transaction Request (COUNTERPARTY)
+        """
+        pass
+
+    def test_create_transaction_request_eth_send_raw_transaction(self) -> None:
+        """Test case for create_transaction_request_eth_send_raw_transaction
 
         CREATE TRANSACTION REQUEST (ETH_SEND_RAW_TRANSACTION )
         """
         pass
 
-    def test_o_bpv6_0_0_create_transaction_request_ethereume_send_transaction(self) -> None:
-        """Test case for o_bpv6_0_0_create_transaction_request_ethereume_send_transaction
+    def test_create_transaction_request_ethereume_send_transaction(self) -> None:
+        """Test case for create_transaction_request_ethereume_send_transaction
 
         Create Transaction Request (ETH_SEND_TRANSACTION)
         """
         pass
 
-    def test_o_bpv6_0_0_create_transaction_request_hold(self) -> None:
-        """Test case for o_bpv6_0_0_create_transaction_request_hold
+    def test_create_transaction_request_free_form(self) -> None:
+        """Test case for create_transaction_request_free_form
+
+        Create Transaction Request (FREE_FORM)
+        """
+        pass
+
+    def test_create_transaction_request_hold(self) -> None:
+        """Test case for create_transaction_request_hold
 
         Create Transaction Request (HOLD)
+        """
+        pass
+
+    def test_create_transaction_request_refund(self) -> None:
+        """Test case for create_transaction_request_refund
+
+        Create Transaction Request (REFUND)
+        """
+        pass
+
+    def test_create_transaction_request_sandbox_tan(self) -> None:
+        """Test case for create_transaction_request_sandbox_tan
+
+        Create Transaction Request (SANDBOX_TAN)
+        """
+        pass
+
+    def test_create_transaction_request_sepa(self) -> None:
+        """Test case for create_transaction_request_sepa
+
+        Create Transaction Request (SEPA)
+        """
+        pass
+
+    def test_create_transaction_request_simple(self) -> None:
+        """Test case for create_transaction_request_simple
+
+        Create Transaction Request (SIMPLE)
+        """
+        pass
+
+    def test_get_counterparties_for_any_account(self) -> None:
+        """Test case for get_counterparties_for_any_account
+
+        Get Counterparties for any account (Explicit)
+        """
+        pass
+
+    def test_get_explicit_counterparties_for_account(self) -> None:
+        """Test case for get_explicit_counterparties_for_account
+
+        Get Counterparties (Explicit)
+        """
+        pass
+
+    def test_get_explicit_counterparty_by_id(self) -> None:
+        """Test case for get_explicit_counterparty_by_id
+
+        Get Counterparty by Id (Explicit)
+        """
+        pass
+
+    def test_get_transaction_request(self) -> None:
+        """Test case for get_transaction_request
+
+        Get Transaction Request
+        """
+        pass
+
+    def test_get_transaction_request_by_id(self) -> None:
+        """Test case for get_transaction_request_by_id
+
+        Get Transaction Request by ID
+        """
+        pass
+
+    def test_get_transaction_request_types(self) -> None:
+        """Test case for get_transaction_request_types
+
+        Get Transaction Request Types for Account
+        """
+        pass
+
+    def test_get_transaction_requests(self) -> None:
+        """Test case for get_transaction_requests
+
+        Get Transaction Requests
         """
         pass
 

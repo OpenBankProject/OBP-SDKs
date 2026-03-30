@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,120 +27,120 @@ class TestTransactionMetadataApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv1_2_1_add_comment_for_view_on_transaction(self) -> None:
-        """Test case for o_bpv1_2_1_add_comment_for_view_on_transaction
+    def test_add_comment_for_view_on_transaction(self) -> None:
+        """Test case for add_comment_for_view_on_transaction
 
         Add a Transaction Comment
         """
         pass
 
-    def test_o_bpv1_2_1_add_image_for_view_on_transaction(self) -> None:
-        """Test case for o_bpv1_2_1_add_image_for_view_on_transaction
+    def test_add_image_for_view_on_transaction(self) -> None:
+        """Test case for add_image_for_view_on_transaction
 
         Add a Transaction Image
         """
         pass
 
-    def test_o_bpv1_2_1_add_tag_for_view_on_transaction(self) -> None:
-        """Test case for o_bpv1_2_1_add_tag_for_view_on_transaction
+    def test_add_tag_for_view_on_transaction(self) -> None:
+        """Test case for add_tag_for_view_on_transaction
 
         Add a Transaction Tag
         """
         pass
 
-    def test_o_bpv1_2_1_add_transaction_narrative(self) -> None:
-        """Test case for o_bpv1_2_1_add_transaction_narrative
+    def test_add_transaction_narrative(self) -> None:
+        """Test case for add_transaction_narrative
 
         Add a Transaction Narrative
         """
         pass
 
-    def test_o_bpv1_2_1_add_where_tag_for_view_on_transaction(self) -> None:
-        """Test case for o_bpv1_2_1_add_where_tag_for_view_on_transaction
+    def test_add_where_tag_for_view_on_transaction(self) -> None:
+        """Test case for add_where_tag_for_view_on_transaction
 
         Add a Transaction where Tag
         """
         pass
 
-    def test_o_bpv1_2_1_delete_comment_for_view_on_transaction(self) -> None:
-        """Test case for o_bpv1_2_1_delete_comment_for_view_on_transaction
+    def test_delete_comment_for_view_on_transaction(self) -> None:
+        """Test case for delete_comment_for_view_on_transaction
 
         Delete a Transaction Comment
         """
         pass
 
-    def test_o_bpv1_2_1_delete_image_for_view_on_transaction(self) -> None:
-        """Test case for o_bpv1_2_1_delete_image_for_view_on_transaction
+    def test_delete_image_for_view_on_transaction(self) -> None:
+        """Test case for delete_image_for_view_on_transaction
 
         Delete a Transaction Image
         """
         pass
 
-    def test_o_bpv1_2_1_delete_tag_for_view_on_transaction(self) -> None:
-        """Test case for o_bpv1_2_1_delete_tag_for_view_on_transaction
+    def test_delete_tag_for_view_on_transaction(self) -> None:
+        """Test case for delete_tag_for_view_on_transaction
 
         Delete a Transaction Tag
         """
         pass
 
-    def test_o_bpv1_2_1_delete_transaction_narrative(self) -> None:
-        """Test case for o_bpv1_2_1_delete_transaction_narrative
+    def test_delete_transaction_narrative(self) -> None:
+        """Test case for delete_transaction_narrative
 
         Delete a Transaction Narrative
         """
         pass
 
-    def test_o_bpv1_2_1_delete_where_tag_for_view_on_transaction(self) -> None:
-        """Test case for o_bpv1_2_1_delete_where_tag_for_view_on_transaction
+    def test_delete_where_tag_for_view_on_transaction(self) -> None:
+        """Test case for delete_where_tag_for_view_on_transaction
 
         Delete a Transaction Tag
         """
         pass
 
-    def test_o_bpv1_2_1_get_comments_for_view_on_transaction(self) -> None:
-        """Test case for o_bpv1_2_1_get_comments_for_view_on_transaction
+    def test_get_comments_for_view_on_transaction(self) -> None:
+        """Test case for get_comments_for_view_on_transaction
 
         Get Transaction Comments
         """
         pass
 
-    def test_o_bpv1_2_1_get_images_for_view_on_transaction(self) -> None:
-        """Test case for o_bpv1_2_1_get_images_for_view_on_transaction
+    def test_get_images_for_view_on_transaction(self) -> None:
+        """Test case for get_images_for_view_on_transaction
 
         Get Transaction Images
         """
         pass
 
-    def test_o_bpv1_2_1_get_tags_for_view_on_transaction(self) -> None:
-        """Test case for o_bpv1_2_1_get_tags_for_view_on_transaction
+    def test_get_tags_for_view_on_transaction(self) -> None:
+        """Test case for get_tags_for_view_on_transaction
 
         Get Transaction Tags
         """
         pass
 
-    def test_o_bpv1_2_1_get_transaction_narrative(self) -> None:
-        """Test case for o_bpv1_2_1_get_transaction_narrative
+    def test_get_transaction_narrative(self) -> None:
+        """Test case for get_transaction_narrative
 
         Get a Transaction Narrative
         """
         pass
 
-    def test_o_bpv1_2_1_get_where_tag_for_view_on_transaction(self) -> None:
-        """Test case for o_bpv1_2_1_get_where_tag_for_view_on_transaction
+    def test_get_where_tag_for_view_on_transaction(self) -> None:
+        """Test case for get_where_tag_for_view_on_transaction
 
         Get a Transaction where Tag
         """
         pass
 
-    def test_o_bpv1_2_1_update_transaction_narrative(self) -> None:
-        """Test case for o_bpv1_2_1_update_transaction_narrative
+    def test_update_transaction_narrative(self) -> None:
+        """Test case for update_transaction_narrative
 
         Update a Transaction Narrative
         """
         pass
 
-    def test_o_bpv1_2_1_update_where_tag_for_view_on_transaction(self) -> None:
-        """Test case for o_bpv1_2_1_update_where_tag_for_view_on_transaction
+    def test_update_where_tag_for_view_on_transaction(self) -> None:
+        """Test case for update_where_tag_for_view_on_transaction
 
         Update a Transaction where Tag
         """

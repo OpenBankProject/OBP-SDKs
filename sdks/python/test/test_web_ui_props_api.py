@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,50 +27,36 @@ class TestWebUiPropsApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv3_1_0_create_web_ui_props(self) -> None:
-        """Test case for o_bpv3_1_0_create_web_ui_props
-
-        Create WebUiProps
-        """
-        pass
-
-    def test_o_bpv3_1_0_delete_web_ui_props(self) -> None:
-        """Test case for o_bpv3_1_0_delete_web_ui_props
-
-        Delete WebUiProps
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_web_ui_props(self) -> None:
-        """Test case for o_bpv3_1_0_get_web_ui_props
-
-        Get WebUiProps
-        """
-        pass
-
-    def test_o_bpv6_0_0_create_or_update_web_ui_props(self) -> None:
-        """Test case for o_bpv6_0_0_create_or_update_web_ui_props
+    def test_create_or_update_web_ui_props(self) -> None:
+        """Test case for create_or_update_web_ui_props
 
         Create or Update WebUiProps
         """
         pass
 
-    def test_o_bpv6_0_0_delete_web_ui_props(self) -> None:
-        """Test case for o_bpv6_0_0_delete_web_ui_props
+    def test_create_web_ui_props(self) -> None:
+        """Test case for create_web_ui_props
+
+        Create WebUiProps
+        """
+        pass
+
+    def test_delete_web_ui_props(self) -> None:
+        """Test case for delete_web_ui_props
 
         Delete WebUiProps
         """
         pass
 
-    def test_o_bpv6_0_0_get_web_ui_prop(self) -> None:
-        """Test case for o_bpv6_0_0_get_web_ui_prop
+    def test_get_web_ui_prop(self) -> None:
+        """Test case for get_web_ui_prop
 
         Get WebUiProp by Name
         """
         pass
 
-    def test_o_bpv6_0_0_get_web_ui_props(self) -> None:
-        """Test case for o_bpv6_0_0_get_web_ui_props
+    def test_get_web_ui_props(self) -> None:
+        """Test case for get_web_ui_props
 
         Get WebUiProps
         """

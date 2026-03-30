@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,43 +27,43 @@ class TestAuthenticationTypeValidationApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv4_0_0_create_authentication_type_validation(self) -> None:
-        """Test case for o_bpv4_0_0_create_authentication_type_validation
+    def test_create_authentication_type_validation(self) -> None:
+        """Test case for create_authentication_type_validation
 
         Create an Authentication Type Validation
         """
         pass
 
-    def test_o_bpv4_0_0_delete_authentication_type_validation(self) -> None:
-        """Test case for o_bpv4_0_0_delete_authentication_type_validation
+    def test_delete_authentication_type_validation(self) -> None:
+        """Test case for delete_authentication_type_validation
 
         Delete an Authentication Type Validation
         """
         pass
 
-    def test_o_bpv4_0_0_get_all_authentication_type_validations(self) -> None:
-        """Test case for o_bpv4_0_0_get_all_authentication_type_validations
+    def test_get_all_authentication_type_validations(self) -> None:
+        """Test case for get_all_authentication_type_validations
 
         Get all Authentication Type Validations
         """
         pass
 
-    def test_o_bpv4_0_0_get_all_authentication_type_validations_public(self) -> None:
-        """Test case for o_bpv4_0_0_get_all_authentication_type_validations_public
+    def test_get_all_authentication_type_validations_public(self) -> None:
+        """Test case for get_all_authentication_type_validations_public
 
         Get all Authentication Type Validations - public
         """
         pass
 
-    def test_o_bpv4_0_0_get_authentication_type_validation(self) -> None:
-        """Test case for o_bpv4_0_0_get_authentication_type_validation
+    def test_get_authentication_type_validation(self) -> None:
+        """Test case for get_authentication_type_validation
 
         Get an Authentication Type Validation
         """
         pass
 
-    def test_o_bpv4_0_0_update_authentication_type_validation(self) -> None:
-        """Test case for o_bpv4_0_0_update_authentication_type_validation
+    def test_update_authentication_type_validation(self) -> None:
+        """Test case for update_authentication_type_validation
 
         Update an Authentication Type Validation
         """

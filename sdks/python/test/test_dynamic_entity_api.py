@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,29 +27,29 @@ class TestDynamicEntityApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv6_0_0_cleanup_orphaned_dynamic_entity_records(self) -> None:
-        """Test case for o_bpv6_0_0_cleanup_orphaned_dynamic_entity_records
+    def test_cleanup_orphaned_dynamic_entity_records(self) -> None:
+        """Test case for cleanup_orphaned_dynamic_entity_records
 
         Cleanup Orphaned Dynamic Entity Records
         """
         pass
 
-    def test_o_bpv6_0_0_get_available_personal_dynamic_entities(self) -> None:
-        """Test case for o_bpv6_0_0_get_available_personal_dynamic_entities
+    def test_get_available_personal_dynamic_entities(self) -> None:
+        """Test case for get_available_personal_dynamic_entities
 
         Get Available Personal Dynamic Entities
         """
         pass
 
-    def test_o_bpv6_0_0_get_dynamic_entity_diagnostics(self) -> None:
-        """Test case for o_bpv6_0_0_get_dynamic_entity_diagnostics
+    def test_get_dynamic_entity_diagnostics(self) -> None:
+        """Test case for get_dynamic_entity_diagnostics
 
         Get Dynamic Entity Diagnostics
         """
         pass
 
-    def test_o_bpv6_0_0_get_reference_types(self) -> None:
-        """Test case for o_bpv6_0_0_get_reference_types
+    def test_get_reference_types(self) -> None:
+        """Test case for get_reference_types
 
         Get Reference Types for Dynamic Entities
         """

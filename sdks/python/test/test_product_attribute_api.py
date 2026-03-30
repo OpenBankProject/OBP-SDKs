@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,50 +27,50 @@ class TestProductAttributeApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv3_1_0_delete_product_attribute(self) -> None:
-        """Test case for o_bpv3_1_0_delete_product_attribute
-
-        Delete Product Attribute
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_or_update_product_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_create_or_update_product_attribute_definition
+    def test_create_or_update_product_attribute_definition(self) -> None:
+        """Test case for create_or_update_product_attribute_definition
 
         Create or Update Product Attribute Definition
         """
         pass
 
-    def test_o_bpv4_0_0_create_product_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_create_product_attribute
+    def test_create_product_attribute(self) -> None:
+        """Test case for create_product_attribute
 
         Create Product Attribute
         """
         pass
 
-    def test_o_bpv4_0_0_delete_product_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_delete_product_attribute_definition
+    def test_delete_product_attribute(self) -> None:
+        """Test case for delete_product_attribute
+
+        Delete Product Attribute
+        """
+        pass
+
+    def test_delete_product_attribute_definition(self) -> None:
+        """Test case for delete_product_attribute_definition
 
         Delete Product Attribute Definition
         """
         pass
 
-    def test_o_bpv4_0_0_get_product_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_get_product_attribute
+    def test_get_product_attribute(self) -> None:
+        """Test case for get_product_attribute
 
         Get Product Attribute
         """
         pass
 
-    def test_o_bpv4_0_0_get_product_attribute_definition(self) -> None:
-        """Test case for o_bpv4_0_0_get_product_attribute_definition
+    def test_get_product_attribute_definition(self) -> None:
+        """Test case for get_product_attribute_definition
 
         Get Product Attribute Definition
         """
         pass
 
-    def test_o_bpv4_0_0_update_product_attribute(self) -> None:
-        """Test case for o_bpv4_0_0_update_product_attribute
+    def test_update_product_attribute(self) -> None:
+        """Test case for update_product_attribute
 
         Update Product Attribute
         """

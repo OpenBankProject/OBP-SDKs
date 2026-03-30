@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,416 +27,409 @@ class TestPSD2Api(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv1_4_0_get_transaction_request_types(self) -> None:
-        """Test case for o_bpv1_4_0_get_transaction_request_types
-
-        Get Transaction Request Types for Account
-        """
-        pass
-
-    def test_o_bpv2_0_0_get_transaction_types(self) -> None:
-        """Test case for o_bpv2_0_0_get_transaction_types
-
-        Get Transaction Types at Bank
-        """
-        pass
-
-    def test_o_bpv2_1_0_create_transaction_request_sandbox_tan(self) -> None:
-        """Test case for o_bpv2_1_0_create_transaction_request_sandbox_tan
-
-        Create Transaction Request (SANDBOX_TAN)
-        """
-        pass
-
-    def test_o_bpv3_0_0_core_private_accounts_all_banks(self) -> None:
-        """Test case for o_bpv3_0_0_core_private_accounts_all_banks
-
-        Get Accounts at all Banks (private)
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_accounts_held(self) -> None:
-        """Test case for o_bpv3_0_0_get_accounts_held
-
-        Get Accounts Held
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_core_transactions_for_bank_account(self) -> None:
-        """Test case for o_bpv3_0_0_get_core_transactions_for_bank_account
-
-        Get Transactions for Account (Core)
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_private_account_idsby_bank_id(self) -> None:
-        """Test case for o_bpv3_0_0_get_private_account_idsby_bank_id
-
-        Get Accounts at Bank (IDs only)
-        """
-        pass
-
-    def test_o_bpv3_0_0_private_accounts_at_one_bank(self) -> None:
-        """Test case for o_bpv3_0_0_private_accounts_at_one_bank
-
-        Get Accounts at Bank (Minimal)
-        """
-        pass
-
-    def test_o_bpv3_1_0_answer_consent_challenge(self) -> None:
-        """Test case for o_bpv3_1_0_answer_consent_challenge
+    def test_answer_consent_challenge(self) -> None:
+        """Test case for answer_consent_challenge
 
         Answer Consent Challenge
         """
         pass
 
-    def test_o_bpv3_1_0_check_funds_available(self) -> None:
-        """Test case for o_bpv3_1_0_check_funds_available
-
-        Check Available Funds
-        """
-        pass
-
-    def test_o_bpv3_1_0_create_consent_email(self) -> None:
-        """Test case for o_bpv3_1_0_create_consent_email
-
-        Create Consent (EMAIL)
-        """
-        pass
-
-    def test_o_bpv3_1_0_create_consent_implicit(self) -> None:
-        """Test case for o_bpv3_1_0_create_consent_implicit
-
-        Create Consent (IMPLICIT)
-        """
-        pass
-
-    def test_o_bpv3_1_0_create_consent_sms(self) -> None:
-        """Test case for o_bpv3_1_0_create_consent_sms
-
-        Create Consent (SMS)
-        """
-        pass
-
-    def test_o_bpv3_1_0_get_server_jwk(self) -> None:
-        """Test case for o_bpv3_1_0_get_server_jwk
-
-        Get JSON Web Key (JWK)
-        """
-        pass
-
-    def test_o_bpv4_0_0_answer_transaction_request_challenge(self) -> None:
-        """Test case for o_bpv4_0_0_answer_transaction_request_challenge
+    def test_answer_transaction_request_challenge(self) -> None:
+        """Test case for answer_transaction_request_challenge
 
         Answer Transaction Request Challenge
         """
         pass
 
-    def test_o_bpv4_0_0_create_transaction_request_account(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_account
+    def test_check_funds_available(self) -> None:
+        """Test case for check_funds_available
 
-        Create Transaction Request (ACCOUNT)
+        Check Available Funds
         """
         pass
 
-    def test_o_bpv4_0_0_create_transaction_request_account_otp(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_account_otp
+    def test_core_private_accounts_all_banks(self) -> None:
+        """Test case for core_private_accounts_all_banks
 
-        Create Transaction Request (ACCOUNT_OTP)
+        Get Accounts at all Banks (private)
         """
         pass
 
-    def test_o_bpv4_0_0_create_transaction_request_agent_cash_with_drawal(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_agent_cash_with_drawal
-
-        Create Transaction Request (AGENT_CASH_WITHDRAWAL)
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_transaction_request_card(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_card
-
-        Create Transaction Request (CARD)
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_transaction_request_counterparty(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_counterparty
-
-        Create Transaction Request (COUNTERPARTY)
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_transaction_request_refund(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_refund
-
-        Create Transaction Request (REFUND)
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_transaction_request_sepa(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_sepa
-
-        Create Transaction Request (SEPA)
-        """
-        pass
-
-    def test_o_bpv4_0_0_create_transaction_request_simple(self) -> None:
-        """Test case for o_bpv4_0_0_create_transaction_request_simple
-
-        Create Transaction Request (SIMPLE)
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_consent_infos(self) -> None:
-        """Test case for o_bpv4_0_0_get_consent_infos
-
-        Get My Consents Info
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_consent_infos_by_bank(self) -> None:
-        """Test case for o_bpv4_0_0_get_consent_infos_by_bank
-
-        Get My Consents Info At Bank
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_counterparties_for_any_account(self) -> None:
-        """Test case for o_bpv4_0_0_get_counterparties_for_any_account
-
-        Get Counterparties for any account (Explicit)
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_explicit_counterparties_for_account(self) -> None:
-        """Test case for o_bpv4_0_0_get_explicit_counterparties_for_account
-
-        Get Counterparties (Explicit)
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_explicit_counterparty_by_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_explicit_counterparty_by_id
-
-        Get Counterparty by Id (Explicit)
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_settlement_accounts(self) -> None:
-        """Test case for o_bpv4_0_0_get_settlement_accounts
-
-        Get Settlement accounts at Bank
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_transaction_request(self) -> None:
-        """Test case for o_bpv4_0_0_get_transaction_request
-
-        Get Transaction Request
-        """
-        pass
-
-    def test_o_bpv5_0_0_create_consent_by_consent_request_id_email(self) -> None:
-        """Test case for o_bpv5_0_0_create_consent_by_consent_request_id_email
+    def test_create_consent_by_consent_request_id_email(self) -> None:
+        """Test case for create_consent_by_consent_request_id_email
 
         Create Consent By CONSENT_REQUEST_ID (EMAIL)
         """
         pass
 
-    def test_o_bpv5_0_0_create_consent_by_consent_request_id_implicit(self) -> None:
-        """Test case for o_bpv5_0_0_create_consent_by_consent_request_id_implicit
+    def test_create_consent_by_consent_request_id_implicit(self) -> None:
+        """Test case for create_consent_by_consent_request_id_implicit
 
         Create Consent By CONSENT_REQUEST_ID (IMPLICIT)
         """
         pass
 
-    def test_o_bpv5_0_0_create_consent_by_consent_request_id_sms(self) -> None:
-        """Test case for o_bpv5_0_0_create_consent_by_consent_request_id_sms
+    def test_create_consent_by_consent_request_id_sms(self) -> None:
+        """Test case for create_consent_by_consent_request_id_sms
 
         Create Consent By CONSENT_REQUEST_ID (SMS)
         """
         pass
 
-    def test_o_bpv5_0_0_create_consent_request(self) -> None:
-        """Test case for o_bpv5_0_0_create_consent_request
+    def test_create_consent_email(self) -> None:
+        """Test case for create_consent_email
 
-        Create Consent Request
+        Create Consent (EMAIL)
         """
         pass
 
-    def test_o_bpv5_0_0_get_consent_by_consent_request_id(self) -> None:
-        """Test case for o_bpv5_0_0_get_consent_by_consent_request_id
-
-        Get Consent By Consent Request Id via Consumer
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_consent_request(self) -> None:
-        """Test case for o_bpv5_0_0_get_consent_request
-
-        Get Consent Request
-        """
-        pass
-
-    def test_o_bpv5_1_0_create_consent_implicit(self) -> None:
-        """Test case for o_bpv5_1_0_create_consent_implicit
+    def test_create_consent_implicit(self) -> None:
+        """Test case for create_consent_implicit
 
         Create Consent (IMPLICIT)
         """
         pass
 
-    def test_o_bpv5_1_0_get_bank_account_balances(self) -> None:
-        """Test case for o_bpv5_1_0_get_bank_account_balances
+    def test_create_consent_request(self) -> None:
+        """Test case for create_consent_request
 
-        Get Account Balances by BANK_ID and ACCOUNT_ID through the VIEW_ID
+        Create Consent Request
         """
         pass
 
-    def test_o_bpv5_1_0_get_bank_accounts_balances(self) -> None:
-        """Test case for o_bpv5_1_0_get_bank_accounts_balances
+    def test_create_consent_sms(self) -> None:
+        """Test case for create_consent_sms
 
-        Get Account Balances by BANK_ID
+        Create Consent (SMS)
         """
         pass
 
-    def test_o_bpv5_1_0_get_bank_accounts_balances_through_view(self) -> None:
-        """Test case for o_bpv5_1_0_get_bank_accounts_balances_through_view
+    def test_create_transaction_request_account(self) -> None:
+        """Test case for create_transaction_request_account
 
-        Get Account Balances by BANK_ID through the VIEW_ID
+        Create Transaction Request (ACCOUNT)
         """
         pass
 
-    def test_o_bpv5_1_0_get_consent_by_consent_id(self) -> None:
-        """Test case for o_bpv5_1_0_get_consent_by_consent_id
+    def test_create_transaction_request_account_otp(self) -> None:
+        """Test case for create_transaction_request_account_otp
 
-        Get Consent By Consent Id via User
+        Create Transaction Request (ACCOUNT_OTP)
         """
         pass
 
-    def test_o_bpv5_1_0_get_consent_by_consent_id_via_consumer(self) -> None:
-        """Test case for o_bpv5_1_0_get_consent_by_consent_id_via_consumer
+    def test_create_transaction_request_agent_cash_with_drawal(self) -> None:
+        """Test case for create_transaction_request_agent_cash_with_drawal
 
-        Get Consent By Consent Id via Consumer
+        Create Transaction Request (AGENT_CASH_WITHDRAWAL)
         """
         pass
 
-    def test_o_bpv5_1_0_get_consents(self) -> None:
-        """Test case for o_bpv5_1_0_get_consents
+    def test_create_transaction_request_card(self) -> None:
+        """Test case for create_transaction_request_card
 
-        Get Consents
+        Create Transaction Request (CARD)
         """
         pass
 
-    def test_o_bpv5_1_0_get_consents_at_bank(self) -> None:
-        """Test case for o_bpv5_1_0_get_consents_at_bank
-
-        Get Consents at Bank
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_core_account_by_id_through_view(self) -> None:
-        """Test case for o_bpv5_1_0_get_core_account_by_id_through_view
-
-        Get Account by Id (Core) through the VIEW_ID
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_my_consents(self) -> None:
-        """Test case for o_bpv5_1_0_get_my_consents
-
-        Get My Consents
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_my_consents_by_bank(self) -> None:
-        """Test case for o_bpv5_1_0_get_my_consents_by_bank
-
-        Get My Consents at Bank
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_transaction_request_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_get_transaction_request_by_id
-
-        Get Transaction Request by ID
-        """
-        pass
-
-    def test_o_bpv5_1_0_mtls_client_certificate_info(self) -> None:
-        """Test case for o_bpv5_1_0_mtls_client_certificate_info
-
-        Provide client's certificate info of a current call
-        """
-        pass
-
-    def test_o_bpv5_1_0_revoke_consent_at_bank(self) -> None:
-        """Test case for o_bpv5_1_0_revoke_consent_at_bank
-
-        Revoke Consent at Bank
-        """
-        pass
-
-    def test_o_bpv5_1_0_revoke_my_consent(self) -> None:
-        """Test case for o_bpv5_1_0_revoke_my_consent
-
-        Revoke My Consent
-        """
-        pass
-
-    def test_o_bpv5_1_0_self_revoke_consent(self) -> None:
-        """Test case for o_bpv5_1_0_self_revoke_consent
-
-        Revoke Consent used in the Current Call
-        """
-        pass
-
-    def test_o_bpv6_0_0_create_transaction_request_cardano(self) -> None:
-        """Test case for o_bpv6_0_0_create_transaction_request_cardano
+    def test_create_transaction_request_cardano(self) -> None:
+        """Test case for create_transaction_request_cardano
 
         Create Transaction Request (CARDANO)
         """
         pass
 
-    def test_o_bpv6_0_0_create_transaction_request_eth_send_raw_transaction(self) -> None:
-        """Test case for o_bpv6_0_0_create_transaction_request_eth_send_raw_transaction
+    def test_create_transaction_request_counterparty(self) -> None:
+        """Test case for create_transaction_request_counterparty
+
+        Create Transaction Request (COUNTERPARTY)
+        """
+        pass
+
+    def test_create_transaction_request_eth_send_raw_transaction(self) -> None:
+        """Test case for create_transaction_request_eth_send_raw_transaction
 
         CREATE TRANSACTION REQUEST (ETH_SEND_RAW_TRANSACTION )
         """
         pass
 
-    def test_o_bpv6_0_0_create_transaction_request_ethereume_send_transaction(self) -> None:
-        """Test case for o_bpv6_0_0_create_transaction_request_ethereume_send_transaction
+    def test_create_transaction_request_ethereume_send_transaction(self) -> None:
+        """Test case for create_transaction_request_ethereume_send_transaction
 
         Create Transaction Request (ETH_SEND_TRANSACTION)
         """
         pass
 
-    def test_o_bpv6_0_0_create_transaction_request_hold(self) -> None:
-        """Test case for o_bpv6_0_0_create_transaction_request_hold
+    def test_create_transaction_request_hold(self) -> None:
+        """Test case for create_transaction_request_hold
 
         Create Transaction Request (HOLD)
         """
         pass
 
-    def test_o_bpv6_0_0_get_bank(self) -> None:
-        """Test case for o_bpv6_0_0_get_bank
+    def test_create_transaction_request_refund(self) -> None:
+        """Test case for create_transaction_request_refund
+
+        Create Transaction Request (REFUND)
+        """
+        pass
+
+    def test_create_transaction_request_sandbox_tan(self) -> None:
+        """Test case for create_transaction_request_sandbox_tan
+
+        Create Transaction Request (SANDBOX_TAN)
+        """
+        pass
+
+    def test_create_transaction_request_sepa(self) -> None:
+        """Test case for create_transaction_request_sepa
+
+        Create Transaction Request (SEPA)
+        """
+        pass
+
+    def test_create_transaction_request_simple(self) -> None:
+        """Test case for create_transaction_request_simple
+
+        Create Transaction Request (SIMPLE)
+        """
+        pass
+
+    def test_get_accounts_held(self) -> None:
+        """Test case for get_accounts_held
+
+        Get Accounts Held
+        """
+        pass
+
+    def test_get_bank(self) -> None:
+        """Test case for get_bank
 
         Get Bank
         """
         pass
 
-    def test_o_bpv6_0_0_get_banks(self) -> None:
-        """Test case for o_bpv6_0_0_get_banks
+    def test_get_bank_account_balances(self) -> None:
+        """Test case for get_bank_account_balances
+
+        Get Account Balances by BANK_ID and ACCOUNT_ID through the VIEW_ID
+        """
+        pass
+
+    def test_get_bank_accounts_balances(self) -> None:
+        """Test case for get_bank_accounts_balances
+
+        Get Account Balances by BANK_ID
+        """
+        pass
+
+    def test_get_bank_accounts_balances_through_view(self) -> None:
+        """Test case for get_bank_accounts_balances_through_view
+
+        Get Account Balances by BANK_ID through the VIEW_ID
+        """
+        pass
+
+    def test_get_banks(self) -> None:
+        """Test case for get_banks
 
         Get Banks
         """
         pass
 
-    def test_o_bpv6_0_0_get_core_account_by_id_v600(self) -> None:
-        """Test case for o_bpv6_0_0_get_core_account_by_id_v600
+    def test_get_consent_by_consent_id(self) -> None:
+        """Test case for get_consent_by_consent_id
+
+        Get Consent By Consent Id via User
+        """
+        pass
+
+    def test_get_consent_by_consent_id_via_consumer(self) -> None:
+        """Test case for get_consent_by_consent_id_via_consumer
+
+        Get Consent By Consent Id via Consumer
+        """
+        pass
+
+    def test_get_consent_by_consent_request_id(self) -> None:
+        """Test case for get_consent_by_consent_request_id
+
+        Get Consent By Consent Request Id via Consumer
+        """
+        pass
+
+    def test_get_consent_infos(self) -> None:
+        """Test case for get_consent_infos
+
+        Get My Consents Info
+        """
+        pass
+
+    def test_get_consent_infos_by_bank(self) -> None:
+        """Test case for get_consent_infos_by_bank
+
+        Get My Consents Info At Bank
+        """
+        pass
+
+    def test_get_consent_request(self) -> None:
+        """Test case for get_consent_request
+
+        Get Consent Request
+        """
+        pass
+
+    def test_get_consents(self) -> None:
+        """Test case for get_consents
+
+        Get Consents
+        """
+        pass
+
+    def test_get_consents_at_bank(self) -> None:
+        """Test case for get_consents_at_bank
+
+        Get Consents at Bank
+        """
+        pass
+
+    def test_get_core_account_by_id_through_view(self) -> None:
+        """Test case for get_core_account_by_id_through_view
+
+        Get Account by Id (Core) through the VIEW_ID
+        """
+        pass
+
+    def test_get_core_account_by_id_v600(self) -> None:
+        """Test case for get_core_account_by_id_v600
 
         Get Account by Id (Core)
+        """
+        pass
+
+    def test_get_core_transactions_for_bank_account(self) -> None:
+        """Test case for get_core_transactions_for_bank_account
+
+        Get Transactions for Account (Core)
+        """
+        pass
+
+    def test_get_counterparties_for_any_account(self) -> None:
+        """Test case for get_counterparties_for_any_account
+
+        Get Counterparties for any account (Explicit)
+        """
+        pass
+
+    def test_get_explicit_counterparties_for_account(self) -> None:
+        """Test case for get_explicit_counterparties_for_account
+
+        Get Counterparties (Explicit)
+        """
+        pass
+
+    def test_get_explicit_counterparty_by_id(self) -> None:
+        """Test case for get_explicit_counterparty_by_id
+
+        Get Counterparty by Id (Explicit)
+        """
+        pass
+
+    def test_get_my_consents(self) -> None:
+        """Test case for get_my_consents
+
+        Get My Consents
+        """
+        pass
+
+    def test_get_my_consents_by_bank(self) -> None:
+        """Test case for get_my_consents_by_bank
+
+        Get My Consents at Bank
+        """
+        pass
+
+    def test_get_private_account_idsby_bank_id(self) -> None:
+        """Test case for get_private_account_idsby_bank_id
+
+        Get Accounts at Bank (IDs only)
+        """
+        pass
+
+    def test_get_server_jwk(self) -> None:
+        """Test case for get_server_jwk
+
+        Get JSON Web Key (JWK)
+        """
+        pass
+
+    def test_get_settlement_accounts(self) -> None:
+        """Test case for get_settlement_accounts
+
+        Get Settlement accounts at Bank
+        """
+        pass
+
+    def test_get_transaction_request(self) -> None:
+        """Test case for get_transaction_request
+
+        Get Transaction Request
+        """
+        pass
+
+    def test_get_transaction_request_by_id(self) -> None:
+        """Test case for get_transaction_request_by_id
+
+        Get Transaction Request by ID
+        """
+        pass
+
+    def test_get_transaction_request_types(self) -> None:
+        """Test case for get_transaction_request_types
+
+        Get Transaction Request Types for Account
+        """
+        pass
+
+    def test_get_transaction_types(self) -> None:
+        """Test case for get_transaction_types
+
+        Get Transaction Types at Bank
+        """
+        pass
+
+    def test_mtls_client_certificate_info(self) -> None:
+        """Test case for mtls_client_certificate_info
+
+        Provide client's certificate info of a current call
+        """
+        pass
+
+    def test_private_accounts_at_one_bank(self) -> None:
+        """Test case for private_accounts_at_one_bank
+
+        Get Accounts at Bank (Minimal)
+        """
+        pass
+
+    def test_revoke_consent_at_bank(self) -> None:
+        """Test case for revoke_consent_at_bank
+
+        Revoke Consent at Bank
+        """
+        pass
+
+    def test_revoke_my_consent(self) -> None:
+        """Test case for revoke_my_consent
+
+        Revoke My Consent
+        """
+        pass
+
+    def test_self_revoke_consent(self) -> None:
+        """Test case for self_revoke_consent
+
+        Revoke Consent used in the Current Call
         """
         pass
 

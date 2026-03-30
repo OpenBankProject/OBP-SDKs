@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,38 +27,38 @@ class TestConnectorMethodApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv4_0_0_create_connector_method(self) -> None:
-        """Test case for o_bpv4_0_0_create_connector_method
+    def test_create_connector_method(self) -> None:
+        """Test case for create_connector_method
 
         Create Connector Method
         """
         pass
 
-    def test_o_bpv4_0_0_get_all_connector_methods(self) -> None:
-        """Test case for o_bpv4_0_0_get_all_connector_methods
+    def test_get_all_connector_methods(self) -> None:
+        """Test case for get_all_connector_methods
 
         Get all Connector Methods
         """
         pass
 
-    def test_o_bpv4_0_0_get_connector_method(self) -> None:
-        """Test case for o_bpv4_0_0_get_connector_method
+    def test_get_connector_method(self) -> None:
+        """Test case for get_connector_method
 
         Get Connector Method by Id
         """
         pass
 
-    def test_o_bpv4_0_0_update_connector_method(self) -> None:
-        """Test case for o_bpv4_0_0_update_connector_method
+    def test_get_connector_method_names(self) -> None:
+        """Test case for get_connector_method_names
 
-        Update Connector Method
+        Get Connector Method Names
         """
         pass
 
-    def test_o_bpv6_0_0_get_connector_method_names(self) -> None:
-        """Test case for o_bpv6_0_0_get_connector_method_names
+    def test_update_connector_method(self) -> None:
+        """Test case for update_connector_method
 
-        Get Connector Method Names
+        Update Connector Method
         """
         pass
 

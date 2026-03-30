@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,43 +27,43 @@ class TestLogCacheApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv5_1_0_log_cache_all_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_all_endpoint
+    def test_log_cache_all_endpoint(self) -> None:
+        """Test case for log_cache_all_endpoint
 
         Get All Level Log Cache
         """
         pass
 
-    def test_o_bpv5_1_0_log_cache_debug_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_debug_endpoint
+    def test_log_cache_debug_endpoint(self) -> None:
+        """Test case for log_cache_debug_endpoint
 
         Get Debug Level Log Cache
         """
         pass
 
-    def test_o_bpv5_1_0_log_cache_error_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_error_endpoint
+    def test_log_cache_error_endpoint(self) -> None:
+        """Test case for log_cache_error_endpoint
 
         Get Error Level Log Cache
         """
         pass
 
-    def test_o_bpv5_1_0_log_cache_info_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_info_endpoint
+    def test_log_cache_info_endpoint(self) -> None:
+        """Test case for log_cache_info_endpoint
 
         Get Info Level Log Cache
         """
         pass
 
-    def test_o_bpv5_1_0_log_cache_trace_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_trace_endpoint
+    def test_log_cache_trace_endpoint(self) -> None:
+        """Test case for log_cache_trace_endpoint
 
         Get Trace Level Log Cache
         """
         pass
 
-    def test_o_bpv5_1_0_log_cache_warning_endpoint(self) -> None:
-        """Test case for o_bpv5_1_0_log_cache_warning_endpoint
+    def test_log_cache_warning_endpoint(self) -> None:
+        """Test case for log_cache_warning_endpoint
 
         Get Warning Level Log Cache
         """

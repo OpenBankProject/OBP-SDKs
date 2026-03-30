@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,36 +27,36 @@ class TestSystemIntegrityApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv5_1_0_account_access_unique_index_check(self) -> None:
-        """Test case for o_bpv5_1_0_account_access_unique_index_check
+    def test_account_access_unique_index_check(self) -> None:
+        """Test case for account_access_unique_index_check
 
         Check Unique Index at Account Access
         """
         pass
 
-    def test_o_bpv5_1_0_account_currency_check(self) -> None:
-        """Test case for o_bpv5_1_0_account_currency_check
+    def test_account_currency_check(self) -> None:
+        """Test case for account_currency_check
 
         Check for Sensible Currencies
         """
         pass
 
-    def test_o_bpv5_1_0_custom_view_names_check(self) -> None:
-        """Test case for o_bpv5_1_0_custom_view_names_check
+    def test_custom_view_names_check(self) -> None:
+        """Test case for custom_view_names_check
 
         Check Custom View Names
         """
         pass
 
-    def test_o_bpv5_1_0_orphaned_account_check(self) -> None:
-        """Test case for o_bpv5_1_0_orphaned_account_check
+    def test_orphaned_account_check(self) -> None:
+        """Test case for orphaned_account_check
 
         Check for Orphaned Accounts
         """
         pass
 
-    def test_o_bpv5_1_0_system_view_names_check(self) -> None:
-        """Test case for o_bpv5_1_0_system_view_names_check
+    def test_system_view_names_check(self) -> None:
+        """Test case for system_view_names_check
 
         Check System View Names
         """

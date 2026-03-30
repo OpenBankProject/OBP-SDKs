@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,71 +27,71 @@ class TestEndpointMappingApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv4_0_0_create_bank_level_endpoint_mapping(self) -> None:
-        """Test case for o_bpv4_0_0_create_bank_level_endpoint_mapping
+    def test_create_bank_level_endpoint_mapping(self) -> None:
+        """Test case for create_bank_level_endpoint_mapping
 
         Create Bank Level Endpoint Mapping
         """
         pass
 
-    def test_o_bpv4_0_0_create_endpoint_mapping(self) -> None:
-        """Test case for o_bpv4_0_0_create_endpoint_mapping
+    def test_create_endpoint_mapping(self) -> None:
+        """Test case for create_endpoint_mapping
 
         Create Endpoint Mapping
         """
         pass
 
-    def test_o_bpv4_0_0_delete_bank_level_endpoint_mapping(self) -> None:
-        """Test case for o_bpv4_0_0_delete_bank_level_endpoint_mapping
+    def test_delete_bank_level_endpoint_mapping(self) -> None:
+        """Test case for delete_bank_level_endpoint_mapping
 
         Delete Bank Level Endpoint Mapping
         """
         pass
 
-    def test_o_bpv4_0_0_delete_endpoint_mapping(self) -> None:
-        """Test case for o_bpv4_0_0_delete_endpoint_mapping
+    def test_delete_endpoint_mapping(self) -> None:
+        """Test case for delete_endpoint_mapping
 
         Delete Endpoint Mapping
         """
         pass
 
-    def test_o_bpv4_0_0_get_all_bank_level_endpoint_mappings(self) -> None:
-        """Test case for o_bpv4_0_0_get_all_bank_level_endpoint_mappings
+    def test_get_all_bank_level_endpoint_mappings(self) -> None:
+        """Test case for get_all_bank_level_endpoint_mappings
 
         Get all Bank Level Endpoint Mappings
         """
         pass
 
-    def test_o_bpv4_0_0_get_all_endpoint_mappings(self) -> None:
-        """Test case for o_bpv4_0_0_get_all_endpoint_mappings
+    def test_get_all_endpoint_mappings(self) -> None:
+        """Test case for get_all_endpoint_mappings
 
         Get all Endpoint Mappings
         """
         pass
 
-    def test_o_bpv4_0_0_get_bank_level_endpoint_mapping(self) -> None:
-        """Test case for o_bpv4_0_0_get_bank_level_endpoint_mapping
+    def test_get_bank_level_endpoint_mapping(self) -> None:
+        """Test case for get_bank_level_endpoint_mapping
 
         Get Bank Level Endpoint Mapping
         """
         pass
 
-    def test_o_bpv4_0_0_get_endpoint_mapping(self) -> None:
-        """Test case for o_bpv4_0_0_get_endpoint_mapping
+    def test_get_endpoint_mapping(self) -> None:
+        """Test case for get_endpoint_mapping
 
         Get Endpoint Mapping by Id
         """
         pass
 
-    def test_o_bpv4_0_0_update_bank_level_endpoint_mapping(self) -> None:
-        """Test case for o_bpv4_0_0_update_bank_level_endpoint_mapping
+    def test_update_bank_level_endpoint_mapping(self) -> None:
+        """Test case for update_bank_level_endpoint_mapping
 
         Update Bank Level Endpoint Mapping
         """
         pass
 
-    def test_o_bpv4_0_0_update_endpoint_mapping(self) -> None:
-        """Test case for o_bpv4_0_0_update_endpoint_mapping
+    def test_update_endpoint_mapping(self) -> None:
+        """Test case for update_endpoint_mapping
 
         Update Endpoint Mapping
         """

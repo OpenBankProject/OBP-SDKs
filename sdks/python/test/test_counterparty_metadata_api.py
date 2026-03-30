@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,199 +27,199 @@ class TestCounterpartyMetadataApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv1_2_1_add_counterparty_corporate_location(self) -> None:
-        """Test case for o_bpv1_2_1_add_counterparty_corporate_location
+    def test_add_counterparty_corporate_location(self) -> None:
+        """Test case for add_counterparty_corporate_location
 
         Add Corporate Location to Counterparty
         """
         pass
 
-    def test_o_bpv1_2_1_add_counterparty_image_url(self) -> None:
-        """Test case for o_bpv1_2_1_add_counterparty_image_url
+    def test_add_counterparty_image_url(self) -> None:
+        """Test case for add_counterparty_image_url
 
         Add image url to other bank account
         """
         pass
 
-    def test_o_bpv1_2_1_add_counterparty_more_info(self) -> None:
-        """Test case for o_bpv1_2_1_add_counterparty_more_info
+    def test_add_counterparty_more_info(self) -> None:
+        """Test case for add_counterparty_more_info
 
         Add Counterparty More Info
         """
         pass
 
-    def test_o_bpv1_2_1_add_counterparty_open_corporates_url(self) -> None:
-        """Test case for o_bpv1_2_1_add_counterparty_open_corporates_url
+    def test_add_counterparty_open_corporates_url(self) -> None:
+        """Test case for add_counterparty_open_corporates_url
 
         Add Open Corporates URL to Counterparty
         """
         pass
 
-    def test_o_bpv1_2_1_add_counterparty_physical_location(self) -> None:
-        """Test case for o_bpv1_2_1_add_counterparty_physical_location
+    def test_add_counterparty_physical_location(self) -> None:
+        """Test case for add_counterparty_physical_location
 
         Add physical location to other bank account
         """
         pass
 
-    def test_o_bpv1_2_1_add_counterparty_public_alias(self) -> None:
-        """Test case for o_bpv1_2_1_add_counterparty_public_alias
+    def test_add_counterparty_public_alias(self) -> None:
+        """Test case for add_counterparty_public_alias
 
         Add public alias to other bank account
         """
         pass
 
-    def test_o_bpv1_2_1_add_counterparty_url(self) -> None:
-        """Test case for o_bpv1_2_1_add_counterparty_url
+    def test_add_counterparty_url(self) -> None:
+        """Test case for add_counterparty_url
 
         Add url to other bank account
         """
         pass
 
-    def test_o_bpv1_2_1_add_other_account_private_alias(self) -> None:
-        """Test case for o_bpv1_2_1_add_other_account_private_alias
+    def test_add_other_account_private_alias(self) -> None:
+        """Test case for add_other_account_private_alias
 
         Create Other Account Private Alias
         """
         pass
 
-    def test_o_bpv1_2_1_delete_counterparty_corporate_location(self) -> None:
-        """Test case for o_bpv1_2_1_delete_counterparty_corporate_location
+    def test_delete_counterparty_corporate_location(self) -> None:
+        """Test case for delete_counterparty_corporate_location
 
         Delete Counterparty Corporate Location
         """
         pass
 
-    def test_o_bpv1_2_1_delete_counterparty_image_url(self) -> None:
-        """Test case for o_bpv1_2_1_delete_counterparty_image_url
+    def test_delete_counterparty_image_url(self) -> None:
+        """Test case for delete_counterparty_image_url
 
         Delete Counterparty Image URL
         """
         pass
 
-    def test_o_bpv1_2_1_delete_counterparty_more_info(self) -> None:
-        """Test case for o_bpv1_2_1_delete_counterparty_more_info
+    def test_delete_counterparty_more_info(self) -> None:
+        """Test case for delete_counterparty_more_info
 
         Delete more info of other bank account
         """
         pass
 
-    def test_o_bpv1_2_1_delete_counterparty_open_corporates_url(self) -> None:
-        """Test case for o_bpv1_2_1_delete_counterparty_open_corporates_url
+    def test_delete_counterparty_open_corporates_url(self) -> None:
+        """Test case for delete_counterparty_open_corporates_url
 
         Delete Counterparty Open Corporates URL
         """
         pass
 
-    def test_o_bpv1_2_1_delete_counterparty_physical_location(self) -> None:
-        """Test case for o_bpv1_2_1_delete_counterparty_physical_location
+    def test_delete_counterparty_physical_location(self) -> None:
+        """Test case for delete_counterparty_physical_location
 
         Delete Counterparty Physical Location
         """
         pass
 
-    def test_o_bpv1_2_1_delete_counterparty_private_alias(self) -> None:
-        """Test case for o_bpv1_2_1_delete_counterparty_private_alias
+    def test_delete_counterparty_private_alias(self) -> None:
+        """Test case for delete_counterparty_private_alias
 
         Delete Counterparty Private Alias
         """
         pass
 
-    def test_o_bpv1_2_1_delete_counterparty_public_alias(self) -> None:
-        """Test case for o_bpv1_2_1_delete_counterparty_public_alias
+    def test_delete_counterparty_public_alias(self) -> None:
+        """Test case for delete_counterparty_public_alias
 
         Delete Counterparty Public Alias
         """
         pass
 
-    def test_o_bpv1_2_1_delete_counterparty_url(self) -> None:
-        """Test case for o_bpv1_2_1_delete_counterparty_url
+    def test_delete_counterparty_url(self) -> None:
+        """Test case for delete_counterparty_url
 
         Delete url of other bank account
         """
         pass
 
-    def test_o_bpv1_2_1_get_counterparty_public_alias(self) -> None:
-        """Test case for o_bpv1_2_1_get_counterparty_public_alias
+    def test_get_counterparty_public_alias(self) -> None:
+        """Test case for get_counterparty_public_alias
 
         Get public alias of other bank account
         """
         pass
 
-    def test_o_bpv1_2_1_get_other_account_metadata(self) -> None:
-        """Test case for o_bpv1_2_1_get_other_account_metadata
+    def test_get_explicit_counterparty_by_id(self) -> None:
+        """Test case for get_explicit_counterparty_by_id
+
+        Get Counterparty by Id (Explicit)
+        """
+        pass
+
+    def test_get_other_account_metadata(self) -> None:
+        """Test case for get_other_account_metadata
 
         Get Other Account Metadata
         """
         pass
 
-    def test_o_bpv1_2_1_get_other_account_private_alias(self) -> None:
-        """Test case for o_bpv1_2_1_get_other_account_private_alias
+    def test_get_other_account_private_alias(self) -> None:
+        """Test case for get_other_account_private_alias
 
         Get Other Account Private Alias
         """
         pass
 
-    def test_o_bpv1_2_1_update_counterparty_corporate_location(self) -> None:
-        """Test case for o_bpv1_2_1_update_counterparty_corporate_location
+    def test_update_counterparty_corporate_location(self) -> None:
+        """Test case for update_counterparty_corporate_location
 
         Update Counterparty Corporate Location
         """
         pass
 
-    def test_o_bpv1_2_1_update_counterparty_image_url(self) -> None:
-        """Test case for o_bpv1_2_1_update_counterparty_image_url
+    def test_update_counterparty_image_url(self) -> None:
+        """Test case for update_counterparty_image_url
 
         Update Counterparty Image Url
         """
         pass
 
-    def test_o_bpv1_2_1_update_counterparty_more_info(self) -> None:
-        """Test case for o_bpv1_2_1_update_counterparty_more_info
+    def test_update_counterparty_more_info(self) -> None:
+        """Test case for update_counterparty_more_info
 
         Update Counterparty More Info
         """
         pass
 
-    def test_o_bpv1_2_1_update_counterparty_open_corporates_url(self) -> None:
-        """Test case for o_bpv1_2_1_update_counterparty_open_corporates_url
+    def test_update_counterparty_open_corporates_url(self) -> None:
+        """Test case for update_counterparty_open_corporates_url
 
         Update Open Corporates Url of Counterparty
         """
         pass
 
-    def test_o_bpv1_2_1_update_counterparty_physical_location(self) -> None:
-        """Test case for o_bpv1_2_1_update_counterparty_physical_location
+    def test_update_counterparty_physical_location(self) -> None:
+        """Test case for update_counterparty_physical_location
 
         Update Counterparty Physical Location
         """
         pass
 
-    def test_o_bpv1_2_1_update_counterparty_private_alias(self) -> None:
-        """Test case for o_bpv1_2_1_update_counterparty_private_alias
+    def test_update_counterparty_private_alias(self) -> None:
+        """Test case for update_counterparty_private_alias
 
         Update Counterparty Private Alias
         """
         pass
 
-    def test_o_bpv1_2_1_update_counterparty_public_alias(self) -> None:
-        """Test case for o_bpv1_2_1_update_counterparty_public_alias
+    def test_update_counterparty_public_alias(self) -> None:
+        """Test case for update_counterparty_public_alias
 
         Update public alias of other bank account
         """
         pass
 
-    def test_o_bpv1_2_1_update_counterparty_url(self) -> None:
-        """Test case for o_bpv1_2_1_update_counterparty_url
+    def test_update_counterparty_url(self) -> None:
+        """Test case for update_counterparty_url
 
         Update url of other bank account
-        """
-        pass
-
-    def test_o_bpv4_0_0_get_explicit_counterparty_by_id(self) -> None:
-        """Test case for o_bpv4_0_0_get_explicit_counterparty_by_id
-
-        Get Counterparty by Id (Explicit)
         """
         pass
 

@@ -1,568 +1,28 @@
 # obp_python.SystemApi
 
-All URIs are relative to *https://apisandbox.openbankproject.com*
+All URIs are relative to *http://127.0.0.1:8080*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**o_bpv5_1_0_log_cache_all_endpoint**](SystemApi.md#o_bpv5_1_0_log_cache_all_endpoint) | **GET** /obp/v5.1.0/system/log-cache/all | Get All Level Log Cache
-[**o_bpv5_1_0_log_cache_debug_endpoint**](SystemApi.md#o_bpv5_1_0_log_cache_debug_endpoint) | **GET** /obp/v5.1.0/system/log-cache/debug | Get Debug Level Log Cache
-[**o_bpv5_1_0_log_cache_error_endpoint**](SystemApi.md#o_bpv5_1_0_log_cache_error_endpoint) | **GET** /obp/v5.1.0/system/log-cache/error | Get Error Level Log Cache
-[**o_bpv5_1_0_log_cache_info_endpoint**](SystemApi.md#o_bpv5_1_0_log_cache_info_endpoint) | **GET** /obp/v5.1.0/system/log-cache/info | Get Info Level Log Cache
-[**o_bpv5_1_0_log_cache_trace_endpoint**](SystemApi.md#o_bpv5_1_0_log_cache_trace_endpoint) | **GET** /obp/v5.1.0/system/log-cache/trace | Get Trace Level Log Cache
-[**o_bpv5_1_0_log_cache_warning_endpoint**](SystemApi.md#o_bpv5_1_0_log_cache_warning_endpoint) | **GET** /obp/v5.1.0/system/log-cache/warning | Get Warning Level Log Cache
-[**o_bpv6_0_0_get_cache_config**](SystemApi.md#o_bpv6_0_0_get_cache_config) | **GET** /obp/v6.0.0/system/cache/config | Get Cache Configuration
-[**o_bpv6_0_0_get_cache_info**](SystemApi.md#o_bpv6_0_0_get_cache_info) | **GET** /obp/v6.0.0/system/cache/info | Get Cache Information
-[**o_bpv6_0_0_get_cache_namespaces**](SystemApi.md#o_bpv6_0_0_get_cache_namespaces) | **GET** /obp/v6.0.0/system/cache/namespaces | Get Cache Namespaces
-[**o_bpv6_0_0_get_connector_method_names**](SystemApi.md#o_bpv6_0_0_get_connector_method_names) | **GET** /obp/v6.0.0/system/connector-method-names | Get Connector Method Names
-[**o_bpv6_0_0_get_connectors**](SystemApi.md#o_bpv6_0_0_get_connectors) | **GET** /obp/v6.0.0/system/connectors | Get Connectors
-[**o_bpv6_0_0_get_database_pool_info**](SystemApi.md#o_bpv6_0_0_get_database_pool_info) | **GET** /obp/v6.0.0/system/database/pool | Get Database Pool Information
-[**o_bpv6_0_0_get_migrations**](SystemApi.md#o_bpv6_0_0_get_migrations) | **GET** /obp/v6.0.0/system/migrations | Get Database Migrations
-[**o_bpv6_0_0_get_stored_procedure_connector_health**](SystemApi.md#o_bpv6_0_0_get_stored_procedure_connector_health) | **GET** /obp/v6.0.0/system/connectors/stored_procedure_vDec2019/health | Get Stored Procedure Connector Health
-[**o_bpv6_0_0_invalidate_cache_namespace**](SystemApi.md#o_bpv6_0_0_invalidate_cache_namespace) | **POST** /obp/v6.0.0/management/cache/namespaces/invalidate | Invalidate Cache Namespace
-
-
-# **o_bpv5_1_0_log_cache_all_endpoint**
-> o_bpv5_1_0_log_cache_all_endpoint()
-
-Get All Level Log Cache
-
-<p>Returns logs of all levels from the system log cache.</p>
-<p>This endpoint supports pagination via the following optional query parameters:<br />
-* limit - Maximum number of log entries to return<br />
-* offset - Number of log entries to skip (for pagination)</p>
-<p>Example: GET /system/log-cache/all?limit=50&amp;offset=100</p>
-<p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
-<p><strong>JSON response body fields:</strong></p>
-
-
-### Example
-
-* OAuth Authentication (OAuth2):
-* Api Key Authentication (GatewayLogin):
-* Api Key Authentication (DirectLogin):
-
-```python
-import obp_python
-from obp_python.rest import ApiException
-from pprint import pprint
-
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
-# See configuration.py for a list of all supported configuration parameters.
-configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
-)
-
-# The client must configure the authentication and authorization parameters
-# in accordance with the API server security policy.
-# Examples for each auth method are provided below, use the example that
-# satisfies your auth use case.
-
-configuration.access_token = os.environ["ACCESS_TOKEN"]
-
-# Configure API key authorization: GatewayLogin
-configuration.api_key['GatewayLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['GatewayLogin'] = 'Bearer'
-
-# Configure API key authorization: DirectLogin
-configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['DirectLogin'] = 'Bearer'
-
-# Enter a context with an instance of the API client
-with obp_python.ApiClient(configuration) as api_client:
-    # Create an instance of the API class
-    api_instance = obp_python.SystemApi(api_client)
-
-    try:
-        # Get All Level Log Cache
-        api_instance.o_bpv5_1_0_log_cache_all_endpoint()
-    except Exception as e:
-        print("Exception when calling SystemApi->o_bpv5_1_0_log_cache_all_endpoint: %s\n" % e)
-```
-
-
-
-### Parameters
-
-This endpoint does not need any parameter.
-
-### Return type
-
-void (empty response body)
-
-### Authorization
-
-[OAuth2](../README.md#OAuth2), [GatewayLogin](../README.md#GatewayLogin), [DirectLogin](../README.md#DirectLogin)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: Not defined
-
-### HTTP response details
-
-| Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Successful operation |  -  |
-**500** | Internal Server Error |  -  |
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **o_bpv5_1_0_log_cache_debug_endpoint**
-> o_bpv5_1_0_log_cache_debug_endpoint()
-
-Get Debug Level Log Cache
-
-<p>Returns DEBUG level logs from the system log cache.</p>
-<p>This endpoint supports pagination via the following optional query parameters:<br />
-* limit - Maximum number of log entries to return<br />
-* offset - Number of log entries to skip (for pagination)</p>
-<p>Example: GET /system/log-cache/debug?limit=50&amp;offset=100</p>
-<p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
-<p><strong>JSON response body fields:</strong></p>
-
-
-### Example
-
-* OAuth Authentication (OAuth2):
-* Api Key Authentication (GatewayLogin):
-* Api Key Authentication (DirectLogin):
-
-```python
-import obp_python
-from obp_python.rest import ApiException
-from pprint import pprint
-
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
-# See configuration.py for a list of all supported configuration parameters.
-configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
-)
-
-# The client must configure the authentication and authorization parameters
-# in accordance with the API server security policy.
-# Examples for each auth method are provided below, use the example that
-# satisfies your auth use case.
-
-configuration.access_token = os.environ["ACCESS_TOKEN"]
-
-# Configure API key authorization: GatewayLogin
-configuration.api_key['GatewayLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['GatewayLogin'] = 'Bearer'
-
-# Configure API key authorization: DirectLogin
-configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['DirectLogin'] = 'Bearer'
-
-# Enter a context with an instance of the API client
-with obp_python.ApiClient(configuration) as api_client:
-    # Create an instance of the API class
-    api_instance = obp_python.SystemApi(api_client)
-
-    try:
-        # Get Debug Level Log Cache
-        api_instance.o_bpv5_1_0_log_cache_debug_endpoint()
-    except Exception as e:
-        print("Exception when calling SystemApi->o_bpv5_1_0_log_cache_debug_endpoint: %s\n" % e)
-```
-
-
-
-### Parameters
-
-This endpoint does not need any parameter.
-
-### Return type
-
-void (empty response body)
-
-### Authorization
-
-[OAuth2](../README.md#OAuth2), [GatewayLogin](../README.md#GatewayLogin), [DirectLogin](../README.md#DirectLogin)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: Not defined
-
-### HTTP response details
-
-| Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Successful operation |  -  |
-**500** | Internal Server Error |  -  |
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **o_bpv5_1_0_log_cache_error_endpoint**
-> o_bpv5_1_0_log_cache_error_endpoint()
-
-Get Error Level Log Cache
-
-<p>Returns ERROR level logs from the system log cache.</p>
-<p>This endpoint supports pagination via the following optional query parameters:<br />
-* limit - Maximum number of log entries to return<br />
-* offset - Number of log entries to skip (for pagination)</p>
-<p>Example: GET /system/log-cache/error?limit=50&amp;offset=100</p>
-<p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
-<p><strong>JSON response body fields:</strong></p>
-
-
-### Example
-
-* OAuth Authentication (OAuth2):
-* Api Key Authentication (GatewayLogin):
-* Api Key Authentication (DirectLogin):
-
-```python
-import obp_python
-from obp_python.rest import ApiException
-from pprint import pprint
-
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
-# See configuration.py for a list of all supported configuration parameters.
-configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
-)
-
-# The client must configure the authentication and authorization parameters
-# in accordance with the API server security policy.
-# Examples for each auth method are provided below, use the example that
-# satisfies your auth use case.
-
-configuration.access_token = os.environ["ACCESS_TOKEN"]
-
-# Configure API key authorization: GatewayLogin
-configuration.api_key['GatewayLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['GatewayLogin'] = 'Bearer'
-
-# Configure API key authorization: DirectLogin
-configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['DirectLogin'] = 'Bearer'
-
-# Enter a context with an instance of the API client
-with obp_python.ApiClient(configuration) as api_client:
-    # Create an instance of the API class
-    api_instance = obp_python.SystemApi(api_client)
-
-    try:
-        # Get Error Level Log Cache
-        api_instance.o_bpv5_1_0_log_cache_error_endpoint()
-    except Exception as e:
-        print("Exception when calling SystemApi->o_bpv5_1_0_log_cache_error_endpoint: %s\n" % e)
-```
-
-
-
-### Parameters
-
-This endpoint does not need any parameter.
-
-### Return type
-
-void (empty response body)
-
-### Authorization
-
-[OAuth2](../README.md#OAuth2), [GatewayLogin](../README.md#GatewayLogin), [DirectLogin](../README.md#DirectLogin)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: Not defined
-
-### HTTP response details
-
-| Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Successful operation |  -  |
-**500** | Internal Server Error |  -  |
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **o_bpv5_1_0_log_cache_info_endpoint**
-> o_bpv5_1_0_log_cache_info_endpoint()
-
-Get Info Level Log Cache
-
-<p>Returns INFO level logs from the system log cache.</p>
-<p>This endpoint supports pagination via the following optional query parameters:<br />
-* limit - Maximum number of log entries to return<br />
-* offset - Number of log entries to skip (for pagination)</p>
-<p>Example: GET /system/log-cache/info?limit=50&amp;offset=100</p>
-<p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
-<p><strong>JSON response body fields:</strong></p>
-
-
-### Example
-
-* OAuth Authentication (OAuth2):
-* Api Key Authentication (GatewayLogin):
-* Api Key Authentication (DirectLogin):
-
-```python
-import obp_python
-from obp_python.rest import ApiException
-from pprint import pprint
-
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
-# See configuration.py for a list of all supported configuration parameters.
-configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
-)
-
-# The client must configure the authentication and authorization parameters
-# in accordance with the API server security policy.
-# Examples for each auth method are provided below, use the example that
-# satisfies your auth use case.
-
-configuration.access_token = os.environ["ACCESS_TOKEN"]
-
-# Configure API key authorization: GatewayLogin
-configuration.api_key['GatewayLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['GatewayLogin'] = 'Bearer'
-
-# Configure API key authorization: DirectLogin
-configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['DirectLogin'] = 'Bearer'
-
-# Enter a context with an instance of the API client
-with obp_python.ApiClient(configuration) as api_client:
-    # Create an instance of the API class
-    api_instance = obp_python.SystemApi(api_client)
-
-    try:
-        # Get Info Level Log Cache
-        api_instance.o_bpv5_1_0_log_cache_info_endpoint()
-    except Exception as e:
-        print("Exception when calling SystemApi->o_bpv5_1_0_log_cache_info_endpoint: %s\n" % e)
-```
-
-
-
-### Parameters
-
-This endpoint does not need any parameter.
-
-### Return type
-
-void (empty response body)
-
-### Authorization
-
-[OAuth2](../README.md#OAuth2), [GatewayLogin](../README.md#GatewayLogin), [DirectLogin](../README.md#DirectLogin)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: Not defined
-
-### HTTP response details
-
-| Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Successful operation |  -  |
-**500** | Internal Server Error |  -  |
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **o_bpv5_1_0_log_cache_trace_endpoint**
-> o_bpv5_1_0_log_cache_trace_endpoint()
-
-Get Trace Level Log Cache
-
-<p>Returns TRACE level logs from the system log cache.</p>
-<p>This endpoint supports pagination via the following optional query parameters:<br />
-* limit - Maximum number of log entries to return<br />
-* offset - Number of log entries to skip (for pagination)</p>
-<p>Example: GET /system/log-cache/trace?limit=50&amp;offset=100</p>
-<p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
-<p><strong>JSON response body fields:</strong></p>
-
-
-### Example
-
-* OAuth Authentication (OAuth2):
-* Api Key Authentication (GatewayLogin):
-* Api Key Authentication (DirectLogin):
-
-```python
-import obp_python
-from obp_python.rest import ApiException
-from pprint import pprint
-
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
-# See configuration.py for a list of all supported configuration parameters.
-configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
-)
-
-# The client must configure the authentication and authorization parameters
-# in accordance with the API server security policy.
-# Examples for each auth method are provided below, use the example that
-# satisfies your auth use case.
-
-configuration.access_token = os.environ["ACCESS_TOKEN"]
-
-# Configure API key authorization: GatewayLogin
-configuration.api_key['GatewayLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['GatewayLogin'] = 'Bearer'
-
-# Configure API key authorization: DirectLogin
-configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['DirectLogin'] = 'Bearer'
-
-# Enter a context with an instance of the API client
-with obp_python.ApiClient(configuration) as api_client:
-    # Create an instance of the API class
-    api_instance = obp_python.SystemApi(api_client)
-
-    try:
-        # Get Trace Level Log Cache
-        api_instance.o_bpv5_1_0_log_cache_trace_endpoint()
-    except Exception as e:
-        print("Exception when calling SystemApi->o_bpv5_1_0_log_cache_trace_endpoint: %s\n" % e)
-```
-
-
-
-### Parameters
-
-This endpoint does not need any parameter.
-
-### Return type
-
-void (empty response body)
-
-### Authorization
-
-[OAuth2](../README.md#OAuth2), [GatewayLogin](../README.md#GatewayLogin), [DirectLogin](../README.md#DirectLogin)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: Not defined
-
-### HTTP response details
-
-| Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Successful operation |  -  |
-**500** | Internal Server Error |  -  |
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **o_bpv5_1_0_log_cache_warning_endpoint**
-> o_bpv5_1_0_log_cache_warning_endpoint()
-
-Get Warning Level Log Cache
-
-<p>Returns WARNING level logs from the system log cache.</p>
-<p>This endpoint supports pagination via the following optional query parameters:<br />
-* limit - Maximum number of log entries to return<br />
-* offset - Number of log entries to skip (for pagination)</p>
-<p>Example: GET /system/log-cache/warning?limit=50&amp;offset=100</p>
-<p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
-<p><strong>JSON response body fields:</strong></p>
-
-
-### Example
-
-* OAuth Authentication (OAuth2):
-* Api Key Authentication (GatewayLogin):
-* Api Key Authentication (DirectLogin):
-
-```python
-import obp_python
-from obp_python.rest import ApiException
-from pprint import pprint
-
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
-# See configuration.py for a list of all supported configuration parameters.
-configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
-)
-
-# The client must configure the authentication and authorization parameters
-# in accordance with the API server security policy.
-# Examples for each auth method are provided below, use the example that
-# satisfies your auth use case.
-
-configuration.access_token = os.environ["ACCESS_TOKEN"]
-
-# Configure API key authorization: GatewayLogin
-configuration.api_key['GatewayLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['GatewayLogin'] = 'Bearer'
-
-# Configure API key authorization: DirectLogin
-configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['DirectLogin'] = 'Bearer'
-
-# Enter a context with an instance of the API client
-with obp_python.ApiClient(configuration) as api_client:
-    # Create an instance of the API class
-    api_instance = obp_python.SystemApi(api_client)
-
-    try:
-        # Get Warning Level Log Cache
-        api_instance.o_bpv5_1_0_log_cache_warning_endpoint()
-    except Exception as e:
-        print("Exception when calling SystemApi->o_bpv5_1_0_log_cache_warning_endpoint: %s\n" % e)
-```
-
-
-
-### Parameters
-
-This endpoint does not need any parameter.
-
-### Return type
-
-void (empty response body)
-
-### Authorization
-
-[OAuth2](../README.md#OAuth2), [GatewayLogin](../README.md#GatewayLogin), [DirectLogin](../README.md#DirectLogin)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: Not defined
-
-### HTTP response details
-
-| Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Successful operation |  -  |
-**500** | Internal Server Error |  -  |
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **o_bpv6_0_0_get_cache_config**
-> OBPv600GetCacheConfig200Response o_bpv6_0_0_get_cache_config()
+[**get_cache_config**](SystemApi.md#get_cache_config) | **GET** /obp/v6.0.0/system/cache/config | Get Cache Configuration
+[**get_cache_info**](SystemApi.md#get_cache_info) | **GET** /obp/v6.0.0/system/cache/info | Get Cache Information
+[**get_cache_namespaces**](SystemApi.md#get_cache_namespaces) | **GET** /obp/v6.0.0/system/cache/namespaces | Get Cache Namespaces
+[**get_connector_method_names**](SystemApi.md#get_connector_method_names) | **GET** /obp/v6.0.0/system/connector-method-names | Get Connector Method Names
+[**get_connectors**](SystemApi.md#get_connectors) | **GET** /obp/v6.0.0/system/connectors | Get Connectors
+[**get_database_pool_info**](SystemApi.md#get_database_pool_info) | **GET** /obp/v6.0.0/system/database/pool | Get Database Pool Information
+[**get_migrations**](SystemApi.md#get_migrations) | **GET** /obp/v6.0.0/system/migrations | Get Database Migrations
+[**get_stored_procedure_connector_health**](SystemApi.md#get_stored_procedure_connector_health) | **GET** /obp/v6.0.0/system/connectors/stored_procedure_vDec2019/health | Get Stored Procedure Connector Health
+[**invalidate_cache_namespace**](SystemApi.md#invalidate_cache_namespace) | **POST** /obp/v6.0.0/management/cache/namespaces/invalidate | Invalidate Cache Namespace
+[**log_cache_all_endpoint**](SystemApi.md#log_cache_all_endpoint) | **GET** /obp/v5.1.0/system/log-cache/all | Get All Level Log Cache
+[**log_cache_debug_endpoint**](SystemApi.md#log_cache_debug_endpoint) | **GET** /obp/v5.1.0/system/log-cache/debug | Get Debug Level Log Cache
+[**log_cache_error_endpoint**](SystemApi.md#log_cache_error_endpoint) | **GET** /obp/v5.1.0/system/log-cache/error | Get Error Level Log Cache
+[**log_cache_info_endpoint**](SystemApi.md#log_cache_info_endpoint) | **GET** /obp/v5.1.0/system/log-cache/info | Get Info Level Log Cache
+[**log_cache_trace_endpoint**](SystemApi.md#log_cache_trace_endpoint) | **GET** /obp/v5.1.0/system/log-cache/trace | Get Trace Level Log Cache
+[**log_cache_warning_endpoint**](SystemApi.md#log_cache_warning_endpoint) | **GET** /obp/v5.1.0/system/log-cache/warning | Get Warning Level Log Cache
+
+
+# **get_cache_config**
+> GetCacheConfig200Response get_cache_config()
 
 Get Cache Configuration
 
@@ -597,14 +57,14 @@ Get Cache Configuration
 
 ```python
 import obp_python
-from obp_python.models.obpv600_get_cache_config200_response import OBPv600GetCacheConfig200Response
+from obp_python.models.get_cache_config200_response import GetCacheConfig200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -633,11 +93,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get Cache Configuration
-        api_response = api_instance.o_bpv6_0_0_get_cache_config()
-        print("The response of SystemApi->o_bpv6_0_0_get_cache_config:\n")
+        api_response = api_instance.get_cache_config()
+        print("The response of SystemApi->get_cache_config:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling SystemApi->o_bpv6_0_0_get_cache_config: %s\n" % e)
+        print("Exception when calling SystemApi->get_cache_config: %s\n" % e)
 ```
 
 
@@ -648,7 +108,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**OBPv600GetCacheConfig200Response**](OBPv600GetCacheConfig200Response.md)
+[**GetCacheConfig200Response**](GetCacheConfig200Response.md)
 
 ### Authorization
 
@@ -668,8 +128,8 @@ This endpoint does not need any parameter.
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv6_0_0_get_cache_info**
-> OBPv600GetCacheInfo200Response o_bpv6_0_0_get_cache_info()
+# **get_cache_info**
+> GetCacheInfo200Response get_cache_info()
 
 Get Cache Information
 
@@ -715,14 +175,14 @@ Get Cache Information
 
 ```python
 import obp_python
-from obp_python.models.obpv600_get_cache_info200_response import OBPv600GetCacheInfo200Response
+from obp_python.models.get_cache_info200_response import GetCacheInfo200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -751,11 +211,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get Cache Information
-        api_response = api_instance.o_bpv6_0_0_get_cache_info()
-        print("The response of SystemApi->o_bpv6_0_0_get_cache_info:\n")
+        api_response = api_instance.get_cache_info()
+        print("The response of SystemApi->get_cache_info:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling SystemApi->o_bpv6_0_0_get_cache_info: %s\n" % e)
+        print("Exception when calling SystemApi->get_cache_info: %s\n" % e)
 ```
 
 
@@ -766,7 +226,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**OBPv600GetCacheInfo200Response**](OBPv600GetCacheInfo200Response.md)
+[**GetCacheInfo200Response**](GetCacheInfo200Response.md)
 
 ### Authorization
 
@@ -786,8 +246,8 @@ This endpoint does not need any parameter.
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv6_0_0_get_cache_namespaces**
-> OBPv600GetCacheNamespaces200Response o_bpv6_0_0_get_cache_namespaces()
+# **get_cache_namespaces**
+> GetCacheNamespaces200Response get_cache_namespaces()
 
 Get Cache Namespaces
 
@@ -821,14 +281,14 @@ Get Cache Namespaces
 
 ```python
 import obp_python
-from obp_python.models.obpv600_get_cache_namespaces200_response import OBPv600GetCacheNamespaces200Response
+from obp_python.models.get_cache_namespaces200_response import GetCacheNamespaces200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -857,11 +317,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get Cache Namespaces
-        api_response = api_instance.o_bpv6_0_0_get_cache_namespaces()
-        print("The response of SystemApi->o_bpv6_0_0_get_cache_namespaces:\n")
+        api_response = api_instance.get_cache_namespaces()
+        print("The response of SystemApi->get_cache_namespaces:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling SystemApi->o_bpv6_0_0_get_cache_namespaces: %s\n" % e)
+        print("Exception when calling SystemApi->get_cache_namespaces: %s\n" % e)
 ```
 
 
@@ -872,7 +332,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**OBPv600GetCacheNamespaces200Response**](OBPv600GetCacheNamespaces200Response.md)
+[**GetCacheNamespaces200Response**](GetCacheNamespaces200Response.md)
 
 ### Authorization
 
@@ -892,8 +352,8 @@ This endpoint does not need any parameter.
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv6_0_0_get_connector_method_names**
-> OBPv600GetConnectorMethodNames200Response o_bpv6_0_0_get_connector_method_names()
+# **get_connector_method_names**
+> GetConnectorMethodNames200Response get_connector_method_names()
 
 Get Connector Method Names
 
@@ -937,14 +397,14 @@ These method names are different from API endpoint operation IDs (which you get 
 
 ```python
 import obp_python
-from obp_python.models.obpv600_get_connector_method_names200_response import OBPv600GetConnectorMethodNames200Response
+from obp_python.models.get_connector_method_names200_response import GetConnectorMethodNames200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -973,11 +433,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get Connector Method Names
-        api_response = api_instance.o_bpv6_0_0_get_connector_method_names()
-        print("The response of SystemApi->o_bpv6_0_0_get_connector_method_names:\n")
+        api_response = api_instance.get_connector_method_names()
+        print("The response of SystemApi->get_connector_method_names:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling SystemApi->o_bpv6_0_0_get_connector_method_names: %s\n" % e)
+        print("Exception when calling SystemApi->get_connector_method_names: %s\n" % e)
 ```
 
 
@@ -988,7 +448,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**OBPv600GetConnectorMethodNames200Response**](OBPv600GetConnectorMethodNames200Response.md)
+[**GetConnectorMethodNames200Response**](GetConnectorMethodNames200Response.md)
 
 ### Authorization
 
@@ -1008,8 +468,8 @@ This endpoint does not need any parameter.
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv6_0_0_get_connectors**
-> OBPv600GetConnectors200Response o_bpv6_0_0_get_connectors()
+# **get_connectors**
+> GetConnectors200Response get_connectors()
 
 Get Connectors
 
@@ -1039,8 +499,8 @@ This depends on the <code>connector</code> and <code>starConnector_supported_typ
 <p>Use this endpoint to discover which connectors are available when configuring Method Routing.<br />
 A connector is available for method routing if it matches the <code>connector</code> prop setting,<br />
 or if <code>connector=star</code> and the connector is listed in <code>starConnector_supported_types</code>.</p>
-<p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
-<p>CanGetConnectorNames entitlement is required.</p>
+<p>Authentication is Optional.</p>
+<p>User Authentication is Optional. The User need not be logged in.</p>
 <p><strong>JSON response body fields:</strong></p>
 <p><a href="/glossary#connector_name"><strong>connector_name</strong></a>:</p>
 <p><a href="/glossary#"><strong>connectors</strong></a>: connectors</p>
@@ -1049,40 +509,19 @@ or if <code>connector=star</code> and the connector is listed in <code>starConne
 
 ### Example
 
-* OAuth Authentication (OAuth2):
-* Api Key Authentication (GatewayLogin):
-* Api Key Authentication (DirectLogin):
 
 ```python
 import obp_python
-from obp_python.models.obpv600_get_connectors200_response import OBPv600GetConnectors200Response
+from obp_python.models.get_connectors200_response import GetConnectors200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
-# The client must configure the authentication and authorization parameters
-# in accordance with the API server security policy.
-# Examples for each auth method are provided below, use the example that
-# satisfies your auth use case.
-
-configuration.access_token = os.environ["ACCESS_TOKEN"]
-
-# Configure API key authorization: GatewayLogin
-configuration.api_key['GatewayLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['GatewayLogin'] = 'Bearer'
-
-# Configure API key authorization: DirectLogin
-configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
-
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['DirectLogin'] = 'Bearer'
 
 # Enter a context with an instance of the API client
 with obp_python.ApiClient(configuration) as api_client:
@@ -1091,11 +530,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get Connectors
-        api_response = api_instance.o_bpv6_0_0_get_connectors()
-        print("The response of SystemApi->o_bpv6_0_0_get_connectors:\n")
+        api_response = api_instance.get_connectors()
+        print("The response of SystemApi->get_connectors:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling SystemApi->o_bpv6_0_0_get_connectors: %s\n" % e)
+        print("Exception when calling SystemApi->get_connectors: %s\n" % e)
 ```
 
 
@@ -1106,11 +545,11 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**OBPv600GetConnectors200Response**](OBPv600GetConnectors200Response.md)
+[**GetConnectors200Response**](GetConnectors200Response.md)
 
 ### Authorization
 
-[OAuth2](../README.md#OAuth2), [GatewayLogin](../README.md#GatewayLogin), [DirectLogin](../README.md#DirectLogin)
+No authorization required
 
 ### HTTP request headers
 
@@ -1126,8 +565,8 @@ This endpoint does not need any parameter.
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv6_0_0_get_database_pool_info**
-> OBPv600GetDatabasePoolInfo200Response o_bpv6_0_0_get_database_pool_info()
+# **get_database_pool_info**
+> GetDatabasePoolInfo200Response get_database_pool_info()
 
 Get Database Pool Information
 
@@ -1165,14 +604,14 @@ Get Database Pool Information
 
 ```python
 import obp_python
-from obp_python.models.obpv600_get_database_pool_info200_response import OBPv600GetDatabasePoolInfo200Response
+from obp_python.models.get_database_pool_info200_response import GetDatabasePoolInfo200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -1201,11 +640,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get Database Pool Information
-        api_response = api_instance.o_bpv6_0_0_get_database_pool_info()
-        print("The response of SystemApi->o_bpv6_0_0_get_database_pool_info:\n")
+        api_response = api_instance.get_database_pool_info()
+        print("The response of SystemApi->get_database_pool_info:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling SystemApi->o_bpv6_0_0_get_database_pool_info: %s\n" % e)
+        print("Exception when calling SystemApi->get_database_pool_info: %s\n" % e)
 ```
 
 
@@ -1216,7 +655,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**OBPv600GetDatabasePoolInfo200Response**](OBPv600GetDatabasePoolInfo200Response.md)
+[**GetDatabasePoolInfo200Response**](GetDatabasePoolInfo200Response.md)
 
 ### Authorization
 
@@ -1236,8 +675,8 @@ This endpoint does not need any parameter.
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv6_0_0_get_migrations**
-> OBPv600GetMigrations200Response o_bpv6_0_0_get_migrations()
+# **get_migrations**
+> GetMigrations200Response get_migrations()
 
 Get Database Migrations
 
@@ -1267,14 +706,14 @@ Get Database Migrations
 
 ```python
 import obp_python
-from obp_python.models.obpv600_get_migrations200_response import OBPv600GetMigrations200Response
+from obp_python.models.get_migrations200_response import GetMigrations200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -1303,11 +742,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get Database Migrations
-        api_response = api_instance.o_bpv6_0_0_get_migrations()
-        print("The response of SystemApi->o_bpv6_0_0_get_migrations:\n")
+        api_response = api_instance.get_migrations()
+        print("The response of SystemApi->get_migrations:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling SystemApi->o_bpv6_0_0_get_migrations: %s\n" % e)
+        print("Exception when calling SystemApi->get_migrations: %s\n" % e)
 ```
 
 
@@ -1318,7 +757,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**OBPv600GetMigrations200Response**](OBPv600GetMigrations200Response.md)
+[**GetMigrations200Response**](GetMigrations200Response.md)
 
 ### Authorization
 
@@ -1338,8 +777,8 @@ This endpoint does not need any parameter.
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv6_0_0_get_stored_procedure_connector_health**
-> OBPv600GetStoredProcedureConnectorHealth200Response o_bpv6_0_0_get_stored_procedure_connector_health()
+# **get_stored_procedure_connector_health**
+> GetStoredProcedureConnectorHealth200Response get_stored_procedure_connector_health()
 
 Get Stored Procedure Connector Health
 
@@ -1376,14 +815,14 @@ The response time depends on the connection pool timeout and JDBC driver setting
 
 ```python
 import obp_python
-from obp_python.models.obpv600_get_stored_procedure_connector_health200_response import OBPv600GetStoredProcedureConnectorHealth200Response
+from obp_python.models.get_stored_procedure_connector_health200_response import GetStoredProcedureConnectorHealth200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -1412,11 +851,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get Stored Procedure Connector Health
-        api_response = api_instance.o_bpv6_0_0_get_stored_procedure_connector_health()
-        print("The response of SystemApi->o_bpv6_0_0_get_stored_procedure_connector_health:\n")
+        api_response = api_instance.get_stored_procedure_connector_health()
+        print("The response of SystemApi->get_stored_procedure_connector_health:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling SystemApi->o_bpv6_0_0_get_stored_procedure_connector_health: %s\n" % e)
+        print("Exception when calling SystemApi->get_stored_procedure_connector_health: %s\n" % e)
 ```
 
 
@@ -1427,7 +866,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**OBPv600GetStoredProcedureConnectorHealth200Response**](OBPv600GetStoredProcedureConnectorHealth200Response.md)
+[**GetStoredProcedureConnectorHealth200Response**](GetStoredProcedureConnectorHealth200Response.md)
 
 ### Authorization
 
@@ -1447,8 +886,8 @@ This endpoint does not need any parameter.
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv6_0_0_invalidate_cache_namespace**
-> OBPv600InvalidateCacheNamespace200Response o_bpv6_0_0_invalidate_cache_namespace(obpv600_invalidate_cache_namespace_request)
+# **invalidate_cache_namespace**
+> InvalidateCacheNamespace200Response invalidate_cache_namespace(invalidate_cache_namespace_request)
 
 Invalidate Cache Namespace
 
@@ -1477,15 +916,15 @@ rd_static, rd_all, swagger_static, connector, metrics_stable, metrics_recent, ab
 
 ```python
 import obp_python
-from obp_python.models.obpv600_invalidate_cache_namespace200_response import OBPv600InvalidateCacheNamespace200Response
-from obp_python.models.obpv600_invalidate_cache_namespace_request import OBPv600InvalidateCacheNamespaceRequest
+from obp_python.models.invalidate_cache_namespace200_response import InvalidateCacheNamespace200Response
+from obp_python.models.invalidate_cache_namespace_request import InvalidateCacheNamespaceRequest
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -1511,15 +950,15 @@ configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
 with obp_python.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = obp_python.SystemApi(api_client)
-    obpv600_invalidate_cache_namespace_request = {"type":"object","properties":{"namespace_id":{"type":"string"}}} # OBPv600InvalidateCacheNamespaceRequest | Request body
+    invalidate_cache_namespace_request = {"type":"object","properties":{"namespace_id":{"type":"string"}}} # InvalidateCacheNamespaceRequest | Request body
 
     try:
         # Invalidate Cache Namespace
-        api_response = api_instance.o_bpv6_0_0_invalidate_cache_namespace(obpv600_invalidate_cache_namespace_request)
-        print("The response of SystemApi->o_bpv6_0_0_invalidate_cache_namespace:\n")
+        api_response = api_instance.invalidate_cache_namespace(invalidate_cache_namespace_request)
+        print("The response of SystemApi->invalidate_cache_namespace:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling SystemApi->o_bpv6_0_0_invalidate_cache_namespace: %s\n" % e)
+        print("Exception when calling SystemApi->invalidate_cache_namespace: %s\n" % e)
 ```
 
 
@@ -1529,11 +968,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **obpv600_invalidate_cache_namespace_request** | [**OBPv600InvalidateCacheNamespaceRequest**](OBPv600InvalidateCacheNamespaceRequest.md)| Request body | 
+ **invalidate_cache_namespace_request** | [**InvalidateCacheNamespaceRequest**](InvalidateCacheNamespaceRequest.md)| Request body | 
 
 ### Return type
 
-[**OBPv600InvalidateCacheNamespace200Response**](OBPv600InvalidateCacheNamespace200Response.md)
+[**InvalidateCacheNamespace200Response**](InvalidateCacheNamespace200Response.md)
 
 ### Authorization
 
@@ -1543,6 +982,546 @@ Name | Type | Description  | Notes
 
  - **Content-Type**: application/json
  - **Accept**: application/json
+
+### HTTP response details
+
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | Successful operation |  -  |
+**500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **log_cache_all_endpoint**
+> log_cache_all_endpoint()
+
+Get All Level Log Cache
+
+<p>Returns logs of all levels from the system log cache.</p>
+<p>This endpoint supports pagination via the following optional query parameters:<br />
+* limit - Maximum number of log entries to return<br />
+* offset - Number of log entries to skip (for pagination)</p>
+<p>Example: GET /system/log-cache/all?limit=50&amp;offset=100</p>
+<p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
+<p><strong>JSON response body fields:</strong></p>
+
+
+### Example
+
+* OAuth Authentication (OAuth2):
+* Api Key Authentication (GatewayLogin):
+* Api Key Authentication (DirectLogin):
+
+```python
+import obp_python
+from obp_python.rest import ApiException
+from pprint import pprint
+
+# Defining the host is optional and defaults to http://127.0.0.1:8080
+# See configuration.py for a list of all supported configuration parameters.
+configuration = obp_python.Configuration(
+    host = "http://127.0.0.1:8080"
+)
+
+# The client must configure the authentication and authorization parameters
+# in accordance with the API server security policy.
+# Examples for each auth method are provided below, use the example that
+# satisfies your auth use case.
+
+configuration.access_token = os.environ["ACCESS_TOKEN"]
+
+# Configure API key authorization: GatewayLogin
+configuration.api_key['GatewayLogin'] = os.environ["API_KEY"]
+
+# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+# configuration.api_key_prefix['GatewayLogin'] = 'Bearer'
+
+# Configure API key authorization: DirectLogin
+configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
+
+# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+# configuration.api_key_prefix['DirectLogin'] = 'Bearer'
+
+# Enter a context with an instance of the API client
+with obp_python.ApiClient(configuration) as api_client:
+    # Create an instance of the API class
+    api_instance = obp_python.SystemApi(api_client)
+
+    try:
+        # Get All Level Log Cache
+        api_instance.log_cache_all_endpoint()
+    except Exception as e:
+        print("Exception when calling SystemApi->log_cache_all_endpoint: %s\n" % e)
+```
+
+
+
+### Parameters
+
+This endpoint does not need any parameter.
+
+### Return type
+
+void (empty response body)
+
+### Authorization
+
+[OAuth2](../README.md#OAuth2), [GatewayLogin](../README.md#GatewayLogin), [DirectLogin](../README.md#DirectLogin)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: Not defined
+
+### HTTP response details
+
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | Successful operation |  -  |
+**500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **log_cache_debug_endpoint**
+> log_cache_debug_endpoint()
+
+Get Debug Level Log Cache
+
+<p>Returns DEBUG level logs from the system log cache.</p>
+<p>This endpoint supports pagination via the following optional query parameters:<br />
+* limit - Maximum number of log entries to return<br />
+* offset - Number of log entries to skip (for pagination)</p>
+<p>Example: GET /system/log-cache/debug?limit=50&amp;offset=100</p>
+<p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
+<p><strong>JSON response body fields:</strong></p>
+
+
+### Example
+
+* OAuth Authentication (OAuth2):
+* Api Key Authentication (GatewayLogin):
+* Api Key Authentication (DirectLogin):
+
+```python
+import obp_python
+from obp_python.rest import ApiException
+from pprint import pprint
+
+# Defining the host is optional and defaults to http://127.0.0.1:8080
+# See configuration.py for a list of all supported configuration parameters.
+configuration = obp_python.Configuration(
+    host = "http://127.0.0.1:8080"
+)
+
+# The client must configure the authentication and authorization parameters
+# in accordance with the API server security policy.
+# Examples for each auth method are provided below, use the example that
+# satisfies your auth use case.
+
+configuration.access_token = os.environ["ACCESS_TOKEN"]
+
+# Configure API key authorization: GatewayLogin
+configuration.api_key['GatewayLogin'] = os.environ["API_KEY"]
+
+# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+# configuration.api_key_prefix['GatewayLogin'] = 'Bearer'
+
+# Configure API key authorization: DirectLogin
+configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
+
+# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+# configuration.api_key_prefix['DirectLogin'] = 'Bearer'
+
+# Enter a context with an instance of the API client
+with obp_python.ApiClient(configuration) as api_client:
+    # Create an instance of the API class
+    api_instance = obp_python.SystemApi(api_client)
+
+    try:
+        # Get Debug Level Log Cache
+        api_instance.log_cache_debug_endpoint()
+    except Exception as e:
+        print("Exception when calling SystemApi->log_cache_debug_endpoint: %s\n" % e)
+```
+
+
+
+### Parameters
+
+This endpoint does not need any parameter.
+
+### Return type
+
+void (empty response body)
+
+### Authorization
+
+[OAuth2](../README.md#OAuth2), [GatewayLogin](../README.md#GatewayLogin), [DirectLogin](../README.md#DirectLogin)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: Not defined
+
+### HTTP response details
+
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | Successful operation |  -  |
+**500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **log_cache_error_endpoint**
+> log_cache_error_endpoint()
+
+Get Error Level Log Cache
+
+<p>Returns ERROR level logs from the system log cache.</p>
+<p>This endpoint supports pagination via the following optional query parameters:<br />
+* limit - Maximum number of log entries to return<br />
+* offset - Number of log entries to skip (for pagination)</p>
+<p>Example: GET /system/log-cache/error?limit=50&amp;offset=100</p>
+<p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
+<p><strong>JSON response body fields:</strong></p>
+
+
+### Example
+
+* OAuth Authentication (OAuth2):
+* Api Key Authentication (GatewayLogin):
+* Api Key Authentication (DirectLogin):
+
+```python
+import obp_python
+from obp_python.rest import ApiException
+from pprint import pprint
+
+# Defining the host is optional and defaults to http://127.0.0.1:8080
+# See configuration.py for a list of all supported configuration parameters.
+configuration = obp_python.Configuration(
+    host = "http://127.0.0.1:8080"
+)
+
+# The client must configure the authentication and authorization parameters
+# in accordance with the API server security policy.
+# Examples for each auth method are provided below, use the example that
+# satisfies your auth use case.
+
+configuration.access_token = os.environ["ACCESS_TOKEN"]
+
+# Configure API key authorization: GatewayLogin
+configuration.api_key['GatewayLogin'] = os.environ["API_KEY"]
+
+# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+# configuration.api_key_prefix['GatewayLogin'] = 'Bearer'
+
+# Configure API key authorization: DirectLogin
+configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
+
+# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+# configuration.api_key_prefix['DirectLogin'] = 'Bearer'
+
+# Enter a context with an instance of the API client
+with obp_python.ApiClient(configuration) as api_client:
+    # Create an instance of the API class
+    api_instance = obp_python.SystemApi(api_client)
+
+    try:
+        # Get Error Level Log Cache
+        api_instance.log_cache_error_endpoint()
+    except Exception as e:
+        print("Exception when calling SystemApi->log_cache_error_endpoint: %s\n" % e)
+```
+
+
+
+### Parameters
+
+This endpoint does not need any parameter.
+
+### Return type
+
+void (empty response body)
+
+### Authorization
+
+[OAuth2](../README.md#OAuth2), [GatewayLogin](../README.md#GatewayLogin), [DirectLogin](../README.md#DirectLogin)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: Not defined
+
+### HTTP response details
+
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | Successful operation |  -  |
+**500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **log_cache_info_endpoint**
+> log_cache_info_endpoint()
+
+Get Info Level Log Cache
+
+<p>Returns INFO level logs from the system log cache.</p>
+<p>This endpoint supports pagination via the following optional query parameters:<br />
+* limit - Maximum number of log entries to return<br />
+* offset - Number of log entries to skip (for pagination)</p>
+<p>Example: GET /system/log-cache/info?limit=50&amp;offset=100</p>
+<p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
+<p><strong>JSON response body fields:</strong></p>
+
+
+### Example
+
+* OAuth Authentication (OAuth2):
+* Api Key Authentication (GatewayLogin):
+* Api Key Authentication (DirectLogin):
+
+```python
+import obp_python
+from obp_python.rest import ApiException
+from pprint import pprint
+
+# Defining the host is optional and defaults to http://127.0.0.1:8080
+# See configuration.py for a list of all supported configuration parameters.
+configuration = obp_python.Configuration(
+    host = "http://127.0.0.1:8080"
+)
+
+# The client must configure the authentication and authorization parameters
+# in accordance with the API server security policy.
+# Examples for each auth method are provided below, use the example that
+# satisfies your auth use case.
+
+configuration.access_token = os.environ["ACCESS_TOKEN"]
+
+# Configure API key authorization: GatewayLogin
+configuration.api_key['GatewayLogin'] = os.environ["API_KEY"]
+
+# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+# configuration.api_key_prefix['GatewayLogin'] = 'Bearer'
+
+# Configure API key authorization: DirectLogin
+configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
+
+# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+# configuration.api_key_prefix['DirectLogin'] = 'Bearer'
+
+# Enter a context with an instance of the API client
+with obp_python.ApiClient(configuration) as api_client:
+    # Create an instance of the API class
+    api_instance = obp_python.SystemApi(api_client)
+
+    try:
+        # Get Info Level Log Cache
+        api_instance.log_cache_info_endpoint()
+    except Exception as e:
+        print("Exception when calling SystemApi->log_cache_info_endpoint: %s\n" % e)
+```
+
+
+
+### Parameters
+
+This endpoint does not need any parameter.
+
+### Return type
+
+void (empty response body)
+
+### Authorization
+
+[OAuth2](../README.md#OAuth2), [GatewayLogin](../README.md#GatewayLogin), [DirectLogin](../README.md#DirectLogin)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: Not defined
+
+### HTTP response details
+
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | Successful operation |  -  |
+**500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **log_cache_trace_endpoint**
+> log_cache_trace_endpoint()
+
+Get Trace Level Log Cache
+
+<p>Returns TRACE level logs from the system log cache.</p>
+<p>This endpoint supports pagination via the following optional query parameters:<br />
+* limit - Maximum number of log entries to return<br />
+* offset - Number of log entries to skip (for pagination)</p>
+<p>Example: GET /system/log-cache/trace?limit=50&amp;offset=100</p>
+<p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
+<p><strong>JSON response body fields:</strong></p>
+
+
+### Example
+
+* OAuth Authentication (OAuth2):
+* Api Key Authentication (GatewayLogin):
+* Api Key Authentication (DirectLogin):
+
+```python
+import obp_python
+from obp_python.rest import ApiException
+from pprint import pprint
+
+# Defining the host is optional and defaults to http://127.0.0.1:8080
+# See configuration.py for a list of all supported configuration parameters.
+configuration = obp_python.Configuration(
+    host = "http://127.0.0.1:8080"
+)
+
+# The client must configure the authentication and authorization parameters
+# in accordance with the API server security policy.
+# Examples for each auth method are provided below, use the example that
+# satisfies your auth use case.
+
+configuration.access_token = os.environ["ACCESS_TOKEN"]
+
+# Configure API key authorization: GatewayLogin
+configuration.api_key['GatewayLogin'] = os.environ["API_KEY"]
+
+# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+# configuration.api_key_prefix['GatewayLogin'] = 'Bearer'
+
+# Configure API key authorization: DirectLogin
+configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
+
+# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+# configuration.api_key_prefix['DirectLogin'] = 'Bearer'
+
+# Enter a context with an instance of the API client
+with obp_python.ApiClient(configuration) as api_client:
+    # Create an instance of the API class
+    api_instance = obp_python.SystemApi(api_client)
+
+    try:
+        # Get Trace Level Log Cache
+        api_instance.log_cache_trace_endpoint()
+    except Exception as e:
+        print("Exception when calling SystemApi->log_cache_trace_endpoint: %s\n" % e)
+```
+
+
+
+### Parameters
+
+This endpoint does not need any parameter.
+
+### Return type
+
+void (empty response body)
+
+### Authorization
+
+[OAuth2](../README.md#OAuth2), [GatewayLogin](../README.md#GatewayLogin), [DirectLogin](../README.md#DirectLogin)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: Not defined
+
+### HTTP response details
+
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+**200** | Successful operation |  -  |
+**500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **log_cache_warning_endpoint**
+> log_cache_warning_endpoint()
+
+Get Warning Level Log Cache
+
+<p>Returns WARNING level logs from the system log cache.</p>
+<p>This endpoint supports pagination via the following optional query parameters:<br />
+* limit - Maximum number of log entries to return<br />
+* offset - Number of log entries to skip (for pagination)</p>
+<p>Example: GET /system/log-cache/warning?limit=50&amp;offset=100</p>
+<p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p>
+<p><strong>JSON response body fields:</strong></p>
+
+
+### Example
+
+* OAuth Authentication (OAuth2):
+* Api Key Authentication (GatewayLogin):
+* Api Key Authentication (DirectLogin):
+
+```python
+import obp_python
+from obp_python.rest import ApiException
+from pprint import pprint
+
+# Defining the host is optional and defaults to http://127.0.0.1:8080
+# See configuration.py for a list of all supported configuration parameters.
+configuration = obp_python.Configuration(
+    host = "http://127.0.0.1:8080"
+)
+
+# The client must configure the authentication and authorization parameters
+# in accordance with the API server security policy.
+# Examples for each auth method are provided below, use the example that
+# satisfies your auth use case.
+
+configuration.access_token = os.environ["ACCESS_TOKEN"]
+
+# Configure API key authorization: GatewayLogin
+configuration.api_key['GatewayLogin'] = os.environ["API_KEY"]
+
+# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+# configuration.api_key_prefix['GatewayLogin'] = 'Bearer'
+
+# Configure API key authorization: DirectLogin
+configuration.api_key['DirectLogin'] = os.environ["API_KEY"]
+
+# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+# configuration.api_key_prefix['DirectLogin'] = 'Bearer'
+
+# Enter a context with an instance of the API client
+with obp_python.ApiClient(configuration) as api_client:
+    # Create an instance of the API class
+    api_instance = obp_python.SystemApi(api_client)
+
+    try:
+        # Get Warning Level Log Cache
+        api_instance.log_cache_warning_endpoint()
+    except Exception as e:
+        print("Exception when calling SystemApi->log_cache_warning_endpoint: %s\n" % e)
+```
+
+
+
+### Parameters
+
+This endpoint does not need any parameter.
+
+### Return type
+
+void (empty response body)
+
+### Authorization
+
+[OAuth2](../README.md#OAuth2), [GatewayLogin](../README.md#GatewayLogin), [DirectLogin](../README.md#DirectLogin)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: Not defined
 
 ### HTTP response details
 

@@ -1,7 +1,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -18,9 +18,9 @@ from typing_extensions import Annotated
 
 from pydantic import Field, StrictStr
 from typing_extensions import Annotated
-from obp_python.models.obpv400_get_all_json_schema_validations_public200_response import OBPv400GetAllJsonSchemaValidationsPublic200Response
-from obp_python.models.obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items import OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems
-from obp_python.models.obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema import OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItemsPropertiesJsonSchema
+from obp_python.models.get_all_json_schema_validations_public200_response import GetAllJsonSchemaValidationsPublic200Response
+from obp_python.models.get_all_json_schema_validations_public200_response_json_schema_validations_inner import GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner
+from obp_python.models.get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema import GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInnerJsonSchema
 
 from obp_python.api_client import ApiClient, RequestSerialized
 from obp_python.api_response import ApiResponse
@@ -41,10 +41,10 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_create_json_schema_validation(
+    def create_json_schema_validation(
         self,
         operationid: Annotated[StrictStr, Field(description="The OPERATIONID identifier")],
-        obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: Annotated[OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItemsPropertiesJsonSchema, Field(description="Request body")],
+        get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: Annotated[GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInnerJsonSchema, Field(description="Request body")],
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -57,15 +57,15 @@ class JSONSchemaValidationApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems:
+    ) -> GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner:
         """Create a JSON Schema Validation
 
         <p>Create a JSON Schema Validation.</p> <p>Introduction:</p>   <p>JSON Schema is &quot;a vocabulary that allows you to annotate and validate JSON documents&quot;.</p> <p>By applying JSON Schema Validation to your OBP endpoints you can constrain POST and PUT request bodies. For example, you can set minimum / maximum lengths of fields and constrain values to certain lists or regular expressions.</p> <p>See <a href=\"https://json-schema.org/\">JSONSchema.org</a> for more information about the JSON Schema standard.</p> <p>To create a JSON Schema from an any JSON Request body you can use <a href=\"https://jsonschema.net/app/schemas/0\">JSON Schema Net</a></p> <p>(The video link below shows how to use that)</p> <p>Note: OBP Dynamic Entities also use JSON Schema Validation so you don't need to additionally wrap the resulting endpoints with extra JSON Schema Validation but you could do.</p> <p>You can apply JSON schema validations to any OBP endpoint's request body using the POST and PUT endpoints listed in the link below.</p> <p>PLEASE SEE the following video explanation: <a href=\"https://vimeo.com/485287014\">JSON schema validation of request for Static and Dynamic Endpoints and Entities</a></p> <p>To use this endpoint, please supply a valid json-schema in the request body.</p> <p>Note: It might take a few minutes for the newly created JSON Schema to take effect!</p> <p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p> <p><strong>URL Parameters:</strong></p> <p><a href=\"/glossary#\">OPERATION_ID</a>: OBPv6.0.0-getBanks</p> <p><strong>JSON request body fields:</strong></p> <p><a href=\"/glossary#\"><strong>$schema</strong></a>: $schema</p> <p><a href=\"/glossary#\"><strong>additionalProperties</strong></a>: additionalProperties</p> <p><a href=\"/glossary#description\"><strong>description</strong></a>: Description of the object. Maximum length is 2000. It can be any characters here.</p> <p><a href=\"/glossary#\"><strong>examples</strong></a>: examples</p> <p><a href=\"/glossary#\"><strong>maxLength</strong></a>: maxLength</p> <p><a href=\"/glossary#\"><strong>minLength</strong></a>: minLength</p> <p><a href=\"/glossary#\"><strong>properties</strong></a>: properties</p> <p><a href=\"/glossary#\"><strong>required</strong></a>: required</p> <p><a href=\"/glossary#\"><strong>title</strong></a>: Dr.</p> <p><a href=\"/glossary#type\"><strong>type</strong></a>:</p> <p><a href=\"/glossary#\"><strong>xxx_id</strong></a>: xxx_id</p> <p><strong>JSON response body fields:</strong></p> <p><a href=\"/glossary#\"><strong>$schema</strong></a>: $schema</p> <p><a href=\"/glossary#\"><strong>additionalProperties</strong></a>: additionalProperties</p> <p><a href=\"/glossary#description\"><strong>description</strong></a>: Description of the object. Maximum length is 2000. It can be any characters here.</p> <p><a href=\"/glossary#\"><strong>examples</strong></a>: examples</p> <p><a href=\"/glossary#\"><strong>json_schema</strong></a>: json_schema</p> <p><a href=\"/glossary#\"><strong>maxLength</strong></a>: maxLength</p> <p><a href=\"/glossary#\"><strong>minLength</strong></a>: minLength</p> <p><a href=\"/glossary#\"><strong>operation_id</strong></a>: OBPv6.0.0-getBanks</p> <p><a href=\"/glossary#\"><strong>properties</strong></a>: properties</p> <p><a href=\"/glossary#\"><strong>required</strong></a>: required</p> <p><a href=\"/glossary#\"><strong>title</strong></a>: Dr.</p> <p><a href=\"/glossary#type\"><strong>type</strong></a>:</p> <p><a href=\"/glossary#\"><strong>xxx_id</strong></a>: xxx_id</p> 
 
         :param operationid: The OPERATIONID identifier (required)
         :type operationid: str
-        :param obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: Request body (required)
-        :type obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItemsPropertiesJsonSchema
+        :param get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: Request body (required)
+        :type get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInnerJsonSchema
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
                                  timeout. It can also be a pair (tuple) of
@@ -88,9 +88,9 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_create_json_schema_validation_serialize(
+        _param = self._create_json_schema_validation_serialize(
             operationid=operationid,
-            obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema=obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema,
+            get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema=get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema,
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -98,7 +98,7 @@ class JSONSchemaValidationApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems",
+            '200': "GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -113,10 +113,10 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_create_json_schema_validation_with_http_info(
+    def create_json_schema_validation_with_http_info(
         self,
         operationid: Annotated[StrictStr, Field(description="The OPERATIONID identifier")],
-        obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: Annotated[OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItemsPropertiesJsonSchema, Field(description="Request body")],
+        get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: Annotated[GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInnerJsonSchema, Field(description="Request body")],
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -129,15 +129,15 @@ class JSONSchemaValidationApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> ApiResponse[OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems]:
+    ) -> ApiResponse[GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner]:
         """Create a JSON Schema Validation
 
         <p>Create a JSON Schema Validation.</p> <p>Introduction:</p>   <p>JSON Schema is &quot;a vocabulary that allows you to annotate and validate JSON documents&quot;.</p> <p>By applying JSON Schema Validation to your OBP endpoints you can constrain POST and PUT request bodies. For example, you can set minimum / maximum lengths of fields and constrain values to certain lists or regular expressions.</p> <p>See <a href=\"https://json-schema.org/\">JSONSchema.org</a> for more information about the JSON Schema standard.</p> <p>To create a JSON Schema from an any JSON Request body you can use <a href=\"https://jsonschema.net/app/schemas/0\">JSON Schema Net</a></p> <p>(The video link below shows how to use that)</p> <p>Note: OBP Dynamic Entities also use JSON Schema Validation so you don't need to additionally wrap the resulting endpoints with extra JSON Schema Validation but you could do.</p> <p>You can apply JSON schema validations to any OBP endpoint's request body using the POST and PUT endpoints listed in the link below.</p> <p>PLEASE SEE the following video explanation: <a href=\"https://vimeo.com/485287014\">JSON schema validation of request for Static and Dynamic Endpoints and Entities</a></p> <p>To use this endpoint, please supply a valid json-schema in the request body.</p> <p>Note: It might take a few minutes for the newly created JSON Schema to take effect!</p> <p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p> <p><strong>URL Parameters:</strong></p> <p><a href=\"/glossary#\">OPERATION_ID</a>: OBPv6.0.0-getBanks</p> <p><strong>JSON request body fields:</strong></p> <p><a href=\"/glossary#\"><strong>$schema</strong></a>: $schema</p> <p><a href=\"/glossary#\"><strong>additionalProperties</strong></a>: additionalProperties</p> <p><a href=\"/glossary#description\"><strong>description</strong></a>: Description of the object. Maximum length is 2000. It can be any characters here.</p> <p><a href=\"/glossary#\"><strong>examples</strong></a>: examples</p> <p><a href=\"/glossary#\"><strong>maxLength</strong></a>: maxLength</p> <p><a href=\"/glossary#\"><strong>minLength</strong></a>: minLength</p> <p><a href=\"/glossary#\"><strong>properties</strong></a>: properties</p> <p><a href=\"/glossary#\"><strong>required</strong></a>: required</p> <p><a href=\"/glossary#\"><strong>title</strong></a>: Dr.</p> <p><a href=\"/glossary#type\"><strong>type</strong></a>:</p> <p><a href=\"/glossary#\"><strong>xxx_id</strong></a>: xxx_id</p> <p><strong>JSON response body fields:</strong></p> <p><a href=\"/glossary#\"><strong>$schema</strong></a>: $schema</p> <p><a href=\"/glossary#\"><strong>additionalProperties</strong></a>: additionalProperties</p> <p><a href=\"/glossary#description\"><strong>description</strong></a>: Description of the object. Maximum length is 2000. It can be any characters here.</p> <p><a href=\"/glossary#\"><strong>examples</strong></a>: examples</p> <p><a href=\"/glossary#\"><strong>json_schema</strong></a>: json_schema</p> <p><a href=\"/glossary#\"><strong>maxLength</strong></a>: maxLength</p> <p><a href=\"/glossary#\"><strong>minLength</strong></a>: minLength</p> <p><a href=\"/glossary#\"><strong>operation_id</strong></a>: OBPv6.0.0-getBanks</p> <p><a href=\"/glossary#\"><strong>properties</strong></a>: properties</p> <p><a href=\"/glossary#\"><strong>required</strong></a>: required</p> <p><a href=\"/glossary#\"><strong>title</strong></a>: Dr.</p> <p><a href=\"/glossary#type\"><strong>type</strong></a>:</p> <p><a href=\"/glossary#\"><strong>xxx_id</strong></a>: xxx_id</p> 
 
         :param operationid: The OPERATIONID identifier (required)
         :type operationid: str
-        :param obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: Request body (required)
-        :type obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItemsPropertiesJsonSchema
+        :param get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: Request body (required)
+        :type get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInnerJsonSchema
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
                                  timeout. It can also be a pair (tuple) of
@@ -160,9 +160,9 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_create_json_schema_validation_serialize(
+        _param = self._create_json_schema_validation_serialize(
             operationid=operationid,
-            obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema=obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema,
+            get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema=get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema,
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -170,7 +170,7 @@ class JSONSchemaValidationApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems",
+            '200': "GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -185,10 +185,10 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_create_json_schema_validation_without_preload_content(
+    def create_json_schema_validation_without_preload_content(
         self,
         operationid: Annotated[StrictStr, Field(description="The OPERATIONID identifier")],
-        obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: Annotated[OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItemsPropertiesJsonSchema, Field(description="Request body")],
+        get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: Annotated[GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInnerJsonSchema, Field(description="Request body")],
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -208,8 +208,8 @@ class JSONSchemaValidationApi:
 
         :param operationid: The OPERATIONID identifier (required)
         :type operationid: str
-        :param obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: Request body (required)
-        :type obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItemsPropertiesJsonSchema
+        :param get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: Request body (required)
+        :type get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInnerJsonSchema
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
                                  timeout. It can also be a pair (tuple) of
@@ -232,9 +232,9 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_create_json_schema_validation_serialize(
+        _param = self._create_json_schema_validation_serialize(
             operationid=operationid,
-            obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema=obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema,
+            get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema=get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema,
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -242,7 +242,7 @@ class JSONSchemaValidationApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems",
+            '200': "GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -252,10 +252,10 @@ class JSONSchemaValidationApi:
         return response_data.response
 
 
-    def _o_bpv4_0_0_create_json_schema_validation_serialize(
+    def _create_json_schema_validation_serialize(
         self,
         operationid,
-        obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema,
+        get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema,
         _request_auth,
         _content_type,
         _headers,
@@ -283,8 +283,8 @@ class JSONSchemaValidationApi:
         # process the header parameters
         # process the form parameters
         # process the body parameter
-        if obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema is not None:
-            _body_params = obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema
+        if get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema is not None:
+            _body_params = get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema
 
 
         # set the HTTP header `Accept`
@@ -335,7 +335,7 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_delete_json_schema_validation(
+    def delete_json_schema_validation(
         self,
         operationid: Annotated[StrictStr, Field(description="The OPERATIONID identifier")],
         _request_timeout: Union[
@@ -379,7 +379,7 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_delete_json_schema_validation_serialize(
+        _param = self._delete_json_schema_validation_serialize(
             operationid=operationid,
             _request_auth=_request_auth,
             _content_type=_content_type,
@@ -403,7 +403,7 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_delete_json_schema_validation_with_http_info(
+    def delete_json_schema_validation_with_http_info(
         self,
         operationid: Annotated[StrictStr, Field(description="The OPERATIONID identifier")],
         _request_timeout: Union[
@@ -447,7 +447,7 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_delete_json_schema_validation_serialize(
+        _param = self._delete_json_schema_validation_serialize(
             operationid=operationid,
             _request_auth=_request_auth,
             _content_type=_content_type,
@@ -471,7 +471,7 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_delete_json_schema_validation_without_preload_content(
+    def delete_json_schema_validation_without_preload_content(
         self,
         operationid: Annotated[StrictStr, Field(description="The OPERATIONID identifier")],
         _request_timeout: Union[
@@ -515,7 +515,7 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_delete_json_schema_validation_serialize(
+        _param = self._delete_json_schema_validation_serialize(
             operationid=operationid,
             _request_auth=_request_auth,
             _content_type=_content_type,
@@ -534,7 +534,7 @@ class JSONSchemaValidationApi:
         return response_data.response
 
 
-    def _o_bpv4_0_0_delete_json_schema_validation_serialize(
+    def _delete_json_schema_validation_serialize(
         self,
         operationid,
         _request_auth,
@@ -594,7 +594,7 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_get_all_json_schema_validations(
+    def get_all_json_schema_validations(
         self,
         _request_timeout: Union[
             None,
@@ -608,7 +608,7 @@ class JSONSchemaValidationApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> OBPv400GetAllJsonSchemaValidationsPublic200Response:
+    ) -> GetAllJsonSchemaValidationsPublic200Response:
         """Get all JSON Schema Validations
 
         <p>Get all JSON Schema Validations.</p> <p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p> <p><strong>JSON response body fields:</strong></p> <p><a href=\"/glossary#\"><strong>$schema</strong></a>: $schema</p> <p><a href=\"/glossary#\"><strong>additionalProperties</strong></a>: additionalProperties</p> <p><a href=\"/glossary#description\"><strong>description</strong></a>: Description of the object. Maximum length is 2000. It can be any characters here.</p> <p><a href=\"/glossary#\"><strong>examples</strong></a>: examples</p> <p><a href=\"/glossary#\"><strong>json_schema</strong></a>: json_schema</p> <p><a href=\"/glossary#\"><strong>maxLength</strong></a>: maxLength</p> <p><a href=\"/glossary#\"><strong>minLength</strong></a>: minLength</p> <p><a href=\"/glossary#\"><strong>operation_id</strong></a>: OBPv6.0.0-getBanks</p> <p><a href=\"/glossary#\"><strong>properties</strong></a>: properties</p> <p><a href=\"/glossary#\"><strong>required</strong></a>: required</p> <p><a href=\"/glossary#\"><strong>title</strong></a>: Dr.</p> <p><a href=\"/glossary#type\"><strong>type</strong></a>:</p> <p><a href=\"/glossary#\"><strong>xxx_id</strong></a>: xxx_id</p> 
@@ -635,7 +635,7 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_get_all_json_schema_validations_serialize(
+        _param = self._get_all_json_schema_validations_serialize(
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -643,7 +643,7 @@ class JSONSchemaValidationApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetAllJsonSchemaValidationsPublic200Response",
+            '200': "GetAllJsonSchemaValidationsPublic200Response",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -658,7 +658,7 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_get_all_json_schema_validations_with_http_info(
+    def get_all_json_schema_validations_with_http_info(
         self,
         _request_timeout: Union[
             None,
@@ -672,7 +672,7 @@ class JSONSchemaValidationApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> ApiResponse[OBPv400GetAllJsonSchemaValidationsPublic200Response]:
+    ) -> ApiResponse[GetAllJsonSchemaValidationsPublic200Response]:
         """Get all JSON Schema Validations
 
         <p>Get all JSON Schema Validations.</p> <p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p> <p><strong>JSON response body fields:</strong></p> <p><a href=\"/glossary#\"><strong>$schema</strong></a>: $schema</p> <p><a href=\"/glossary#\"><strong>additionalProperties</strong></a>: additionalProperties</p> <p><a href=\"/glossary#description\"><strong>description</strong></a>: Description of the object. Maximum length is 2000. It can be any characters here.</p> <p><a href=\"/glossary#\"><strong>examples</strong></a>: examples</p> <p><a href=\"/glossary#\"><strong>json_schema</strong></a>: json_schema</p> <p><a href=\"/glossary#\"><strong>maxLength</strong></a>: maxLength</p> <p><a href=\"/glossary#\"><strong>minLength</strong></a>: minLength</p> <p><a href=\"/glossary#\"><strong>operation_id</strong></a>: OBPv6.0.0-getBanks</p> <p><a href=\"/glossary#\"><strong>properties</strong></a>: properties</p> <p><a href=\"/glossary#\"><strong>required</strong></a>: required</p> <p><a href=\"/glossary#\"><strong>title</strong></a>: Dr.</p> <p><a href=\"/glossary#type\"><strong>type</strong></a>:</p> <p><a href=\"/glossary#\"><strong>xxx_id</strong></a>: xxx_id</p> 
@@ -699,7 +699,7 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_get_all_json_schema_validations_serialize(
+        _param = self._get_all_json_schema_validations_serialize(
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -707,7 +707,7 @@ class JSONSchemaValidationApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetAllJsonSchemaValidationsPublic200Response",
+            '200': "GetAllJsonSchemaValidationsPublic200Response",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -722,7 +722,7 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_get_all_json_schema_validations_without_preload_content(
+    def get_all_json_schema_validations_without_preload_content(
         self,
         _request_timeout: Union[
             None,
@@ -763,7 +763,7 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_get_all_json_schema_validations_serialize(
+        _param = self._get_all_json_schema_validations_serialize(
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -771,7 +771,7 @@ class JSONSchemaValidationApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetAllJsonSchemaValidationsPublic200Response",
+            '200': "GetAllJsonSchemaValidationsPublic200Response",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -781,7 +781,7 @@ class JSONSchemaValidationApi:
         return response_data.response
 
 
-    def _o_bpv4_0_0_get_all_json_schema_validations_serialize(
+    def _get_all_json_schema_validations_serialize(
         self,
         _request_auth,
         _content_type,
@@ -845,7 +845,7 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_get_all_json_schema_validations_public(
+    def get_all_json_schema_validations_public(
         self,
         _request_timeout: Union[
             None,
@@ -859,7 +859,7 @@ class JSONSchemaValidationApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> OBPv400GetAllJsonSchemaValidationsPublic200Response:
+    ) -> GetAllJsonSchemaValidationsPublic200Response:
         """Get all JSON Schema Validations - public
 
         <p>Get all JSON Schema Validations - public.</p> <p>User Authentication is Optional. The User need not be logged in.</p> <p><strong>JSON response body fields:</strong></p> <p><a href=\"/glossary#\"><strong>$schema</strong></a>: $schema</p> <p><a href=\"/glossary#\"><strong>additionalProperties</strong></a>: additionalProperties</p> <p><a href=\"/glossary#description\"><strong>description</strong></a>: Description of the object. Maximum length is 2000. It can be any characters here.</p> <p><a href=\"/glossary#\"><strong>examples</strong></a>: examples</p> <p><a href=\"/glossary#\"><strong>json_schema</strong></a>: json_schema</p> <p><a href=\"/glossary#\"><strong>maxLength</strong></a>: maxLength</p> <p><a href=\"/glossary#\"><strong>minLength</strong></a>: minLength</p> <p><a href=\"/glossary#\"><strong>operation_id</strong></a>: OBPv6.0.0-getBanks</p> <p><a href=\"/glossary#\"><strong>properties</strong></a>: properties</p> <p><a href=\"/glossary#\"><strong>required</strong></a>: required</p> <p><a href=\"/glossary#\"><strong>title</strong></a>: Dr.</p> <p><a href=\"/glossary#type\"><strong>type</strong></a>:</p> <p><a href=\"/glossary#\"><strong>xxx_id</strong></a>: xxx_id</p> 
@@ -886,7 +886,7 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_get_all_json_schema_validations_public_serialize(
+        _param = self._get_all_json_schema_validations_public_serialize(
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -894,7 +894,7 @@ class JSONSchemaValidationApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetAllJsonSchemaValidationsPublic200Response",
+            '200': "GetAllJsonSchemaValidationsPublic200Response",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -909,7 +909,7 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_get_all_json_schema_validations_public_with_http_info(
+    def get_all_json_schema_validations_public_with_http_info(
         self,
         _request_timeout: Union[
             None,
@@ -923,7 +923,7 @@ class JSONSchemaValidationApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> ApiResponse[OBPv400GetAllJsonSchemaValidationsPublic200Response]:
+    ) -> ApiResponse[GetAllJsonSchemaValidationsPublic200Response]:
         """Get all JSON Schema Validations - public
 
         <p>Get all JSON Schema Validations - public.</p> <p>User Authentication is Optional. The User need not be logged in.</p> <p><strong>JSON response body fields:</strong></p> <p><a href=\"/glossary#\"><strong>$schema</strong></a>: $schema</p> <p><a href=\"/glossary#\"><strong>additionalProperties</strong></a>: additionalProperties</p> <p><a href=\"/glossary#description\"><strong>description</strong></a>: Description of the object. Maximum length is 2000. It can be any characters here.</p> <p><a href=\"/glossary#\"><strong>examples</strong></a>: examples</p> <p><a href=\"/glossary#\"><strong>json_schema</strong></a>: json_schema</p> <p><a href=\"/glossary#\"><strong>maxLength</strong></a>: maxLength</p> <p><a href=\"/glossary#\"><strong>minLength</strong></a>: minLength</p> <p><a href=\"/glossary#\"><strong>operation_id</strong></a>: OBPv6.0.0-getBanks</p> <p><a href=\"/glossary#\"><strong>properties</strong></a>: properties</p> <p><a href=\"/glossary#\"><strong>required</strong></a>: required</p> <p><a href=\"/glossary#\"><strong>title</strong></a>: Dr.</p> <p><a href=\"/glossary#type\"><strong>type</strong></a>:</p> <p><a href=\"/glossary#\"><strong>xxx_id</strong></a>: xxx_id</p> 
@@ -950,7 +950,7 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_get_all_json_schema_validations_public_serialize(
+        _param = self._get_all_json_schema_validations_public_serialize(
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -958,7 +958,7 @@ class JSONSchemaValidationApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetAllJsonSchemaValidationsPublic200Response",
+            '200': "GetAllJsonSchemaValidationsPublic200Response",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -973,7 +973,7 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_get_all_json_schema_validations_public_without_preload_content(
+    def get_all_json_schema_validations_public_without_preload_content(
         self,
         _request_timeout: Union[
             None,
@@ -1014,7 +1014,7 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_get_all_json_schema_validations_public_serialize(
+        _param = self._get_all_json_schema_validations_public_serialize(
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -1022,7 +1022,7 @@ class JSONSchemaValidationApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetAllJsonSchemaValidationsPublic200Response",
+            '200': "GetAllJsonSchemaValidationsPublic200Response",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -1032,7 +1032,7 @@ class JSONSchemaValidationApi:
         return response_data.response
 
 
-    def _o_bpv4_0_0_get_all_json_schema_validations_public_serialize(
+    def _get_all_json_schema_validations_public_serialize(
         self,
         _request_auth,
         _content_type,
@@ -1093,7 +1093,7 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_get_json_schema_validation(
+    def get_json_schema_validation(
         self,
         operationid: Annotated[StrictStr, Field(description="The OPERATIONID identifier")],
         _request_timeout: Union[
@@ -1108,7 +1108,7 @@ class JSONSchemaValidationApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems:
+    ) -> GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner:
         """Get a JSON Schema Validation
 
         <p>Get a JSON Schema Validation by operation_id.</p> <p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p> <p><strong>URL Parameters:</strong></p> <p><a href=\"/glossary#\">OPERATION_ID</a>: OBPv6.0.0-getBanks</p> <p><strong>JSON response body fields:</strong></p> <p><a href=\"/glossary#\"><strong>$schema</strong></a>: $schema</p> <p><a href=\"/glossary#\"><strong>additionalProperties</strong></a>: additionalProperties</p> <p><a href=\"/glossary#description\"><strong>description</strong></a>: Description of the object. Maximum length is 2000. It can be any characters here.</p> <p><a href=\"/glossary#\"><strong>examples</strong></a>: examples</p> <p><a href=\"/glossary#\"><strong>json_schema</strong></a>: json_schema</p> <p><a href=\"/glossary#\"><strong>maxLength</strong></a>: maxLength</p> <p><a href=\"/glossary#\"><strong>minLength</strong></a>: minLength</p> <p><a href=\"/glossary#\"><strong>operation_id</strong></a>: OBPv6.0.0-getBanks</p> <p><a href=\"/glossary#\"><strong>properties</strong></a>: properties</p> <p><a href=\"/glossary#\"><strong>required</strong></a>: required</p> <p><a href=\"/glossary#\"><strong>title</strong></a>: Dr.</p> <p><a href=\"/glossary#type\"><strong>type</strong></a>:</p> <p><a href=\"/glossary#\"><strong>xxx_id</strong></a>: xxx_id</p> 
@@ -1137,7 +1137,7 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_get_json_schema_validation_serialize(
+        _param = self._get_json_schema_validation_serialize(
             operationid=operationid,
             _request_auth=_request_auth,
             _content_type=_content_type,
@@ -1146,7 +1146,7 @@ class JSONSchemaValidationApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems",
+            '200': "GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -1161,7 +1161,7 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_get_json_schema_validation_with_http_info(
+    def get_json_schema_validation_with_http_info(
         self,
         operationid: Annotated[StrictStr, Field(description="The OPERATIONID identifier")],
         _request_timeout: Union[
@@ -1176,7 +1176,7 @@ class JSONSchemaValidationApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> ApiResponse[OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems]:
+    ) -> ApiResponse[GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner]:
         """Get a JSON Schema Validation
 
         <p>Get a JSON Schema Validation by operation_id.</p> <p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p> <p><strong>URL Parameters:</strong></p> <p><a href=\"/glossary#\">OPERATION_ID</a>: OBPv6.0.0-getBanks</p> <p><strong>JSON response body fields:</strong></p> <p><a href=\"/glossary#\"><strong>$schema</strong></a>: $schema</p> <p><a href=\"/glossary#\"><strong>additionalProperties</strong></a>: additionalProperties</p> <p><a href=\"/glossary#description\"><strong>description</strong></a>: Description of the object. Maximum length is 2000. It can be any characters here.</p> <p><a href=\"/glossary#\"><strong>examples</strong></a>: examples</p> <p><a href=\"/glossary#\"><strong>json_schema</strong></a>: json_schema</p> <p><a href=\"/glossary#\"><strong>maxLength</strong></a>: maxLength</p> <p><a href=\"/glossary#\"><strong>minLength</strong></a>: minLength</p> <p><a href=\"/glossary#\"><strong>operation_id</strong></a>: OBPv6.0.0-getBanks</p> <p><a href=\"/glossary#\"><strong>properties</strong></a>: properties</p> <p><a href=\"/glossary#\"><strong>required</strong></a>: required</p> <p><a href=\"/glossary#\"><strong>title</strong></a>: Dr.</p> <p><a href=\"/glossary#type\"><strong>type</strong></a>:</p> <p><a href=\"/glossary#\"><strong>xxx_id</strong></a>: xxx_id</p> 
@@ -1205,7 +1205,7 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_get_json_schema_validation_serialize(
+        _param = self._get_json_schema_validation_serialize(
             operationid=operationid,
             _request_auth=_request_auth,
             _content_type=_content_type,
@@ -1214,7 +1214,7 @@ class JSONSchemaValidationApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems",
+            '200': "GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -1229,7 +1229,7 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_get_json_schema_validation_without_preload_content(
+    def get_json_schema_validation_without_preload_content(
         self,
         operationid: Annotated[StrictStr, Field(description="The OPERATIONID identifier")],
         _request_timeout: Union[
@@ -1273,7 +1273,7 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_get_json_schema_validation_serialize(
+        _param = self._get_json_schema_validation_serialize(
             operationid=operationid,
             _request_auth=_request_auth,
             _content_type=_content_type,
@@ -1282,7 +1282,7 @@ class JSONSchemaValidationApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems",
+            '200': "GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -1292,7 +1292,7 @@ class JSONSchemaValidationApi:
         return response_data.response
 
 
-    def _o_bpv4_0_0_get_json_schema_validation_serialize(
+    def _get_json_schema_validation_serialize(
         self,
         operationid,
         _request_auth,
@@ -1359,10 +1359,10 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_update_json_schema_validation(
+    def update_json_schema_validation(
         self,
         operationid: Annotated[StrictStr, Field(description="The OPERATIONID identifier")],
-        obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: Annotated[OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItemsPropertiesJsonSchema, Field(description="Request body")],
+        get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: Annotated[GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInnerJsonSchema, Field(description="Request body")],
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -1375,15 +1375,15 @@ class JSONSchemaValidationApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems:
+    ) -> GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner:
         """Update a JSON Schema Validation
 
         <p>Update a JSON Schema Validation.</p> <p>Introduction:</p>   <p>JSON Schema is &quot;a vocabulary that allows you to annotate and validate JSON documents&quot;.</p> <p>By applying JSON Schema Validation to your OBP endpoints you can constrain POST and PUT request bodies. For example, you can set minimum / maximum lengths of fields and constrain values to certain lists or regular expressions.</p> <p>See <a href=\"https://json-schema.org/\">JSONSchema.org</a> for more information about the JSON Schema standard.</p> <p>To create a JSON Schema from an any JSON Request body you can use <a href=\"https://jsonschema.net/app/schemas/0\">JSON Schema Net</a></p> <p>(The video link below shows how to use that)</p> <p>Note: OBP Dynamic Entities also use JSON Schema Validation so you don't need to additionally wrap the resulting endpoints with extra JSON Schema Validation but you could do.</p> <p>You can apply JSON schema validations to any OBP endpoint's request body using the POST and PUT endpoints listed in the link below.</p> <p>PLEASE SEE the following video explanation: <a href=\"https://vimeo.com/485287014\">JSON schema validation of request for Static and Dynamic Endpoints and Entities</a></p> <p>To use this endpoint, please supply a valid json-schema in the request body.</p> <p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p> <p><strong>URL Parameters:</strong></p> <p><a href=\"/glossary#\">OPERATION_ID</a>: OBPv6.0.0-getBanks</p> <p><strong>JSON response body fields:</strong></p> <p><a href=\"/glossary#\"><strong>$schema</strong></a>: $schema</p> <p><a href=\"/glossary#\"><strong>additionalProperties</strong></a>: additionalProperties</p> <p><a href=\"/glossary#description\"><strong>description</strong></a>: Description of the object. Maximum length is 2000. It can be any characters here.</p> <p><a href=\"/glossary#\"><strong>examples</strong></a>: examples</p> <p><a href=\"/glossary#\"><strong>json_schema</strong></a>: json_schema</p> <p><a href=\"/glossary#\"><strong>maxLength</strong></a>: maxLength</p> <p><a href=\"/glossary#\"><strong>minLength</strong></a>: minLength</p> <p><a href=\"/glossary#\"><strong>operation_id</strong></a>: OBPv6.0.0-getBanks</p> <p><a href=\"/glossary#\"><strong>properties</strong></a>: properties</p> <p><a href=\"/glossary#\"><strong>required</strong></a>: required</p> <p><a href=\"/glossary#\"><strong>title</strong></a>: Dr.</p> <p><a href=\"/glossary#type\"><strong>type</strong></a>:</p> <p><a href=\"/glossary#\"><strong>xxx_id</strong></a>: xxx_id</p> 
 
         :param operationid: The OPERATIONID identifier (required)
         :type operationid: str
-        :param obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: Request body (required)
-        :type obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItemsPropertiesJsonSchema
+        :param get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: Request body (required)
+        :type get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInnerJsonSchema
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
                                  timeout. It can also be a pair (tuple) of
@@ -1406,9 +1406,9 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_update_json_schema_validation_serialize(
+        _param = self._update_json_schema_validation_serialize(
             operationid=operationid,
-            obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema=obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema,
+            get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema=get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema,
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -1416,7 +1416,7 @@ class JSONSchemaValidationApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems",
+            '200': "GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -1431,10 +1431,10 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_update_json_schema_validation_with_http_info(
+    def update_json_schema_validation_with_http_info(
         self,
         operationid: Annotated[StrictStr, Field(description="The OPERATIONID identifier")],
-        obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: Annotated[OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItemsPropertiesJsonSchema, Field(description="Request body")],
+        get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: Annotated[GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInnerJsonSchema, Field(description="Request body")],
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -1447,15 +1447,15 @@ class JSONSchemaValidationApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> ApiResponse[OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems]:
+    ) -> ApiResponse[GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner]:
         """Update a JSON Schema Validation
 
         <p>Update a JSON Schema Validation.</p> <p>Introduction:</p>   <p>JSON Schema is &quot;a vocabulary that allows you to annotate and validate JSON documents&quot;.</p> <p>By applying JSON Schema Validation to your OBP endpoints you can constrain POST and PUT request bodies. For example, you can set minimum / maximum lengths of fields and constrain values to certain lists or regular expressions.</p> <p>See <a href=\"https://json-schema.org/\">JSONSchema.org</a> for more information about the JSON Schema standard.</p> <p>To create a JSON Schema from an any JSON Request body you can use <a href=\"https://jsonschema.net/app/schemas/0\">JSON Schema Net</a></p> <p>(The video link below shows how to use that)</p> <p>Note: OBP Dynamic Entities also use JSON Schema Validation so you don't need to additionally wrap the resulting endpoints with extra JSON Schema Validation but you could do.</p> <p>You can apply JSON schema validations to any OBP endpoint's request body using the POST and PUT endpoints listed in the link below.</p> <p>PLEASE SEE the following video explanation: <a href=\"https://vimeo.com/485287014\">JSON schema validation of request for Static and Dynamic Endpoints and Entities</a></p> <p>To use this endpoint, please supply a valid json-schema in the request body.</p> <p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p> <p><strong>URL Parameters:</strong></p> <p><a href=\"/glossary#\">OPERATION_ID</a>: OBPv6.0.0-getBanks</p> <p><strong>JSON response body fields:</strong></p> <p><a href=\"/glossary#\"><strong>$schema</strong></a>: $schema</p> <p><a href=\"/glossary#\"><strong>additionalProperties</strong></a>: additionalProperties</p> <p><a href=\"/glossary#description\"><strong>description</strong></a>: Description of the object. Maximum length is 2000. It can be any characters here.</p> <p><a href=\"/glossary#\"><strong>examples</strong></a>: examples</p> <p><a href=\"/glossary#\"><strong>json_schema</strong></a>: json_schema</p> <p><a href=\"/glossary#\"><strong>maxLength</strong></a>: maxLength</p> <p><a href=\"/glossary#\"><strong>minLength</strong></a>: minLength</p> <p><a href=\"/glossary#\"><strong>operation_id</strong></a>: OBPv6.0.0-getBanks</p> <p><a href=\"/glossary#\"><strong>properties</strong></a>: properties</p> <p><a href=\"/glossary#\"><strong>required</strong></a>: required</p> <p><a href=\"/glossary#\"><strong>title</strong></a>: Dr.</p> <p><a href=\"/glossary#type\"><strong>type</strong></a>:</p> <p><a href=\"/glossary#\"><strong>xxx_id</strong></a>: xxx_id</p> 
 
         :param operationid: The OPERATIONID identifier (required)
         :type operationid: str
-        :param obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: Request body (required)
-        :type obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItemsPropertiesJsonSchema
+        :param get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: Request body (required)
+        :type get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInnerJsonSchema
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
                                  timeout. It can also be a pair (tuple) of
@@ -1478,9 +1478,9 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_update_json_schema_validation_serialize(
+        _param = self._update_json_schema_validation_serialize(
             operationid=operationid,
-            obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema=obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema,
+            get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema=get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema,
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -1488,7 +1488,7 @@ class JSONSchemaValidationApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems",
+            '200': "GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -1503,10 +1503,10 @@ class JSONSchemaValidationApi:
 
 
     @validate_call
-    def o_bpv4_0_0_update_json_schema_validation_without_preload_content(
+    def update_json_schema_validation_without_preload_content(
         self,
         operationid: Annotated[StrictStr, Field(description="The OPERATIONID identifier")],
-        obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: Annotated[OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItemsPropertiesJsonSchema, Field(description="Request body")],
+        get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: Annotated[GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInnerJsonSchema, Field(description="Request body")],
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -1526,8 +1526,8 @@ class JSONSchemaValidationApi:
 
         :param operationid: The OPERATIONID identifier (required)
         :type operationid: str
-        :param obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: Request body (required)
-        :type obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema: OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItemsPropertiesJsonSchema
+        :param get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: Request body (required)
+        :type get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema: GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInnerJsonSchema
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
                                  timeout. It can also be a pair (tuple) of
@@ -1550,9 +1550,9 @@ class JSONSchemaValidationApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv4_0_0_update_json_schema_validation_serialize(
+        _param = self._update_json_schema_validation_serialize(
             operationid=operationid,
-            obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema=obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema,
+            get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema=get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema,
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -1560,7 +1560,7 @@ class JSONSchemaValidationApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetAllJsonSchemaValidationsPublic200ResponsePropertiesJsonSchemaValidationsItems",
+            '200': "GetAllJsonSchemaValidationsPublic200ResponseJsonSchemaValidationsInner",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -1570,10 +1570,10 @@ class JSONSchemaValidationApi:
         return response_data.response
 
 
-    def _o_bpv4_0_0_update_json_schema_validation_serialize(
+    def _update_json_schema_validation_serialize(
         self,
         operationid,
-        obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema,
+        get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema,
         _request_auth,
         _content_type,
         _headers,
@@ -1601,8 +1601,8 @@ class JSONSchemaValidationApi:
         # process the header parameters
         # process the form parameters
         # process the body parameter
-        if obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema is not None:
-            _body_params = obpv400_get_all_json_schema_validations_public200_response_properties_json_schema_validations_items_properties_json_schema
+        if get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema is not None:
+            _body_params = get_all_json_schema_validations_public200_response_json_schema_validations_inner_json_schema
 
 
         # set the HTTP header `Accept`

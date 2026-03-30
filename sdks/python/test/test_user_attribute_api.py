@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,71 +27,71 @@ class TestUserAttributeApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv6_0_0_create_personal_data_field(self) -> None:
-        """Test case for o_bpv6_0_0_create_personal_data_field
+    def test_create_personal_data_field(self) -> None:
+        """Test case for create_personal_data_field
 
         Create Personal Data Field
         """
         pass
 
-    def test_o_bpv6_0_0_create_user_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_create_user_attribute
+    def test_create_user_attribute(self) -> None:
+        """Test case for create_user_attribute
 
         Create User Attribute
         """
         pass
 
-    def test_o_bpv6_0_0_delete_personal_data_field(self) -> None:
-        """Test case for o_bpv6_0_0_delete_personal_data_field
+    def test_delete_personal_data_field(self) -> None:
+        """Test case for delete_personal_data_field
 
         Delete Personal Data Field
         """
         pass
 
-    def test_o_bpv6_0_0_delete_user_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_delete_user_attribute
+    def test_delete_user_attribute(self) -> None:
+        """Test case for delete_user_attribute
 
         Delete User Attribute
         """
         pass
 
-    def test_o_bpv6_0_0_get_personal_data_field_by_id(self) -> None:
-        """Test case for o_bpv6_0_0_get_personal_data_field_by_id
+    def test_get_personal_data_field_by_id(self) -> None:
+        """Test case for get_personal_data_field_by_id
 
         Get Personal Data Field By Id
         """
         pass
 
-    def test_o_bpv6_0_0_get_personal_data_fields(self) -> None:
-        """Test case for o_bpv6_0_0_get_personal_data_fields
+    def test_get_personal_data_fields(self) -> None:
+        """Test case for get_personal_data_fields
 
         Get Personal Data Fields
         """
         pass
 
-    def test_o_bpv6_0_0_get_user_attribute_by_id(self) -> None:
-        """Test case for o_bpv6_0_0_get_user_attribute_by_id
+    def test_get_user_attribute_by_id(self) -> None:
+        """Test case for get_user_attribute_by_id
 
         Get User Attribute By Id
         """
         pass
 
-    def test_o_bpv6_0_0_get_user_attributes(self) -> None:
-        """Test case for o_bpv6_0_0_get_user_attributes
+    def test_get_user_attributes(self) -> None:
+        """Test case for get_user_attributes
 
         Get User Attributes
         """
         pass
 
-    def test_o_bpv6_0_0_update_personal_data_field(self) -> None:
-        """Test case for o_bpv6_0_0_update_personal_data_field
+    def test_update_personal_data_field(self) -> None:
+        """Test case for update_personal_data_field
 
         Update Personal Data Field
         """
         pass
 
-    def test_o_bpv6_0_0_update_user_attribute(self) -> None:
-        """Test case for o_bpv6_0_0_update_user_attribute
+    def test_update_user_attribute(self) -> None:
+        """Test case for update_user_attribute
 
         Update User Attribute
         """

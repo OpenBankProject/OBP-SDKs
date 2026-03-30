@@ -1,15 +1,15 @@
 # obp_python.OnboardingApi
 
-All URIs are relative to *https://apisandbox.openbankproject.com*
+All URIs are relative to *http://127.0.0.1:8080*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**o_bpv5_0_0_create_account**](OnboardingApi.md#o_bpv5_0_0_create_account) | **PUT** /obp/v5.0.0/banks/{bankid}/accounts/{accountid} | Create Account (PUT)
-[**o_bpv6_0_0_create_user**](OnboardingApi.md#o_bpv6_0_0_create_user) | **POST** /obp/v6.0.0/users | Create User (v6.0.0)
+[**create_account**](OnboardingApi.md#create_account) | **PUT** /obp/v5.0.0/banks/{bankid}/accounts/{accountid} | Create Account (PUT)
+[**create_user**](OnboardingApi.md#create_user) | **POST** /obp/v6.0.0/users | Create User (v6.0.0)
 
 
-# **o_bpv5_0_0_create_account**
-> OBPv400AddAccount200Response o_bpv5_0_0_create_account(bankid, accountid, obpv400_add_account_request)
+# **create_account**
+> AddAccount200Response create_account(bankid, accountid, add_account_request)
 
 Create Account (PUT)
 
@@ -52,15 +52,15 @@ If the 'product_code' matches a product_code from Product, account attributes wi
 
 ```python
 import obp_python
-from obp_python.models.obpv400_add_account200_response import OBPv400AddAccount200Response
-from obp_python.models.obpv400_add_account_request import OBPv400AddAccountRequest
+from obp_python.models.add_account200_response import AddAccount200Response
+from obp_python.models.add_account_request import AddAccountRequest
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -88,15 +88,15 @@ with obp_python.ApiClient(configuration) as api_client:
     api_instance = obp_python.OnboardingApi(api_client)
     bankid = 'bankid_example' # str | The BANKID identifier
     accountid = 'accountid_example' # str | The ACCOUNTID identifier
-    obpv400_add_account_request = {type=object, properties={account_routings={type=array, items={type=object, properties={address={type=string}, scheme={type=string}}}}, product_code={type=string}, label={type=string}, balance={type=object, properties={currency={type=string}, amount={type=string}}}, branch_id={type=string}, user_id={type=string}}} # OBPv400AddAccountRequest | Request body
+    add_account_request = {type=object, properties={account_routings={type=array, items={type=object, properties={address={type=string}, scheme={type=string}}}}, product_code={type=string}, label={type=string}, balance={type=object, properties={currency={type=string}, amount={type=string}}}, branch_id={type=string}, user_id={type=string}}} # AddAccountRequest | Request body
 
     try:
         # Create Account (PUT)
-        api_response = api_instance.o_bpv5_0_0_create_account(bankid, accountid, obpv400_add_account_request)
-        print("The response of OnboardingApi->o_bpv5_0_0_create_account:\n")
+        api_response = api_instance.create_account(bankid, accountid, add_account_request)
+        print("The response of OnboardingApi->create_account:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling OnboardingApi->o_bpv5_0_0_create_account: %s\n" % e)
+        print("Exception when calling OnboardingApi->create_account: %s\n" % e)
 ```
 
 
@@ -108,11 +108,11 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **bankid** | **str**| The BANKID identifier | 
  **accountid** | **str**| The ACCOUNTID identifier | 
- **obpv400_add_account_request** | [**OBPv400AddAccountRequest**](OBPv400AddAccountRequest.md)| Request body | 
+ **add_account_request** | [**AddAccountRequest**](AddAccountRequest.md)| Request body | 
 
 ### Return type
 
-[**OBPv400AddAccount200Response**](OBPv400AddAccount200Response.md)
+[**AddAccount200Response**](AddAccount200Response.md)
 
 ### Authorization
 
@@ -133,8 +133,8 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv6_0_0_create_user**
-> OBPv600VerifyUserCredentials200Response o_bpv6_0_0_create_user(obpv600_create_user_request)
+# **create_user**
+> VerifyUserCredentials200Response create_user(create_user_request)
 
 Create User (v6.0.0)
 
@@ -156,14 +156,14 @@ No authorisation required.</p>
 in the email before they can log in, even though entitlements are already granted.</p>
 <p>User Authentication is Optional. The User need not be logged in.</p>
 <p><strong>JSON request body fields:</strong></p>
-<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#109;&#x61;&#x69;&#x6c;&#x74;o&#x3a;&#102;&#101;&#108;&#105;&#x78;s&#109;&#105;&#x74;&#x68;&#x40;&#x65;&#120;&#x61;&#x6d;ple&#46;co&#x6d;">&#x66;&#x65;&#x6c;&#105;&#120;&#x73;&#x6d;it&#x68;&#x40;&#x65;&#120;&#97;&#109;&#112;&#108;&#x65;&#x2e;&#99;&#111;&#x6d;</a></p>
+<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#109;&#97;i&#108;&#116;&#x6f;:&#102;&#101;&#108;&#x69;&#120;s&#109;ith&#64;&#x65;&#x78;&#x61;m&#x70;le&#46;&#99;&#111;&#109;">f&#101;&#108;&#105;&#x78;&#x73;&#x6d;&#x69;&#116;&#104;@&#x65;&#120;a&#x6d;&#x70;l&#101;&#46;&#99;o&#109;</a></p>
 <p><a href="/glossary#first_name"><strong>first_name</strong></a>: Tom</p>
 <p><a href="/glossary#last_name"><strong>last_name</strong></a>: Smith</p>
-<p><a href="/glossary#"><strong>password</strong></a>: password</p>
+<p><a href="/glossary#"><strong>password</strong></a>: passwordpasswordpassword</p>
 <p><a href="/glossary#"><strong>username</strong></a>: felixsmith</p>
 <p><strong>JSON response body fields:</strong></p>
 <p><a href="/glossary#"><strong>bank_id</strong></a>: gh.29.uk</p>
-<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#109;&#97;&#x69;&#108;&#x74;o&#58;&#x66;&#101;&#108;&#105;&#120;&#x73;mi&#x74;&#104;&#x40;e&#x78;&#97;&#109;&#112;&#108;&#101;&#x2e;&#x63;&#111;&#x6d;">&#102;&#x65;li&#x78;&#115;&#109;i&#x74;&#104;&#64;&#101;&#x78;&#97;&#109;&#x70;&#x6c;&#x65;&#x2e;&#99;&#111;&#109;</a></p>
+<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#x6d;a&#x69;&#x6c;to:&#x66;&#x65;&#108;i&#120;&#x73;&#109;&#105;&#x74;h&#64;&#101;&#x78;&#x61;m&#112;&#x6c;&#101;&#x2e;c&#111;m">f&#101;&#x6c;&#x69;x&#x73;&#x6d;&#105;&#x74;h&#64;e&#x78;&#97;mp&#108;e&#x2e;&#99;o&#x6d;</a></p>
 <p><a href="/glossary#entitlement_id"><strong>entitlement_id</strong></a>:</p>
 <p><a href="/glossary#entitlements"><strong>entitlements</strong></a>:</p>
 <p><a href="/glossary#list"><strong>list</strong></a>:</p>
@@ -179,15 +179,15 @@ in the email before they can log in, even though entitlements are already grante
 
 ```python
 import obp_python
-from obp_python.models.obpv600_create_user_request import OBPv600CreateUserRequest
-from obp_python.models.obpv600_verify_user_credentials200_response import OBPv600VerifyUserCredentials200Response
+from obp_python.models.create_user_request import CreateUserRequest
+from obp_python.models.verify_user_credentials200_response import VerifyUserCredentials200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 
@@ -195,15 +195,15 @@ configuration = obp_python.Configuration(
 with obp_python.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = obp_python.OnboardingApi(api_client)
-    obpv600_create_user_request = {"type":"object","properties":{"email":{"type":"string"},"first_name":{"type":"string"},"password":{"type":"string"},"username":{"type":"string"},"last_name":{"type":"string"}}} # OBPv600CreateUserRequest | Request body
+    create_user_request = {"type":"object","properties":{"email":{"type":"string"},"first_name":{"type":"string"},"password":{"type":"string"},"username":{"type":"string"},"last_name":{"type":"string"}}} # CreateUserRequest | Request body
 
     try:
         # Create User (v6.0.0)
-        api_response = api_instance.o_bpv6_0_0_create_user(obpv600_create_user_request)
-        print("The response of OnboardingApi->o_bpv6_0_0_create_user:\n")
+        api_response = api_instance.create_user(create_user_request)
+        print("The response of OnboardingApi->create_user:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling OnboardingApi->o_bpv6_0_0_create_user: %s\n" % e)
+        print("Exception when calling OnboardingApi->create_user: %s\n" % e)
 ```
 
 
@@ -213,11 +213,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **obpv600_create_user_request** | [**OBPv600CreateUserRequest**](OBPv600CreateUserRequest.md)| Request body | 
+ **create_user_request** | [**CreateUserRequest**](CreateUserRequest.md)| Request body | 
 
 ### Return type
 
-[**OBPv600VerifyUserCredentials200Response**](OBPv600VerifyUserCredentials200Response.md)
+[**VerifyUserCredentials200Response**](VerifyUserCredentials200Response.md)
 
 ### Authorization
 

@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,29 +27,29 @@ class TestCacheApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv6_0_0_get_cache_config(self) -> None:
-        """Test case for o_bpv6_0_0_get_cache_config
+    def test_get_cache_config(self) -> None:
+        """Test case for get_cache_config
 
         Get Cache Configuration
         """
         pass
 
-    def test_o_bpv6_0_0_get_cache_info(self) -> None:
-        """Test case for o_bpv6_0_0_get_cache_info
+    def test_get_cache_info(self) -> None:
+        """Test case for get_cache_info
 
         Get Cache Information
         """
         pass
 
-    def test_o_bpv6_0_0_get_cache_namespaces(self) -> None:
-        """Test case for o_bpv6_0_0_get_cache_namespaces
+    def test_get_cache_namespaces(self) -> None:
+        """Test case for get_cache_namespaces
 
         Get Cache Namespaces
         """
         pass
 
-    def test_o_bpv6_0_0_invalidate_cache_namespace(self) -> None:
-        """Test case for o_bpv6_0_0_invalidate_cache_namespace
+    def test_invalidate_cache_namespace(self) -> None:
+        """Test case for invalidate_cache_namespace
 
         Invalidate Cache Namespace
         """

@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,150 +27,164 @@ class TestViewCustomApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv1_2_1_delete_view_for_bank_account(self) -> None:
-        """Test case for o_bpv1_2_1_delete_view_for_bank_account
-
-        Delete Custom View
-        """
-        pass
-
-    def test_o_bpv2_0_0_get_permissions_for_bank_account(self) -> None:
-        """Test case for o_bpv2_0_0_get_permissions_for_bank_account
-
-        Get access
-        """
-        pass
-
-    def test_o_bpv3_0_0_create_view_for_bank_account(self) -> None:
-        """Test case for o_bpv3_0_0_create_view_for_bank_account
+    def test_create_custom_view(self) -> None:
+        """Test case for create_custom_view
 
         Create Custom View
         """
         pass
 
-    def test_o_bpv3_0_0_get_accounts_held(self) -> None:
-        """Test case for o_bpv3_0_0_get_accounts_held
-
-        Get Accounts Held
-        """
-        pass
-
-    def test_o_bpv3_0_0_get_permission_for_user_for_bank_account(self) -> None:
-        """Test case for o_bpv3_0_0_get_permission_for_user_for_bank_account
-
-        Get Account access for User
-        """
-        pass
-
-    def test_o_bpv3_0_0_update_view_for_bank_account(self) -> None:
-        """Test case for o_bpv3_0_0_update_view_for_bank_account
-
-        Update Custom View
-        """
-        pass
-
-    def test_o_bpv5_0_0_get_views_for_bank_account(self) -> None:
-        """Test case for o_bpv5_0_0_get_views_for_bank_account
-
-        Get Views for Account
-        """
-        pass
-
-    def test_o_bpv5_1_0_create_custom_view(self) -> None:
-        """Test case for o_bpv5_1_0_create_custom_view
-
-        Create Custom View
-        """
-        pass
-
-    def test_o_bpv5_1_0_create_user_with_account_access_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_create_user_with_account_access_by_id
-
-        Create (DAuth) User with Account Access
-        """
-        pass
-
-    def test_o_bpv5_1_0_delete_custom_view(self) -> None:
-        """Test case for o_bpv5_1_0_delete_custom_view
-
-        Delete Custom View
-        """
-        pass
-
-    def test_o_bpv5_1_0_get_custom_view(self) -> None:
-        """Test case for o_bpv5_1_0_get_custom_view
-
-        Get Custom View
-        """
-        pass
-
-    def test_o_bpv5_1_0_grant_user_access_to_view_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_grant_user_access_to_view_by_id
-
-        Grant User access to View
-        """
-        pass
-
-    def test_o_bpv5_1_0_revoke_user_access_to_view_by_id(self) -> None:
-        """Test case for o_bpv5_1_0_revoke_user_access_to_view_by_id
-
-        Revoke User access to View
-        """
-        pass
-
-    def test_o_bpv5_1_0_update_custom_view(self) -> None:
-        """Test case for o_bpv5_1_0_update_custom_view
-
-        Update Custom View
-        """
-        pass
-
-    def test_o_bpv6_0_0_create_custom_view_management(self) -> None:
-        """Test case for o_bpv6_0_0_create_custom_view_management
+    def test_create_custom_view_management(self) -> None:
+        """Test case for create_custom_view_management
 
         Create Custom View (Management)
         """
         pass
 
-    def test_o_bpv6_0_0_get_custom_views(self) -> None:
-        """Test case for o_bpv6_0_0_get_custom_views
+    def test_create_user_with_account_access_by_id(self) -> None:
+        """Test case for create_user_with_account_access_by_id
+
+        Create (DAuth) User with Account Access
+        """
+        pass
+
+    def test_create_view_for_bank_account(self) -> None:
+        """Test case for create_view_for_bank_account
+
+        Create Custom View
+        """
+        pass
+
+    def test_delete_custom_view(self) -> None:
+        """Test case for delete_custom_view
+
+        Delete Custom View
+        """
+        pass
+
+    def test_delete_view_for_bank_account(self) -> None:
+        """Test case for delete_view_for_bank_account
+
+        Delete Custom View
+        """
+        pass
+
+    def test_get_accounts_held(self) -> None:
+        """Test case for get_accounts_held
+
+        Get Accounts Held
+        """
+        pass
+
+    def test_get_custom_view(self) -> None:
+        """Test case for get_custom_view
+
+        Get Custom View
+        """
+        pass
+
+    def test_get_custom_view_by_id(self) -> None:
+        """Test case for get_custom_view_by_id
+
+        Get Custom View
+        """
+        pass
+
+    def test_get_custom_views(self) -> None:
+        """Test case for get_custom_views
 
         Get Custom Views
         """
         pass
 
-    def test_o_bpv6_0_0_get_system_view_by_id(self) -> None:
-        """Test case for o_bpv6_0_0_get_system_view_by_id
+    def test_get_permission_for_user_for_bank_account(self) -> None:
+        """Test case for get_permission_for_user_for_bank_account
+
+        Get Account access for User
+        """
+        pass
+
+    def test_get_permissions_for_bank_account(self) -> None:
+        """Test case for get_permissions_for_bank_account
+
+        Get access
+        """
+        pass
+
+    def test_get_system_view_by_id(self) -> None:
+        """Test case for get_system_view_by_id
 
         Get System View
         """
         pass
 
-    def test_o_bpv6_0_0_get_system_views(self) -> None:
-        """Test case for o_bpv6_0_0_get_system_views
+    def test_get_system_views(self) -> None:
+        """Test case for get_system_views
 
         Get System Views
         """
         pass
 
-    def test_o_bpv6_0_0_get_view_permissions(self) -> None:
-        """Test case for o_bpv6_0_0_get_view_permissions
+    def test_get_users_with_account_access(self) -> None:
+        """Test case for get_users_with_account_access
+
+        Get Users With Account Access
+        """
+        pass
+
+    def test_get_view_permissions(self) -> None:
+        """Test case for get_view_permissions
 
         Get View Permissions
         """
         pass
 
-    def test_o_bpv6_0_0_has_account_access(self) -> None:
-        """Test case for o_bpv6_0_0_has_account_access
+    def test_get_views_for_bank_account(self) -> None:
+        """Test case for get_views_for_bank_account
+
+        Get Views for Account
+        """
+        pass
+
+    def test_grant_user_access_to_view_by_id(self) -> None:
+        """Test case for grant_user_access_to_view_by_id
+
+        Grant User access to View
+        """
+        pass
+
+    def test_has_account_access(self) -> None:
+        """Test case for has_account_access
 
         Has Account Access
         """
         pass
 
-    def test_o_bpv6_0_0_update_system_view(self) -> None:
-        """Test case for o_bpv6_0_0_update_system_view
+    def test_revoke_user_access_to_view_by_id(self) -> None:
+        """Test case for revoke_user_access_to_view_by_id
+
+        Revoke User access to View
+        """
+        pass
+
+    def test_update_custom_view(self) -> None:
+        """Test case for update_custom_view
+
+        Update Custom View
+        """
+        pass
+
+    def test_update_system_view(self) -> None:
+        """Test case for update_system_view
 
         Update System View
+        """
+        pass
+
+    def test_update_view_for_bank_account(self) -> None:
+        """Test case for update_view_for_bank_account
+
+        Update Custom View
         """
         pass
 

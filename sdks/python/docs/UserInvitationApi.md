@@ -1,17 +1,17 @@
 # obp_python.UserInvitationApi
 
-All URIs are relative to *https://apisandbox.openbankproject.com*
+All URIs are relative to *http://127.0.0.1:8080*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**o_bpv4_0_0_create_user_invitation**](UserInvitationApi.md#o_bpv4_0_0_create_user_invitation) | **POST** /obp/v4.0.0/banks/{bankid}/user-invitation | Create User Invitation
-[**o_bpv4_0_0_get_user_invitation**](UserInvitationApi.md#o_bpv4_0_0_get_user_invitation) | **GET** /obp/v4.0.0/banks/{bankid}/user-invitations/{secretlink} | Get User Invitation
-[**o_bpv4_0_0_get_user_invitation_anonymous**](UserInvitationApi.md#o_bpv4_0_0_get_user_invitation_anonymous) | **POST** /obp/v4.0.0/banks/{bankid}/user-invitations | Get User Invitation Information
-[**o_bpv4_0_0_get_user_invitations**](UserInvitationApi.md#o_bpv4_0_0_get_user_invitations) | **GET** /obp/v4.0.0/banks/{bankid}/user-invitations | Get User Invitations
+[**create_user_invitation**](UserInvitationApi.md#create_user_invitation) | **POST** /obp/v4.0.0/banks/{bankid}/user-invitation | Create User Invitation
+[**get_user_invitation**](UserInvitationApi.md#get_user_invitation) | **GET** /obp/v4.0.0/banks/{bankid}/user-invitations/{secretlink} | Get User Invitation
+[**get_user_invitation_anonymous**](UserInvitationApi.md#get_user_invitation_anonymous) | **POST** /obp/v4.0.0/banks/{bankid}/user-invitations | Get User Invitation Information
+[**get_user_invitations**](UserInvitationApi.md#get_user_invitations) | **GET** /obp/v4.0.0/banks/{bankid}/user-invitations | Get User Invitations
 
 
-# **o_bpv4_0_0_create_user_invitation**
-> OBPv400GetUserInvitations200Response o_bpv4_0_0_create_user_invitation(bankid, obpv400_create_user_invitation_request)
+# **create_user_invitation**
+> GetUserInvitations200Response create_user_invitation(bankid, create_user_invitation_request)
 
 Create User Invitation
 
@@ -35,14 +35,14 @@ webui_customer_user_invitation_email_html_text</p>
 <p><strong>JSON request body fields:</strong></p>
 <p><a href="/glossary#company"><strong>company</strong></a>: Tesobe GmbH</p>
 <p><a href="/glossary#country"><strong>country</strong></a>: Germany</p>
-<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#x6d;&#x61;&#x69;&#x6c;&#116;o&#58;&#x66;&#x65;&#108;&#105;xs&#x6d;i&#116;h&#x40;e&#x78;&#97;m&#x70;l&#101;&#46;&#99;&#x6f;&#109;">&#102;&#101;&#x6c;i&#120;&#115;m&#x69;&#x74;h@ex&#97;&#x6d;pl&#x65;.&#x63;&#x6f;&#x6d;</a></p>
+<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#109;&#97;&#105;&#108;&#x74;o:&#102;&#x65;&#x6c;&#x69;x&#x73;&#109;&#x69;t&#x68;&#x40;&#x65;&#120;&#x61;&#x6d;&#112;&#108;e&#x2e;c&#111;&#x6d;">&#102;&#101;&#x6c;&#x69;&#120;&#x73;&#x6d;i&#116;&#104;@&#x65;x&#x61;&#109;&#x70;l&#101;&#46;&#99;&#x6f;&#x6d;</a></p>
 <p><a href="/glossary#first_name"><strong>first_name</strong></a>: Tom</p>
 <p><a href="/glossary#last_name"><strong>last_name</strong></a>: Smith</p>
 <p><a href="/glossary#purpose"><strong>purpose</strong></a>: DEVELOPER</p>
 <p><strong>JSON response body fields:</strong></p>
 <p><a href="/glossary#company"><strong>company</strong></a>: Tesobe GmbH</p>
 <p><a href="/glossary#country"><strong>country</strong></a>: Germany</p>
-<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#109;ai&#x6c;t&#111;&#x3a;&#102;&#101;&#108;&#x69;x&#115;&#109;&#x69;&#x74;&#x68;&#x40;&#101;&#x78;&#97;&#109;&#x70;&#108;&#x65;.&#x63;&#111;&#x6d;">&#x66;&#101;&#x6c;&#x69;xsm&#105;&#x74;&#x68;&#x40;&#x65;&#120;&#97;mp&#108;&#x65;.&#99;&#x6f;&#x6d;</a></p>
+<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#x6d;&#x61;i&#108;&#x74;&#111;&#58;&#x66;&#101;&#x6c;&#x69;&#120;&#x73;&#109;&#105;&#116;&#104;&#x40;&#101;&#x78;a&#109;&#x70;&#108;&#x65;&#x2e;&#99;&#x6f;&#109;">&#x66;eli&#x78;s&#109;&#105;&#116;&#104;&#x40;ex&#97;&#109;&#112;l&#101;&#46;c&#x6f;&#109;</a></p>
 <p><a href="/glossary#first_name"><strong>first_name</strong></a>: Tom</p>
 <p><a href="/glossary#last_name"><strong>last_name</strong></a>: Smith</p>
 <p><a href="/glossary#purpose"><strong>purpose</strong></a>: DEVELOPER</p>
@@ -57,15 +57,15 @@ webui_customer_user_invitation_email_html_text</p>
 
 ```python
 import obp_python
-from obp_python.models.obpv400_create_user_invitation_request import OBPv400CreateUserInvitationRequest
-from obp_python.models.obpv400_get_user_invitations200_response import OBPv400GetUserInvitations200Response
+from obp_python.models.create_user_invitation_request import CreateUserInvitationRequest
+from obp_python.models.get_user_invitations200_response import GetUserInvitations200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -92,15 +92,15 @@ with obp_python.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = obp_python.UserInvitationApi(api_client)
     bankid = 'bankid_example' # str | The BANKID identifier
-    obpv400_create_user_invitation_request = {"type":"object","properties":{"email":{"type":"string"},"purpose":{"type":"string"},"first_name":{"type":"string"},"country":{"type":"string"},"company":{"type":"string"},"last_name":{"type":"string"}}} # OBPv400CreateUserInvitationRequest | Request body
+    create_user_invitation_request = {"type":"object","properties":{"email":{"type":"string"},"purpose":{"type":"string"},"first_name":{"type":"string"},"country":{"type":"string"},"company":{"type":"string"},"last_name":{"type":"string"}}} # CreateUserInvitationRequest | Request body
 
     try:
         # Create User Invitation
-        api_response = api_instance.o_bpv4_0_0_create_user_invitation(bankid, obpv400_create_user_invitation_request)
-        print("The response of UserInvitationApi->o_bpv4_0_0_create_user_invitation:\n")
+        api_response = api_instance.create_user_invitation(bankid, create_user_invitation_request)
+        print("The response of UserInvitationApi->create_user_invitation:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling UserInvitationApi->o_bpv4_0_0_create_user_invitation: %s\n" % e)
+        print("Exception when calling UserInvitationApi->create_user_invitation: %s\n" % e)
 ```
 
 
@@ -111,11 +111,11 @@ with obp_python.ApiClient(configuration) as api_client:
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **bankid** | **str**| The BANKID identifier | 
- **obpv400_create_user_invitation_request** | [**OBPv400CreateUserInvitationRequest**](OBPv400CreateUserInvitationRequest.md)| Request body | 
+ **create_user_invitation_request** | [**CreateUserInvitationRequest**](CreateUserInvitationRequest.md)| Request body | 
 
 ### Return type
 
-[**OBPv400GetUserInvitations200Response**](OBPv400GetUserInvitations200Response.md)
+[**GetUserInvitations200Response**](GetUserInvitations200Response.md)
 
 ### Authorization
 
@@ -136,8 +136,8 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv4_0_0_get_user_invitation**
-> OBPv400GetUserInvitations200Response o_bpv4_0_0_get_user_invitation(bankid, secretlink)
+# **get_user_invitation**
+> GetUserInvitations200Response get_user_invitation(bankid, secretlink)
 
 Get User Invitation
 
@@ -149,7 +149,7 @@ Get User Invitation
 <p><strong>JSON response body fields:</strong></p>
 <p><a href="/glossary#company"><strong>company</strong></a>: Tesobe GmbH</p>
 <p><a href="/glossary#country"><strong>country</strong></a>: Germany</p>
-<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#109;&#x61;&#105;&#108;&#116;&#111;&#58;&#x66;&#x65;l&#105;&#120;&#x73;&#x6d;&#x69;&#116;&#x68;&#64;ex&#97;m&#112;&#x6c;&#101;&#46;&#99;&#x6f;m">&#x66;&#x65;l&#x69;&#120;&#115;&#x6d;i&#x74;&#x68;&#64;&#101;&#120;am&#x70;&#x6c;&#101;&#x2e;c&#x6f;m</a></p>
+<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#x6d;&#x61;&#x69;&#108;to&#58;&#102;e&#108;i&#120;s&#109;&#x69;t&#x68;@&#x65;&#x78;&#97;m&#x70;&#108;&#101;&#x2e;c&#x6f;m">&#x66;e&#x6c;&#x69;&#120;&#115;&#x6d;&#x69;&#x74;h&#x40;&#x65;xam&#112;&#108;e&#x2e;&#99;&#x6f;&#109;</a></p>
 <p><a href="/glossary#first_name"><strong>first_name</strong></a>: Tom</p>
 <p><a href="/glossary#last_name"><strong>last_name</strong></a>: Smith</p>
 <p><a href="/glossary#purpose"><strong>purpose</strong></a>: DEVELOPER</p>
@@ -164,14 +164,14 @@ Get User Invitation
 
 ```python
 import obp_python
-from obp_python.models.obpv400_get_user_invitations200_response import OBPv400GetUserInvitations200Response
+from obp_python.models.get_user_invitations200_response import GetUserInvitations200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -202,11 +202,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get User Invitation
-        api_response = api_instance.o_bpv4_0_0_get_user_invitation(bankid, secretlink)
-        print("The response of UserInvitationApi->o_bpv4_0_0_get_user_invitation:\n")
+        api_response = api_instance.get_user_invitation(bankid, secretlink)
+        print("The response of UserInvitationApi->get_user_invitation:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling UserInvitationApi->o_bpv4_0_0_get_user_invitation: %s\n" % e)
+        print("Exception when calling UserInvitationApi->get_user_invitation: %s\n" % e)
 ```
 
 
@@ -221,7 +221,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**OBPv400GetUserInvitations200Response**](OBPv400GetUserInvitations200Response.md)
+[**GetUserInvitations200Response**](GetUserInvitations200Response.md)
 
 ### Authorization
 
@@ -242,8 +242,8 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv4_0_0_get_user_invitation_anonymous**
-> OBPv400GetUserInvitations200Response o_bpv4_0_0_get_user_invitation_anonymous(bankid, obpv400_get_user_invitation_anonymous_request)
+# **get_user_invitation_anonymous**
+> GetUserInvitations200Response get_user_invitation_anonymous(bankid, get_user_invitation_anonymous_request)
 
 Get User Invitation Information
 
@@ -256,7 +256,7 @@ Get User Invitation Information
 <p><strong>JSON response body fields:</strong></p>
 <p><a href="/glossary#company"><strong>company</strong></a>: Tesobe GmbH</p>
 <p><a href="/glossary#country"><strong>country</strong></a>: Germany</p>
-<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#109;ai&#108;&#116;o:&#x66;&#x65;li&#120;&#x73;m&#105;&#116;&#104;&#x40;&#x65;&#x78;&#x61;&#x6d;&#112;&#x6c;&#101;&#46;c&#x6f;m">&#x66;&#x65;&#108;&#105;x&#115;&#109;&#105;&#116;&#104;&#64;&#101;&#x78;a&#x6d;&#112;l&#101;&#x2e;&#x63;&#111;&#109;</a></p>
+<p><a href="/glossary#"><strong>email</strong></a>: <a href="m&#x61;i&#x6c;&#116;&#x6f;&#x3a;&#x66;&#x65;&#x6c;&#x69;&#120;&#115;&#x6d;i&#x74;&#x68;&#64;&#101;&#x78;a&#x6d;&#x70;&#108;&#101;&#46;&#x63;&#x6f;&#109;">fe&#108;&#105;&#x78;&#x73;&#109;&#105;&#x74;h@&#x65;&#120;&#x61;m&#112;&#108;e&#x2e;&#x63;&#x6f;&#x6d;</a></p>
 <p><a href="/glossary#first_name"><strong>first_name</strong></a>: Tom</p>
 <p><a href="/glossary#last_name"><strong>last_name</strong></a>: Smith</p>
 <p><a href="/glossary#purpose"><strong>purpose</strong></a>: DEVELOPER</p>
@@ -268,15 +268,15 @@ Get User Invitation Information
 
 ```python
 import obp_python
-from obp_python.models.obpv400_get_user_invitation_anonymous_request import OBPv400GetUserInvitationAnonymousRequest
-from obp_python.models.obpv400_get_user_invitations200_response import OBPv400GetUserInvitations200Response
+from obp_python.models.get_user_invitation_anonymous_request import GetUserInvitationAnonymousRequest
+from obp_python.models.get_user_invitations200_response import GetUserInvitations200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 
@@ -285,15 +285,15 @@ with obp_python.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = obp_python.UserInvitationApi(api_client)
     bankid = 'bankid_example' # str | The BANKID identifier
-    obpv400_get_user_invitation_anonymous_request = {"type":"object","properties":{"secret_key":{"type":"integer"}}} # OBPv400GetUserInvitationAnonymousRequest | Request body
+    get_user_invitation_anonymous_request = {"type":"object","properties":{"secret_key":{"type":"integer"}}} # GetUserInvitationAnonymousRequest | Request body
 
     try:
         # Get User Invitation Information
-        api_response = api_instance.o_bpv4_0_0_get_user_invitation_anonymous(bankid, obpv400_get_user_invitation_anonymous_request)
-        print("The response of UserInvitationApi->o_bpv4_0_0_get_user_invitation_anonymous:\n")
+        api_response = api_instance.get_user_invitation_anonymous(bankid, get_user_invitation_anonymous_request)
+        print("The response of UserInvitationApi->get_user_invitation_anonymous:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling UserInvitationApi->o_bpv4_0_0_get_user_invitation_anonymous: %s\n" % e)
+        print("Exception when calling UserInvitationApi->get_user_invitation_anonymous: %s\n" % e)
 ```
 
 
@@ -304,11 +304,11 @@ with obp_python.ApiClient(configuration) as api_client:
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **bankid** | **str**| The BANKID identifier | 
- **obpv400_get_user_invitation_anonymous_request** | [**OBPv400GetUserInvitationAnonymousRequest**](OBPv400GetUserInvitationAnonymousRequest.md)| Request body | 
+ **get_user_invitation_anonymous_request** | [**GetUserInvitationAnonymousRequest**](GetUserInvitationAnonymousRequest.md)| Request body | 
 
 ### Return type
 
-[**OBPv400GetUserInvitations200Response**](OBPv400GetUserInvitations200Response.md)
+[**GetUserInvitations200Response**](GetUserInvitations200Response.md)
 
 ### Authorization
 
@@ -329,8 +329,8 @@ No authorization required
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **o_bpv4_0_0_get_user_invitations**
-> OBPv400GetUserInvitations200Response o_bpv4_0_0_get_user_invitations(bankid)
+# **get_user_invitations**
+> GetUserInvitations200Response get_user_invitations(bankid)
 
 Get User Invitations
 
@@ -341,7 +341,7 @@ Get User Invitations
 <p><strong>JSON response body fields:</strong></p>
 <p><a href="/glossary#company"><strong>company</strong></a>: Tesobe GmbH</p>
 <p><a href="/glossary#country"><strong>country</strong></a>: Germany</p>
-<p><a href="/glossary#"><strong>email</strong></a>: <a href="m&#x61;&#105;&#108;&#x74;&#111;&#58;f&#101;l&#x69;&#120;&#x73;&#x6d;&#x69;t&#x68;&#x40;&#101;&#120;&#97;&#x6d;p&#108;e.&#x63;&#111;&#109;">&#x66;&#101;l&#x69;&#120;&#x73;&#109;&#x69;t&#x68;&#64;e&#120;a&#x6d;&#112;l&#101;&#46;&#99;&#111;&#x6d;</a></p>
+<p><a href="/glossary#"><strong>email</strong></a>: <a href="&#109;a&#105;&#x6c;&#x74;&#111;&#58;f&#x65;&#x6c;i&#x78;s&#109;it&#104;@&#101;&#120;&#x61;mp&#108;&#x65;&#46;&#99;&#x6f;m">&#102;&#101;&#x6c;&#105;&#120;&#115;&#109;&#105;t&#104;@&#101;&#x78;&#97;m&#112;l&#101;&#46;co&#109;</a></p>
 <p><a href="/glossary#first_name"><strong>first_name</strong></a>: Tom</p>
 <p><a href="/glossary#last_name"><strong>last_name</strong></a>: Smith</p>
 <p><a href="/glossary#purpose"><strong>purpose</strong></a>: DEVELOPER</p>
@@ -356,14 +356,14 @@ Get User Invitations
 
 ```python
 import obp_python
-from obp_python.models.obpv400_get_user_invitations200_response import OBPv400GetUserInvitations200Response
+from obp_python.models.get_user_invitations200_response import GetUserInvitations200Response
 from obp_python.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to https://apisandbox.openbankproject.com
+# Defining the host is optional and defaults to http://127.0.0.1:8080
 # See configuration.py for a list of all supported configuration parameters.
 configuration = obp_python.Configuration(
-    host = "https://apisandbox.openbankproject.com"
+    host = "http://127.0.0.1:8080"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -393,11 +393,11 @@ with obp_python.ApiClient(configuration) as api_client:
 
     try:
         # Get User Invitations
-        api_response = api_instance.o_bpv4_0_0_get_user_invitations(bankid)
-        print("The response of UserInvitationApi->o_bpv4_0_0_get_user_invitations:\n")
+        api_response = api_instance.get_user_invitations(bankid)
+        print("The response of UserInvitationApi->get_user_invitations:\n")
         pprint(api_response)
     except Exception as e:
-        print("Exception when calling UserInvitationApi->o_bpv4_0_0_get_user_invitations: %s\n" % e)
+        print("Exception when calling UserInvitationApi->get_user_invitations: %s\n" % e)
 ```
 
 
@@ -411,7 +411,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**OBPv400GetUserInvitations200Response**](OBPv400GetUserInvitations200Response.md)
+[**GetUserInvitations200Response**](GetUserInvitations200Response.md)
 
 ### Authorization
 

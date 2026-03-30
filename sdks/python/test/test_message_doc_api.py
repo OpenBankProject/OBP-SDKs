@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,24 +27,24 @@ class TestMessageDocApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv2_2_0_get_message_docs(self) -> None:
-        """Test case for o_bpv2_2_0_get_message_docs
+    def test_get_message_docs(self) -> None:
+        """Test case for get_message_docs
 
         Get Message Docs
         """
         pass
 
-    def test_o_bpv3_1_0_get_message_docs_swagger(self) -> None:
-        """Test case for o_bpv3_1_0_get_message_docs_swagger
+    def test_get_message_docs_json_schema(self) -> None:
+        """Test case for get_message_docs_json_schema
 
-        Get Message Docs Swagger
+        Get Message Docs as JSON Schema
         """
         pass
 
-    def test_o_bpv6_0_0_get_message_docs_json_schema(self) -> None:
-        """Test case for o_bpv6_0_0_get_message_docs_json_schema
+    def test_get_message_docs_swagger(self) -> None:
+        """Test case for get_message_docs_swagger
 
-        Get Message Docs as JSON Schema
+        Get Message Docs Swagger
         """
         pass
 

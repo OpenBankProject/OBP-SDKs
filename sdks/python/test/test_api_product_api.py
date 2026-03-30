@@ -3,7 +3,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -27,36 +27,36 @@ class TestApiProductApi(unittest.TestCase):
     def tearDown(self) -> None:
         pass
 
-    def test_o_bpv6_0_0_create_api_product(self) -> None:
-        """Test case for o_bpv6_0_0_create_api_product
+    def test_create_api_product(self) -> None:
+        """Test case for create_api_product
 
         Create Api Product
         """
         pass
 
-    def test_o_bpv6_0_0_create_or_update_api_product(self) -> None:
-        """Test case for o_bpv6_0_0_create_or_update_api_product
+    def test_create_or_update_api_product(self) -> None:
+        """Test case for create_or_update_api_product
 
         Create or Update Api Product
         """
         pass
 
-    def test_o_bpv6_0_0_delete_api_product(self) -> None:
-        """Test case for o_bpv6_0_0_delete_api_product
+    def test_delete_api_product(self) -> None:
+        """Test case for delete_api_product
 
         Delete Api Product
         """
         pass
 
-    def test_o_bpv6_0_0_get_api_product(self) -> None:
-        """Test case for o_bpv6_0_0_get_api_product
+    def test_get_api_product(self) -> None:
+        """Test case for get_api_product
 
         Get Api Product
         """
         pass
 
-    def test_o_bpv6_0_0_get_api_products(self) -> None:
-        """Test case for o_bpv6_0_0_get_api_products
+    def test_get_api_products(self) -> None:
+        """Test case for get_api_products
 
         Get Api Products
         """

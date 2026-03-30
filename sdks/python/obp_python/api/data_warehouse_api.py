@@ -1,7 +1,7 @@
 """
     Open Bank Project API v6.0.0
 
-    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-22T07:16:47.250257  For more information, visit: https://github.com/OpenBankProject/OBP-API
+    The Open Bank Project API v6.0.0 provides standardized banking APIs.  This specification was automatically generated from the OBP API codebase. Generated on: 2026-03-25T12:23:21.276369  For more information, visit: https://github.com/OpenBankProject/OBP-API
 
     The version of the OpenAPI document: 6.0.0
     Contact: contact@tesobe.com
@@ -17,9 +17,9 @@ from typing import Any, Dict, List, Optional, Tuple, Union
 from typing_extensions import Annotated
 
 from pydantic import Field, StrictStr
+from typing import Any, Dict
 from typing_extensions import Annotated
-from obp_python.models.obpv300_data_warehouse_search_request import OBPv300DataWarehouseSearchRequest
-from obp_python.models.obpv400_get_dynamic_message_doc200_response_properties_example_inbound_message import OBPv400GetDynamicMessageDoc200ResponsePropertiesExampleInboundMessage
+from obp_python.models.data_warehouse_search_request import DataWarehouseSearchRequest
 
 from obp_python.api_client import ApiClient, RequestSerialized
 from obp_python.api_response import ApiResponse
@@ -40,10 +40,10 @@ class DataWarehouseApi:
 
 
     @validate_call
-    def o_bpv3_0_0_data_warehouse_search(
+    def data_warehouse_search(
         self,
         index: Annotated[StrictStr, Field(description="The INDEX identifier")],
-        obpv300_data_warehouse_search_request: Annotated[OBPv300DataWarehouseSearchRequest, Field(description="Request body")],
+        data_warehouse_search_request: Annotated[DataWarehouseSearchRequest, Field(description="Request body")],
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -56,15 +56,15 @@ class DataWarehouseApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> OBPv400GetDynamicMessageDoc200ResponsePropertiesExampleInboundMessage:
+    ) -> object:
         """Data Warehouse Search
 
         <p>Search the data warehouse and get row level results.</p> <p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p> <p>CanSearchWarehouse entitlement is required. You can request the Role below.</p> <p>Elastic (search) is used in the background. See links below for syntax.</p> <p>Examples of usage:</p> <p>POST /search/warehouse/THE_INDEX_YOU_WANT_TO_USE</p> <p>POST /search/warehouse/INDEX1,INDEX2</p> <p>POST /search/warehouse/ALL</p> <p>{ Any valid elasticsearch query DSL in the body }</p> <p><a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html\">Elasticsearch query DSL</a></p> <p><a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/6.2/search-request-body.html\">Elastic simple query</a></p> <p><a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/6.2/search-aggregations.html\">Elastic aggregations</a></p> <p><strong>URL Parameters:</strong></p> <p><a href=\"/glossary#index\">INDEX</a>:</p> <p><strong>JSON request body fields:</strong></p> <p><a href=\"/glossary#match_all\"><strong>match_all</strong></a>:</p> <p><a href=\"/glossary#query\"><strong>query</strong></a>:</p> <p><a href=\"/glossary#none\">none</a>:</p> <p><strong>JSON response body fields:</strong></p> <p><a href=\"/glossary#none\">none</a>:</p> 
 
         :param index: The INDEX identifier (required)
         :type index: str
-        :param obpv300_data_warehouse_search_request: Request body (required)
-        :type obpv300_data_warehouse_search_request: OBPv300DataWarehouseSearchRequest
+        :param data_warehouse_search_request: Request body (required)
+        :type data_warehouse_search_request: DataWarehouseSearchRequest
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
                                  timeout. It can also be a pair (tuple) of
@@ -87,9 +87,9 @@ class DataWarehouseApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv3_0_0_data_warehouse_search_serialize(
+        _param = self._data_warehouse_search_serialize(
             index=index,
-            obpv300_data_warehouse_search_request=obpv300_data_warehouse_search_request,
+            data_warehouse_search_request=data_warehouse_search_request,
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -97,7 +97,7 @@ class DataWarehouseApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetDynamicMessageDoc200ResponsePropertiesExampleInboundMessage",
+            '200': "object",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -112,10 +112,10 @@ class DataWarehouseApi:
 
 
     @validate_call
-    def o_bpv3_0_0_data_warehouse_search_with_http_info(
+    def data_warehouse_search_with_http_info(
         self,
         index: Annotated[StrictStr, Field(description="The INDEX identifier")],
-        obpv300_data_warehouse_search_request: Annotated[OBPv300DataWarehouseSearchRequest, Field(description="Request body")],
+        data_warehouse_search_request: Annotated[DataWarehouseSearchRequest, Field(description="Request body")],
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -128,15 +128,15 @@ class DataWarehouseApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> ApiResponse[OBPv400GetDynamicMessageDoc200ResponsePropertiesExampleInboundMessage]:
+    ) -> ApiResponse[object]:
         """Data Warehouse Search
 
         <p>Search the data warehouse and get row level results.</p> <p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p> <p>CanSearchWarehouse entitlement is required. You can request the Role below.</p> <p>Elastic (search) is used in the background. See links below for syntax.</p> <p>Examples of usage:</p> <p>POST /search/warehouse/THE_INDEX_YOU_WANT_TO_USE</p> <p>POST /search/warehouse/INDEX1,INDEX2</p> <p>POST /search/warehouse/ALL</p> <p>{ Any valid elasticsearch query DSL in the body }</p> <p><a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html\">Elasticsearch query DSL</a></p> <p><a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/6.2/search-request-body.html\">Elastic simple query</a></p> <p><a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/6.2/search-aggregations.html\">Elastic aggregations</a></p> <p><strong>URL Parameters:</strong></p> <p><a href=\"/glossary#index\">INDEX</a>:</p> <p><strong>JSON request body fields:</strong></p> <p><a href=\"/glossary#match_all\"><strong>match_all</strong></a>:</p> <p><a href=\"/glossary#query\"><strong>query</strong></a>:</p> <p><a href=\"/glossary#none\">none</a>:</p> <p><strong>JSON response body fields:</strong></p> <p><a href=\"/glossary#none\">none</a>:</p> 
 
         :param index: The INDEX identifier (required)
         :type index: str
-        :param obpv300_data_warehouse_search_request: Request body (required)
-        :type obpv300_data_warehouse_search_request: OBPv300DataWarehouseSearchRequest
+        :param data_warehouse_search_request: Request body (required)
+        :type data_warehouse_search_request: DataWarehouseSearchRequest
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
                                  timeout. It can also be a pair (tuple) of
@@ -159,9 +159,9 @@ class DataWarehouseApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv3_0_0_data_warehouse_search_serialize(
+        _param = self._data_warehouse_search_serialize(
             index=index,
-            obpv300_data_warehouse_search_request=obpv300_data_warehouse_search_request,
+            data_warehouse_search_request=data_warehouse_search_request,
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -169,7 +169,7 @@ class DataWarehouseApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetDynamicMessageDoc200ResponsePropertiesExampleInboundMessage",
+            '200': "object",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -184,10 +184,10 @@ class DataWarehouseApi:
 
 
     @validate_call
-    def o_bpv3_0_0_data_warehouse_search_without_preload_content(
+    def data_warehouse_search_without_preload_content(
         self,
         index: Annotated[StrictStr, Field(description="The INDEX identifier")],
-        obpv300_data_warehouse_search_request: Annotated[OBPv300DataWarehouseSearchRequest, Field(description="Request body")],
+        data_warehouse_search_request: Annotated[DataWarehouseSearchRequest, Field(description="Request body")],
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -207,8 +207,8 @@ class DataWarehouseApi:
 
         :param index: The INDEX identifier (required)
         :type index: str
-        :param obpv300_data_warehouse_search_request: Request body (required)
-        :type obpv300_data_warehouse_search_request: OBPv300DataWarehouseSearchRequest
+        :param data_warehouse_search_request: Request body (required)
+        :type data_warehouse_search_request: DataWarehouseSearchRequest
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
                                  timeout. It can also be a pair (tuple) of
@@ -231,9 +231,9 @@ class DataWarehouseApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv3_0_0_data_warehouse_search_serialize(
+        _param = self._data_warehouse_search_serialize(
             index=index,
-            obpv300_data_warehouse_search_request=obpv300_data_warehouse_search_request,
+            data_warehouse_search_request=data_warehouse_search_request,
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -241,7 +241,7 @@ class DataWarehouseApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetDynamicMessageDoc200ResponsePropertiesExampleInboundMessage",
+            '200': "object",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -251,10 +251,10 @@ class DataWarehouseApi:
         return response_data.response
 
 
-    def _o_bpv3_0_0_data_warehouse_search_serialize(
+    def _data_warehouse_search_serialize(
         self,
         index,
-        obpv300_data_warehouse_search_request,
+        data_warehouse_search_request,
         _request_auth,
         _content_type,
         _headers,
@@ -282,8 +282,8 @@ class DataWarehouseApi:
         # process the header parameters
         # process the form parameters
         # process the body parameter
-        if obpv300_data_warehouse_search_request is not None:
-            _body_params = obpv300_data_warehouse_search_request
+        if data_warehouse_search_request is not None:
+            _body_params = data_warehouse_search_request
 
 
         # set the HTTP header `Accept`
@@ -334,11 +334,11 @@ class DataWarehouseApi:
 
 
     @validate_call
-    def o_bpv3_0_0_data_warehouse_statistics(
+    def data_warehouse_statistics(
         self,
         index: Annotated[StrictStr, Field(description="The INDEX identifier")],
         var_field: Annotated[StrictStr, Field(description="The FIELD identifier")],
-        obpv300_data_warehouse_search_request: Annotated[OBPv300DataWarehouseSearchRequest, Field(description="Request body")],
+        data_warehouse_search_request: Annotated[DataWarehouseSearchRequest, Field(description="Request body")],
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -351,7 +351,7 @@ class DataWarehouseApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> OBPv400GetDynamicMessageDoc200ResponsePropertiesExampleInboundMessage:
+    ) -> object:
         """Data Warehouse Statistics
 
         <p>Search the data warehouse and get statistical aggregations over a warehouse field</p> <p>Does a stats aggregation over some numeric field:</p> <p><a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-metrics-stats-aggregation.html\">https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-metrics-stats-aggregation.html</a></p> <p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p> <p>CanSearchWarehouseStats Role is required. You can request this below.</p> <p>Elastic (search) is used in the background. See links below for syntax.</p> <p>Examples of usage:</p> <p>POST /search/warehouse/statistics/INDEX/FIELD</p> <p>POST /search/warehouse/statistics/ALL/FIELD</p> <p>{ Any valid elasticsearch query DSL in the body }</p> <p><a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html\">Elasticsearch query DSL</a></p> <p><a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/6.2/search-request-body.html\">Elastic simple query</a></p> <p><a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/6.2/search-aggregations.html\">Elastic aggregations</a></p> <p><strong>URL Parameters:</strong></p> <p><a href=\"/glossary#field\">FIELD</a>:</p> <p><a href=\"/glossary#index\">INDEX</a>:</p> <p><strong>JSON request body fields:</strong></p> <p><a href=\"/glossary#match_all\"><strong>match_all</strong></a>:</p> <p><a href=\"/glossary#query\"><strong>query</strong></a>:</p> <p><a href=\"/glossary#none\">none</a>:</p> <p><strong>JSON response body fields:</strong></p> <p><a href=\"/glossary#none\">none</a>:</p> 
@@ -360,8 +360,8 @@ class DataWarehouseApi:
         :type index: str
         :param var_field: The FIELD identifier (required)
         :type var_field: str
-        :param obpv300_data_warehouse_search_request: Request body (required)
-        :type obpv300_data_warehouse_search_request: OBPv300DataWarehouseSearchRequest
+        :param data_warehouse_search_request: Request body (required)
+        :type data_warehouse_search_request: DataWarehouseSearchRequest
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
                                  timeout. It can also be a pair (tuple) of
@@ -384,10 +384,10 @@ class DataWarehouseApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv3_0_0_data_warehouse_statistics_serialize(
+        _param = self._data_warehouse_statistics_serialize(
             index=index,
             var_field=var_field,
-            obpv300_data_warehouse_search_request=obpv300_data_warehouse_search_request,
+            data_warehouse_search_request=data_warehouse_search_request,
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -395,7 +395,7 @@ class DataWarehouseApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetDynamicMessageDoc200ResponsePropertiesExampleInboundMessage",
+            '200': "object",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -410,11 +410,11 @@ class DataWarehouseApi:
 
 
     @validate_call
-    def o_bpv3_0_0_data_warehouse_statistics_with_http_info(
+    def data_warehouse_statistics_with_http_info(
         self,
         index: Annotated[StrictStr, Field(description="The INDEX identifier")],
         var_field: Annotated[StrictStr, Field(description="The FIELD identifier")],
-        obpv300_data_warehouse_search_request: Annotated[OBPv300DataWarehouseSearchRequest, Field(description="Request body")],
+        data_warehouse_search_request: Annotated[DataWarehouseSearchRequest, Field(description="Request body")],
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -427,7 +427,7 @@ class DataWarehouseApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> ApiResponse[OBPv400GetDynamicMessageDoc200ResponsePropertiesExampleInboundMessage]:
+    ) -> ApiResponse[object]:
         """Data Warehouse Statistics
 
         <p>Search the data warehouse and get statistical aggregations over a warehouse field</p> <p>Does a stats aggregation over some numeric field:</p> <p><a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-metrics-stats-aggregation.html\">https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-metrics-stats-aggregation.html</a></p> <p>User Authentication is Required. The User must be logged in. The Application must also be authenticated.</p> <p>CanSearchWarehouseStats Role is required. You can request this below.</p> <p>Elastic (search) is used in the background. See links below for syntax.</p> <p>Examples of usage:</p> <p>POST /search/warehouse/statistics/INDEX/FIELD</p> <p>POST /search/warehouse/statistics/ALL/FIELD</p> <p>{ Any valid elasticsearch query DSL in the body }</p> <p><a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html\">Elasticsearch query DSL</a></p> <p><a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/6.2/search-request-body.html\">Elastic simple query</a></p> <p><a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/6.2/search-aggregations.html\">Elastic aggregations</a></p> <p><strong>URL Parameters:</strong></p> <p><a href=\"/glossary#field\">FIELD</a>:</p> <p><a href=\"/glossary#index\">INDEX</a>:</p> <p><strong>JSON request body fields:</strong></p> <p><a href=\"/glossary#match_all\"><strong>match_all</strong></a>:</p> <p><a href=\"/glossary#query\"><strong>query</strong></a>:</p> <p><a href=\"/glossary#none\">none</a>:</p> <p><strong>JSON response body fields:</strong></p> <p><a href=\"/glossary#none\">none</a>:</p> 
@@ -436,8 +436,8 @@ class DataWarehouseApi:
         :type index: str
         :param var_field: The FIELD identifier (required)
         :type var_field: str
-        :param obpv300_data_warehouse_search_request: Request body (required)
-        :type obpv300_data_warehouse_search_request: OBPv300DataWarehouseSearchRequest
+        :param data_warehouse_search_request: Request body (required)
+        :type data_warehouse_search_request: DataWarehouseSearchRequest
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
                                  timeout. It can also be a pair (tuple) of
@@ -460,10 +460,10 @@ class DataWarehouseApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv3_0_0_data_warehouse_statistics_serialize(
+        _param = self._data_warehouse_statistics_serialize(
             index=index,
             var_field=var_field,
-            obpv300_data_warehouse_search_request=obpv300_data_warehouse_search_request,
+            data_warehouse_search_request=data_warehouse_search_request,
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -471,7 +471,7 @@ class DataWarehouseApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetDynamicMessageDoc200ResponsePropertiesExampleInboundMessage",
+            '200': "object",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -486,11 +486,11 @@ class DataWarehouseApi:
 
 
     @validate_call
-    def o_bpv3_0_0_data_warehouse_statistics_without_preload_content(
+    def data_warehouse_statistics_without_preload_content(
         self,
         index: Annotated[StrictStr, Field(description="The INDEX identifier")],
         var_field: Annotated[StrictStr, Field(description="The FIELD identifier")],
-        obpv300_data_warehouse_search_request: Annotated[OBPv300DataWarehouseSearchRequest, Field(description="Request body")],
+        data_warehouse_search_request: Annotated[DataWarehouseSearchRequest, Field(description="Request body")],
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -512,8 +512,8 @@ class DataWarehouseApi:
         :type index: str
         :param var_field: The FIELD identifier (required)
         :type var_field: str
-        :param obpv300_data_warehouse_search_request: Request body (required)
-        :type obpv300_data_warehouse_search_request: OBPv300DataWarehouseSearchRequest
+        :param data_warehouse_search_request: Request body (required)
+        :type data_warehouse_search_request: DataWarehouseSearchRequest
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
                                  timeout. It can also be a pair (tuple) of
@@ -536,10 +536,10 @@ class DataWarehouseApi:
         :return: Returns the result object.
         """ # noqa: E501
 
-        _param = self._o_bpv3_0_0_data_warehouse_statistics_serialize(
+        _param = self._data_warehouse_statistics_serialize(
             index=index,
             var_field=var_field,
-            obpv300_data_warehouse_search_request=obpv300_data_warehouse_search_request,
+            data_warehouse_search_request=data_warehouse_search_request,
             _request_auth=_request_auth,
             _content_type=_content_type,
             _headers=_headers,
@@ -547,7 +547,7 @@ class DataWarehouseApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "OBPv400GetDynamicMessageDoc200ResponsePropertiesExampleInboundMessage",
+            '200': "object",
             '500': None,
         }
         response_data = self.api_client.call_api(
@@ -557,11 +557,11 @@ class DataWarehouseApi:
         return response_data.response
 
 
-    def _o_bpv3_0_0_data_warehouse_statistics_serialize(
+    def _data_warehouse_statistics_serialize(
         self,
         index,
         var_field,
-        obpv300_data_warehouse_search_request,
+        data_warehouse_search_request,
         _request_auth,
         _content_type,
         _headers,
@@ -591,8 +591,8 @@ class DataWarehouseApi:
         # process the header parameters
         # process the form parameters
         # process the body parameter
-        if obpv300_data_warehouse_search_request is not None:
-            _body_params = obpv300_data_warehouse_search_request
+        if data_warehouse_search_request is not None:
+            _body_params = data_warehouse_search_request
 
 
         # set the HTTP header `Accept`
